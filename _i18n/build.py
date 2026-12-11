@@ -33,6 +33,15 @@ def strings_for(lang):
     return s
 
 
+def structured_data(lang):
+    """Schema.org app and FAQ data for the English page, from structured-data.en.json."""
+    path = os.path.join(HERE, 'structured-data.' + lang['code'] + '.json')
+    if not os.path.exists(path):
+        return ''
+    data = json.load(open(path, encoding='utf-8'))
+    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>\n'
+
+
 def page(lang, s):
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
     root = '../' if lang['dir'] else ''
@@ -62,9 +71,10 @@ def page(lang, s):
         'pdf_a4': 'eisenhower-matrix-template.pdf',
         'pdf_letter': 'eisenhower-matrix-template-letter.pdf',
         'lang_links': ' '.join(links),
+        'structured_data': structured_data(lang),
     })
     # Only these keys may contain markup; everything else is escaped.
-    markup = {'hreflang', 'lang_links', 'blog_note', 'history_p'}
+    markup = {'hreflang', 'lang_links', 'blog_note', 'history_p', 'structured_data'}
     attrs = {'title', 'description', 'og_desc', 'icon_alt', 'alt1', 'alt2', 'alt3', 'alt4', 'lang_label', 'canonical', 'og_locale', 'lang'}
 
     def sub(m):
