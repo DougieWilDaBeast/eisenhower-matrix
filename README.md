@@ -1,6 +1,6 @@
 # Eisenhower Matrix website
 
-The public site for the Android app [Eisenhower Matrix: To-Do List](https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix).
+The public site for the app Eisenhower Matrix: To-Do List, on [Google Play](https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix) and the [App Store](https://apps.apple.com/app/id6839258150).
 
 Served by GitHub Pages from the `main` branch at https://willtoforge.com/eisenhower-matrix/
 
@@ -23,6 +23,6 @@ python3 _i18n/build.py          # all home pages + sitemap
 python3 _i18n/build.py --pdf    # also the translated PDFs (needs node + Playwright)
 ```
 
-The build stops if a language file is missing a key. To add a language, add it to `languages.json` and copy `en.json` to `strings/<code>.json`. The English PDFs at the root are never regenerated. Every page links to the others with hreflang tags. Blog posts and the privacy policy stay English only.
+The English page's schema.org app and FAQ data come from `_i18n/structured-data.en.json` (keep its FAQ answers in step with `en.json`). The build stops if a language file is missing a key. To add a language, add it to `languages.json` and copy `en.json` to `strings/<code>.json`. The English PDFs at the root are never regenerated. Every page links to the others with hreflang tags. Blog posts and the privacy policy stay English only.
 
 Contact: eisenhower.mtrx@gmail.com
