@@ -1,6 +1,6 @@
 # Eisenhower Matrix website
 
-The public site for the Android app [Eisenhower Matrix: To-Do List](https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix).
+The public site for the app [Eisenhower Matrix: To-Do List](https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix) on Android and on the [App Store](https://apps.apple.com/app/id6839258150) for iPhone.
 
 Served by GitHub Pages from the `main` branch at https://willtoforge.com/eisenhower-matrix/
 

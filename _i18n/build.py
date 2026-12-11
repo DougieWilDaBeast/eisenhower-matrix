@@ -33,6 +33,30 @@ def strings_for(lang):
     return s
 
 
+PLAY = 'https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix'
+APP_STORE = 'https://apps.apple.com/app/id6839258150'
+
+
+def jsonld(lang, s):
+    """App + FAQ structured data, built from the page's own visible text."""
+    faq = []
+    for i in range(1, 7):
+        a = s[f'a{i}'] + (' eisenhower.mtrx@gmail.com' + s['a6_after'] if i == 6 else '')
+        faq.append({'@type': 'Question', 'name': s[f'q{i}'],
+                    'acceptedAnswer': {'@type': 'Answer', 'text': re.sub(r'<[^>]+>', '', a)}})
+    data = {'@context': 'https://schema.org', '@graph': [
+        {'@type': 'MobileApplication', 'name': 'Eisenhower Matrix: To-Do List',
+         'operatingSystem': 'Android, iOS',
+         'applicationCategory': 'BusinessApplication', 'applicationSubCategory': 'Productivity',
+         'description': s['description'], 'inLanguage': lang['hreflang'],
+         'url': BASE + lang['dir'], 'installUrl': PLAY, 'sameAs': [PLAY, APP_STORE],
+         'image': BASE + 'img/01-matrix.jpg',
+         'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'},
+         'publisher': {'@type': 'Organization', 'name': 'WillToForge', 'url': 'https://willtoforge.com/'}},
+        {'@type': 'FAQPage', 'mainEntity': faq}]}
+    txt = json.dumps(data, ensure_ascii=False).replace('</', '<\\/')
+    return '<script type="application/ld+json">' + txt + '</script>'
+
 def page(lang, s):
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
     root = '../' if lang['dir'] else ''
@@ -62,9 +86,10 @@ def page(lang, s):
         'pdf_a4': 'eisenhower-matrix-template.pdf',
         'pdf_letter': 'eisenhower-matrix-template-letter.pdf',
         'lang_links': ' '.join(links),
+        'jsonld': jsonld(lang, s),
     })
     # Only these keys may contain markup; everything else is escaped.
-    markup = {'hreflang', 'lang_links', 'blog_note', 'history_p'}
+    markup = {'hreflang', 'lang_links', 'blog_note', 'history_p', 'jsonld'}
     attrs = {'title', 'description', 'og_desc', 'icon_alt', 'alt1', 'alt2', 'alt3', 'alt4', 'lang_label', 'canonical', 'og_locale', 'lang'}
 
     def sub(m):
