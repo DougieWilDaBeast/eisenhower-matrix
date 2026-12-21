@@ -10,6 +10,7 @@ Served by GitHub Pages from the `main` branch at https://willtoforge.com/eisenho
 - `eisenhower-matrix-template.pdf`, `eisenhower-matrix-template-letter.pdf`: free printable matrix, A4 and US Letter
 - `blog/`: blog posts as plain HTML pages sharing `blog/blog.css`; add each new post to `blog/index.html`, `sitemap.xml` and the list on the home page
 - `template/`: free printable templates page (classic matrix PDFs at the root, plus the one-week planner PDFs and preview images here); in the sitemap like blog posts
+- `online/`: the free matrix tool that runs in the browser (`online.js`, `online.css`, no libraries; tasks are kept in localStorage only and never sent). English only; `preview.png` is its share image
 - `backup/`: Google Drive backup guide (`backup/index.html` English, `backup/zh-TW/` Traditional Chinese), plain HTML using `blog/blog.css`; kept in the sitemap like blog posts
 - `img/`: app icon and screenshots
 - `sitemap.xml`: for search engines (home page entries are generated with their language alternates; blog entries are kept)
