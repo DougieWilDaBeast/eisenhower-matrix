@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eisenhower Matrix online: free tool, no sign-up</title>
+<meta name="description" content="Free online Eisenhower Matrix. Type your tasks, mark them urgent or important, and each one goes in the right box. Works in your browser. No account, and your tasks stay on your device.">
+<link rel="canonical" href="https://willtoforge.com/eisenhower-matrix/online/">
+<link rel="icon" href="../img/icon-192.png">
+<meta property="og:title" content="Eisenhower Matrix online: free tool, no sign-up">
+<meta property="og:description" content="Sort your tasks by urgent and important, right in your browser. No account, and your tasks stay on your device.">
+<meta property="og:image" content="https://willtoforge.com/eisenhower-matrix/online/preview.png">
+<meta property="og:url" content="https://willtoforge.com/eisenhower-matrix/online/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../blog/blog.css">
+<link rel="stylesheet" href="online.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Eisenhower Matrix online", "description": "Free online Eisenhower Matrix. Mark each task urgent or important and it goes in the right box. No account; tasks stay in the browser.", "url": "https://willtoforge.com/eisenhower-matrix/online/", "image": "https://willtoforge.com/eisenhower-matrix/online/preview.png", "applicationCategory": "ProductivityApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+</head>
+<body>
+<div class="wrap tool-wrap">
+<nav><a href="../"><img src="../img/icon-192.png" alt="" width="28" height="28">Eisenhower Matrix</a><span><a href="./">Online tool</a> · <a href="../template/">Printable</a> · <a href="../blog/">Blog</a></span></nav>
+
+<h1>Eisenhower Matrix online</h1>
+<p class="lead">Type a task, say if it is important or urgent, and it goes in the right box. Free, no sign-up, and your tasks stay in this browser.</p>
+
+<noscript><p class="card">This tool needs JavaScript. You can use the <a href="../template/">free printable template</a> instead.</p></noscript>
+
+<section id="tool" aria-label="Eisenhower Matrix tool" hidden>
+<form id="add" autocomplete="off">
+<input id="text" type="text" maxlength="300" placeholder="What needs doing?" aria-label="New task" enterkeyhint="done">
+<div class="flags">
+<button type="button" class="flag" id="important" aria-pressed="false">Important</button>
+<button type="button" class="flag" id="urgent" aria-pressed="false">Urgent</button>
+</div>
+<button type="submit" class="go" id="go">Add to Backlog</button>
+</form>
+<p id="saveerr" class="note" role="alert" hidden>This browser is not letting the page save, so your tasks will be gone when you close it. Copy or print them first.</p>
+
+<div class="axis" aria-hidden="true"><span>Urgent</span><span>Not urgent</span></div>
+<div class="matrix">
+<div class="side" aria-hidden="true">Important</div>
+<section class="box do" data-q="do" aria-labelledby="h-do"><h2 id="h-do">Do <span class="n"></span></h2><small>Urgent and important</small><ul></ul><p class="empty">Deadlines today, real problems.</p></section>
+<section class="box sc" data-q="sc" aria-labelledby="h-sc"><h2 id="h-sc">Schedule <span class="n"></span></h2><small>Important, not urgent</small><ul></ul><p class="empty">Health, planning, learning, people.</p></section>
+<div class="side" aria-hidden="true">Not important</div>
+<section class="box de" data-q="de" aria-labelledby="h-de"><h2 id="h-de">Delegate <span class="n"></span></h2><small>Urgent, not important</small><ul></ul><p class="empty">Interruptions. Hand off, or do quickly.</p></section>
+<section class="box ba" data-q="ba" aria-labelledby="h-ba"><h2 id="h-ba">Backlog <span class="n"></span></h2><small>Neither</small><ul></ul><p class="empty">Revisit later, or let it go.</p></section>
+</div>
+<p id="full" class="note" hidden>Do is getting long. If everything is urgent and important, some of it is only urgent. Ask who set the deadline.</p>
+
+<div class="bar">
+<button type="button" id="examples">Try it with examples</button>
+<button type="button" id="copy">Copy as text</button>
+<button type="button" id="print">Print</button>
+<button type="button" id="cleardone">Clear done</button>
+<button type="button" id="reset">Start again</button>
+</div>
+<div id="toast" role="status"><span></span><button type="button" id="undo" hidden>Undo</button></div>
+</section>
+</div>
+
+<div class="wrap rest">
+<div class="card app">
+<h2>Want reminders too?</h2>
+<p>The Eisenhower Matrix app sorts tasks the same way on your phone, and adds dates, reminders, repeating tasks, home screen widgets and a daily review. It is free to use, with no account and no ads.</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Donline-tool%26utm_campaign%3Donline-tool">Get the app on Google Play</a><a class="btn" href="https://apps.apple.com/app/id6839258150">Download on the App Store</a></p>
+</div>
+
+<h2>How to use it</h2>
+<ol>
+<li><strong>Write everything down.</strong> Add tasks one at a time, or paste a list with one task on each line.</li>
+<li><strong>Ask "is it important?" first.</strong> Important means it moves something you care about.</li>
+<li><strong>Then ask "is it urgent?"</strong> Urgent means there is a real cost if it is not done soon.</li>
+<li><strong>Move things as they change.</strong> Drag a task to another box, or use Move beside it. Click the words to edit them.</li>
+<li><strong>Start with Do, then protect time for Schedule.</strong> Schedule holds what matters most and it never shouts.</li>
+</ol>
+<p>Not sure where something goes? See <a href="../blog/eisenhower-matrix-examples.html">50 real tasks sorted into the four boxes</a>, or <a href="../blog/urgent-vs-important.html">ten tasks people get wrong</a>.</p>
+
+<h2>Questions</h2>
+<details><summary>Is it free?</summary><p>Yes. There is no sign-up, no trial and no limit on tasks.</p></details>
+<details><summary>Where are my tasks saved?</summary><p>In this browser, on this device. What you type is not sent anywhere, and I cannot see it. That also means your list will not appear on your other devices.</p></details>
+<details><summary>Can my list disappear?</summary><p>It can. Clearing your browser's data removes it, a private window forgets it when you close it, and Safari can clear it if you do not come back for about a week. Use "Copy as text" to keep a copy of anything that matters.</p></details>
+<details><summary>Can I print it?</summary><p>Yes. "Print" puts just the four boxes and your tasks on the page. For a blank one to fill in by hand, use the <a href="../template/">printable template</a>.</p></details>
+<details><summary>Why is the fourth box called Backlog?</summary><p>Some versions call it Delete or Eliminate. Many of these tasks are worth a second look before you drop them, so Backlog is kinder.</p></details>
+
+<footer>Made in Ireland by a solo developer. Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.<br><a href="../">Home</a> · <a href="../blog/">Blog</a> · <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">Privacy policy</a> · <a href="mailto:eisenhower.mtrx@gmail.com">Contact</a></footer>
+</div>
+<script src="online.js"></script>
+</body>
+</html>
