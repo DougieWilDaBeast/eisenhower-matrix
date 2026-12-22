@@ -67,5 +67,10 @@
  "q4": "¿Puedo imprimirla?",
  "a4": "Sí. «{print}» pone en la página solo las cuatro casillas y tus tareas. Si quieres una en blanco para rellenar a mano:",
  "q5": "¿Por qué la cuarta casilla se llama Pendiente?",
- "a5": "Hay quien la llama Eliminar o Descartar. Muchas de estas tareas merecen una segunda mirada antes de descartarlas."
+ "a5": "Hay quien la llama Eliminar o Descartar. Muchas de estas tareas merecen una segunda mirada antes de descartarlas.",
+ "ny_h": "Reinicio de Año Nuevo",
+ "ny_p": "Nueve tareas ya preparadas para empezar enero con buen pie, cada una en su casilla. Cambia el texto a tu gusto.",
+ "ny_go": "Añadir las tareas de Año Nuevo",
+ "t_ny": "Tareas de Año Nuevo añadidas",
+ "ny": ["Terminar una cosa que quedó pendiente del año pasado", "Pagar o cancelar lo que vence en enero", "Elegir un objetivo para el año y escribir su primer paso", "Pedir la revisión médica que voy aplazando", "Repasar esta lista cada domingo, 10 minutos", "Responder a los mensajes acumulados en las fiestas", "Pasar a otra persona una tarea que pueda hacer", "Planes antiguos que quizá retome", "Ordenar las fotos del año pasado"]
 }

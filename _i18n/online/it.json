@@ -67,5 +67,10 @@
  "q4": "Posso stamparla?",
  "a4": "Sì. «{print}» mette sulla pagina solo i quattro riquadri e le tue attività. Per una matrice vuota da compilare a mano:",
  "q5": "Perché il quarto riquadro si chiama Più tardi?",
- "a5": "Alcuni lo chiamano Eliminare. Molte di queste attività meritano una seconda occhiata prima di essere scartate."
+ "a5": "Alcuni lo chiamano Eliminare. Molte di queste attività meritano una seconda occhiata prima di essere scartate.",
+ "ny_h": "Ripartenza di Capodanno",
+ "ny_p": "Nove attività già pronte per ripartire a gennaio, ognuna nel suo riquadro. Cambia le parole come preferisci.",
+ "ny_go": "Aggiungi le attività di Capodanno",
+ "t_ny": "Attività di Capodanno aggiunte",
+ "ny": ["Finire una cosa rimasta in sospeso dall'anno scorso", "Pagare o disdire ciò che scade a gennaio", "Scegliere un obiettivo per l'anno e scriverne il primo passo", "Prenotare la visita di controllo che rimando", "Rileggere questa lista ogni domenica, 10 minuti", "Rispondere ai messaggi accumulati durante le feste", "Affidare un compito che può fare qualcun altro", "Vecchi progetti che forse riprenderò", "Riordinare le foto dell'anno scorso"]
 }

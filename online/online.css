@@ -6,6 +6,8 @@
 #tool :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 #add{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
 #text{flex:1 1 280px;min-width:0;min-height:48px;padding:0 14px;border:1px solid var(--mute);border-radius:12px;background:var(--card)}
+.ny{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:18px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}.ny p{flex:1 1 320px;margin:0}
+#tool .ny button{min-height:44px;padding:0 16px;border:2px solid var(--blue);border-radius:10px;background:none;color:var(--blue);font-weight:700;cursor:pointer}
 .flags{display:flex;gap:8px}
 .flag{min-height:48px;padding:0 16px;border:1px solid var(--mute);border-radius:12px;background:var(--card);cursor:pointer}
 .flag[aria-pressed=true]{background:var(--ink);color:var(--bg)!important;border-color:var(--ink);font-weight:700}
@@ -49,7 +51,7 @@ details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:7
 @page{size:landscape;margin:10mm}
 :root{--bg:#fff;--card:#fff;--ink:#111;--mute:#444;--line:#bbb;--do:#fff;--doi:#111;--sc:#fff;--sci:#111;--de:#fff;--dei:#111;--ba:#fff;--bai:#111}
 #tool{color-scheme:light}
-nav,.lead,#add,.bar,.rest,.note,#toast,.move,.del,.empty{display:none!important}
+nav,.lead,.ny,#add,.bar,.rest,.note,#toast,.move,.del,.empty{display:none!important}
 .tool-wrap{max-width:none;padding:0}.tool-wrap h1{font-size:22px;margin:0 0 8px}
 .axis{display:grid}.side{display:block}.matrix{grid-template-columns:22px minmax(0,1fr) minmax(0,1fr)}
 .box{border:1px solid #111;min-height:72mm}.box li{padding:0;margin:0}#tool .words{min-height:0;padding:3px 2px}

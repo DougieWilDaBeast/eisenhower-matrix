@@ -67,5 +67,10 @@
  "q4": "Posso imprimi-la?",
  "a4": "Sim. «{print}» põe na página apenas os quatro quadros e as suas tarefas. Para uma em branco, para preencher à mão:",
  "q5": "Porque é que o quarto quadro se chama Mais tarde?",
- "a5": "Há quem lhe chame Eliminar. Muitas destas tarefas merecem um segundo olhar antes de serem abandonadas."
+ "a5": "Há quem lhe chame Eliminar. Muitas destas tarefas merecem um segundo olhar antes de serem abandonadas.",
+ "ny_h": "Recomeço de Ano Novo",
+ "ny_p": "Nove tarefas já prontas para começar bem janeiro, cada uma no seu quadro. Mude as palavras à sua medida.",
+ "ny_go": "Adicionar as tarefas de Ano Novo",
+ "t_ny": "Tarefas de Ano Novo adicionadas",
+ "ny": ["Terminar uma coisa que ficou do ano passado", "Pagar ou cancelar o que vence em janeiro", "Escolher um objetivo para o ano e escrever o primeiro passo", "Marcar a consulta de rotina que ando a adiar", "Rever esta lista todos os domingos, 10 minutos", "Responder às mensagens acumuladas nas festas", "Passar a outra pessoa uma tarefa que ela possa fazer", "Planos antigos a que talvez volte", "Organizar as fotografias do ano passado"]
 }

@@ -43,7 +43,7 @@
 "f5": "Gecikmiş görevleri tek tek ele alan günlük gözden geçirme",
 "f6": "Verilerinizi dışa ve içe aktarma", "n1": "Bir görevi kaydırarak tamamla, ertele, taşı ya da sil", "n2": "Bir görevi ya da hatırlatıcıyı 5 dakikadan gelecek haftaya kadar ertele", "n3": "Bir not kutusu; dağınık bir not satır satır görevlere dönüşür",
 "pro_h3": "Pro, tek seferlik ödeme",
-"p1": "Başka herhangi bir uygulamanın içinden görev eklemek için kayan düğme",
+"p1": "Android: başka herhangi bir uygulamanın içinden görev eklemek için kayan düğme",
 "p2": "Toplu ekleme: bir liste yapıştırın ve kutulara dağıtın",
 "p3": "Seçtiğiniz bir klasöre otomatik yedekleme", "p4": "Özel notları ve görevleri tek bir parolayla kilitle, şifreli saklanır", "p5": "Her çeyrek ve etiket için hatırlatma sesleri",
 "pro_trial": "Pro'yu 7 gün boyunca kart ve kayıt olmadan ücretsiz deneyebilirsiniz. Abonelik yoktur.",
@@ -75,5 +75,14 @@
 "pdf_de": "Acil, önemli değil. Başkasına verin ya da hızlıca halledin.",
 "pdf_ba": "Hiçbiri. Daha sonra bakın ya da bırakın.",
 "pdf_quote": "“Önemli olan nadiren acildir, acil olan da nadiren önemlidir.”",
-"pdf_credit": "Eisenhower Matrisi: Görevler Android uygulamasından ücretsiz şablon"
+"pdf_credit": "Eisenhower Matrisi: Görevler Android uygulamasından ücretsiz şablon",
+"promise": "Ücretsiz kullanılır. Abonelik yok, hesap yok, reklam yok ve görevleriniz telefonunuzda kalır. Pro'nun tek bir fiyatı vardır ve bir kez ödenir.",
+"aka": "Eisenhower kutusu, öncelik matrisi veya acil-önemli matrisi adlarıyla da bilinir.",
+"cmp_h3": "Neler ücretsiz, neler Pro'da",
+"cmp_what": "Özellik",
+"f7": "Renk setleri: klasik, renk körlüğüne uygun, yüksek kontrast ve sakin",
+"p6": "Dört kutu için kendi adlarınız",
+"p7": "Dört renk seti daha, kendi renkleriniz ve kâğıt ya da saf siyah arka plan",
+"p8": "iPhone: Siri, Eylem düğmesi, Denetim Merkezi veya Kilitli Ekran widget'ı ile uygulamayı açmadan hızlı ekleme",
+"b7": "İnsanlar yapılacaklar listesinden neden vazgeçiyor"
 }

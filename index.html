@@ -43,6 +43,11 @@ a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}
 ul{padding-left:22px}li{margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.promise{max-width:620px;margin:0 auto 20px;font-weight:600;text-wrap:balance}
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;border-spacing:0;overflow:hidden;margin:12px 0 18px}
+.cmp th,.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top;line-height:1.45}.cmp td:first-child,.cmp th:first-child{text-align:start}.cmp tr>:nth-child(n+2){width:92px}
+.cmp td:nth-child(n+2){font-weight:700;color:var(--blue)}.cmp th[colspan]{padding-top:20px;font-size:19px}
+@media (max-width:520px){.cmp th,.cmp td{padding:10px 8px}.cmp tr>:nth-child(n+2){width:60px;font-size:15px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
 footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 .langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
@@ -56,6 +61,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="img/icon-192.png" alt="Eisenhower Matrix app icon" width="84" height="84">
 <h1>Sort your to-do list by urgent and important</h1>
 <p class="lead">A free printable Eisenhower Matrix, a short guide to using it, and a private app for Android and iPhone that does the sorting for you.</p>
+<p class="promise">Free to use. No subscription, no account, no ads, and your tasks stay on your phone. Pro is one price, paid once.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dsite">Get the app on Google Play</a>
 <a class="btn" href="https://apps.apple.com/app/id6839258150">Download on the App Store</a>
 <a class="btn ghost" href="online/">Use it online, free</a>
@@ -63,7 +69,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </header>
 
 <h2>What is the Eisenhower Matrix?</h2>
-<p>The Eisenhower Matrix is a way of deciding what to do next by asking two questions about every task: is it urgent, and is it important? The answers put the task in one of four boxes.</p>
+<p>The Eisenhower Matrix is a way of deciding what to do next by asking two questions about every task: is it urgent, and is it important? The answers put the task in one of four boxes. You may also see it called the Eisenhower box, the priority matrix or the urgent-important matrix.</p>
 <div class="grid">
 <div class="q do"><b>Do</b><small>Urgent and important</small>Deadlines today, real problems. Act on these now.</div>
 <div class="q sc"><b>Schedule</b><small>Important, not urgent</small>Health, planning, learning, relationships. Give each one a date.</div>
@@ -97,26 +103,33 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="img/04-bubble.jpg" alt="Quick capture bubble over another app" width="230" height="409" loading="lazy">
 <img src="img/07-lock.jpg" alt="A locked task" width="230" height="409" loading="lazy">
 </div>
-<h3>Free</h3>
-<ul>
-<li>The matrix, with daily and monthly calendar views</li>
-<li>Swipe a task to mark it done, postpone it, move it or delete it</li>
-<li>Snooze a task or reminder, from 5 minutes to next week</li>
-<li>A notes inbox, and a messy note sorted into tasks line by line</li>
-<li>Home screen widgets for today's tasks and quick add</li>
-<li>Speak a task and the date and time fill in</li>
-<li>Subtasks, recurring tasks, labels, reminders and a "Do at" time</li>
-<li>A daily review that walks through overdue tasks one at a time</li>
-<li>Export and import of your data</li>
-</ul>
-<h3>Pro, one payment</h3>
-<ul>
-<li>A floating bubble to capture a task from inside any other app</li>
-<li>Bulk add: paste a list and sort it into the boxes</li>
-<li>Automatic backups to a folder you choose</li>
-<li>Lock private notes and tasks with one password, kept encrypted</li>
-<li>Reminder sounds for each quadrant and label</li>
-</ul>
+<h3 id="free-and-pro">What's free and what's in Pro</h3>
+<table class="cmp">
+<thead><tr><th scope="col">Feature</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+<tbody>
+<tr><td>The matrix, with daily and monthly calendar views</td><td>✓</td><td>✓</td></tr>
+<tr><td>Swipe a task to mark it done, postpone it, move it or delete it</td><td>✓</td><td>✓</td></tr>
+<tr><td>Snooze a task or reminder, from 5 minutes to next week</td><td>✓</td><td>✓</td></tr>
+<tr><td>A notes inbox, and a messy note sorted into tasks line by line</td><td>✓</td><td>✓</td></tr>
+<tr><td>Home screen widgets for today's tasks and quick add</td><td>✓</td><td>✓</td></tr>
+<tr><td>Speak a task and the date and time fill in</td><td>✓</td><td>✓</td></tr>
+<tr><td>Subtasks, recurring tasks, labels, reminders and a "Do at" time</td><td>✓</td><td>✓</td></tr>
+<tr><td>A daily review that walks through overdue tasks one at a time</td><td>✓</td><td>✓</td></tr>
+<tr><td>Export and import of your data</td><td>✓</td><td>✓</td></tr>
+<tr><td>Color sets: classic, color-blind friendly, high contrast and calm</td><td>✓</td><td>✓</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="colgroup" colspan="3">Pro, one payment</th></tr>
+<tr><td>Android: a floating bubble to capture a task from inside any other app</td><td>–</td><td>✓</td></tr>
+<tr><td>iPhone: quick add with Siri, the Action Button, Control Center or a Lock Screen widget, without opening the app</td><td>–</td><td>✓</td></tr>
+<tr><td>Bulk add: paste a list and sort it into the boxes</td><td>–</td><td>✓</td></tr>
+<tr><td>Automatic backups to a folder you choose</td><td>–</td><td>✓</td></tr>
+<tr><td>Lock private notes and tasks with one password, kept encrypted</td><td>–</td><td>✓</td></tr>
+<tr><td>Reminder sounds for each quadrant and label</td><td>–</td><td>✓</td></tr>
+<tr><td>Your own names for the four boxes</td><td>–</td><td>✓</td></tr>
+<tr><td>Four more color sets, colors of your own, and paper or true black backgrounds</td><td>–</td><td>✓</td></tr>
+</tbody>
+</table>
 <p>Pro is free to try for 7 days with no card and no sign-up. There is no subscription.</p>
 <h3>Private by design</h3>
 <p>No account, no ads, no tracking and no analytics. Your tasks stay on your phone unless you choose to back them up or share them. Read the <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">privacy policy</a>. <a href="https://willtoforge.com/eisenhower-matrix/your-data/">See exactly where your data lives.</a></p>
@@ -126,6 +139,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <ul>
 <li><a href="blog/eisenhower-matrix-examples.html">50 real tasks sorted into the four boxes</a></li>
 <li><a href="blog/urgent-vs-important.html">Urgent or important? Ten tasks people get wrong</a></li>
+<li><a href="blog/why-people-give-up-on-to-do-lists.html">Why people give up on to-do lists</a></li>
 <li><a href="blog/eisenhower-matrix-apps-android.html">Eisenhower Matrix apps for Android: what to compare</a></li>
 <li><a href="blog/new-year-plan-eisenhower-matrix.html">A New Year plan that lasts past January</a></li>
 <li><a href="blog/clear-overdue-task-list.html">How to clear an overdue task list</a></li>

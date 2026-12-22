@@ -43,7 +43,7 @@
 "f5": "Une revue quotidienne qui passe en revue les tâches en retard une par une",
 "f6": "Export et import de vos données", "n1": "Balayez une tâche pour la terminer, la reporter, la déplacer ou la supprimer", "n2": "Reportez une tâche ou un rappel, de 5 minutes à la semaine prochaine", "n3": "Une boîte de notes, et une note en vrac triée en tâches ligne par ligne",
 "pro_h3": "Pro, en un seul paiement",
-"p1": "Une bulle flottante pour noter une tâche depuis n'importe quelle autre appli",
+"p1": "Android: une bulle flottante pour noter une tâche depuis n'importe quelle autre appli",
 "p2": "Ajout groupé : collez une liste et répartissez-la dans les cases",
 "p3": "Sauvegardes automatiques dans le dossier de votre choix", "p4": "Verrouillez notes et tâches privées avec un seul mot de passe, stockées chiffrées", "p5": "Des sons de rappel pour chaque quadrant et étiquette",
 "pro_trial": "Pro s'essaie gratuitement pendant 7 jours, sans carte et sans inscription. Il n'y a pas d'abonnement.",
@@ -75,5 +75,14 @@
 "pdf_de": "Urgent, pas important. À confier, ou à faire vite.",
 "pdf_ba": "Ni l'un ni l'autre. À revoir plus tard, ou à laisser tomber.",
 "pdf_quote": "« Ce qui est important est rarement urgent, et ce qui est urgent est rarement important. »",
-"pdf_credit": "Modèle gratuit de l'appli Android Matrice d'Eisenhower : Tâches"
+"pdf_credit": "Modèle gratuit de l'appli Android Matrice d'Eisenhower : Tâches",
+"promise": "Gratuit. Pas d'abonnement, pas de compte, pas de pub, et vos tâches restent sur votre téléphone. Pro a un seul prix, payé une seule fois.",
+"aka": "On l'appelle aussi la boîte d'Eisenhower, la matrice des priorités ou la matrice urgent-important.",
+"cmp_h3": "Ce qui est gratuit et ce qu'ajoute Pro",
+"cmp_what": "Fonction",
+"f7": "Jeux de couleurs : classique, adapté au daltonisme, contraste élevé et calme",
+"p6": "Vos propres noms pour les quatre cases",
+"p7": "Quatre jeux de couleurs de plus, vos propres couleurs et des fonds papier ou noir pur",
+"p8": "iPhone : ajout rapide avec Siri, le bouton Action, le centre de contrôle ou un widget de l'écran verrouillé, sans ouvrir l'appli",
+"b7": "Pourquoi on abandonne ses listes de tâches"
 }

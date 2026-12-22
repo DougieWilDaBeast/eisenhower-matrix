@@ -67,5 +67,10 @@
  "q4": "Czy mogę ją wydrukować?",
  "a4": "Tak. „{print}” umieszcza na stronie tylko cztery pola i twoje zadania. Pusta macierz do wypełnienia ręcznie:",
  "q5": "Dlaczego czwarte pole nazywa się „Na później”?",
- "a5": "Niektórzy nazywają je „Usuń” albo „Wyeliminuj”. Wiele z tych zadań warto jeszcze raz przejrzeć, zanim się z nich zrezygnuje."
+ "a5": "Niektórzy nazywają je „Usuń” albo „Wyeliminuj”. Wiele z tych zadań warto jeszcze raz przejrzeć, zanim się z nich zrezygnuje.",
+ "ny_h": "Noworoczny restart",
+ "ny_p": "Dziewięć gotowych zadań na dobry początek stycznia, już w swoich polach. Zmień treść tak, jak ci pasuje.",
+ "ny_go": "Dodaj zadania noworoczne",
+ "t_ny": "Dodano zadania noworoczne",
+ "ny": ["Dokończyć jedną sprawę z zeszłego roku", "Opłacić lub anulować to, co ma termin w styczniu", "Wybrać jeden cel na rok i zapisać pierwszy krok", "Umówić badanie kontrolne, które odkładam", "Przeglądać tę listę w każdą niedzielę, 10 minut", "Odpisać na wiadomości, które zebrały się w święta", "Przekazać jedno zadanie, które może zrobić ktoś inny", "Stare plany, do których może wrócę", "Uporządkować zdjęcia z zeszłego roku"]
 }

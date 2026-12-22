@@ -43,6 +43,11 @@ a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}
 ul{padding-left:22px}li{margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.promise{max-width:620px;margin:0 auto 20px;font-weight:600;text-wrap:balance}
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;border-spacing:0;overflow:hidden;margin:12px 0 18px}
+.cmp th,.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top;line-height:1.45}.cmp td:first-child,.cmp th:first-child{text-align:start}.cmp tr>:nth-child(n+2){width:92px}
+.cmp td:nth-child(n+2){font-weight:700;color:var(--blue)}.cmp th[colspan]{padding-top:20px;font-size:19px}
+@media (max-width:520px){.cmp th,.cmp td{padding:10px 8px}.cmp tr>:nth-child(n+2){width:60px;font-size:15px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
 footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 .langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
@@ -55,6 +60,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/icon-192.png" alt="Ikona aplikacji Macierz Eisenhowera" width="84" height="84">
 <h1>Uporządkuj listę zadań według pilności i ważności</h1>
 <p class="lead">Darmowa macierz Eisenhowera do druku, krótki poradnik i prywatna aplikacja na Androida i iPhone'a, która posortuje zadania za ciebie.</p>
+<p class="promise">Za darmo. Bez subskrypcji, bez konta, bez reklam, a twoje zadania zostają na telefonie. Pro ma jedną cenę i płacisz raz.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dsite-pl&amp;hl=pl">Pobierz aplikację z Google Play</a>
 <a class="btn" href="https://apps.apple.com/app/id6839258150">Pobierz z App Store</a>
 <a class="btn ghost" href="online/">Użyj online za darmo</a>
@@ -62,7 +68,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </header>
 
 <h2>Czym jest macierz Eisenhowera?</h2>
-<p>Macierz Eisenhowera pomaga zdecydować, co zrobić najpierw. O każde zadanie pytasz dwa razy: czy jest pilne? Czy jest ważne? Odpowiedzi umieszczają zadanie w jednym z czterech pól.</p>
+<p>Macierz Eisenhowera pomaga zdecydować, co zrobić najpierw. O każde zadanie pytasz dwa razy: czy jest pilne? Czy jest ważne? Odpowiedzi umieszczają zadanie w jednym z czterech pól. Spotkasz też nazwy: kwadrat Eisenhowera, macierz priorytetów albo macierz pilne-ważne.</p>
 <div class="grid">
 <div class="q do"><b>Zrób</b><small>Pilne i ważne</small>Dzisiejsze terminy, prawdziwe problemy. Zajmij się nimi teraz.</div>
 <div class="q sc"><b>Zaplanuj</b><small>Ważne, niepilne</small>Zdrowie, planowanie, nauka, relacje. Każdemu nadaj datę.</div>
@@ -96,26 +102,33 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/04-bubble.jpg" alt="Dymek szybkiego dodawania nad inną aplikacją" width="230" height="409" loading="lazy">
 <img src="../img/07-lock.jpg" alt="Zablokowane zadanie" width="230" height="409" loading="lazy">
 </div>
-<h3>Za darmo</h3>
-<ul>
-<li>Macierz z dziennym i miesięcznym widokiem kalendarza</li>
-<li>Przesuń zadanie, aby je ukończyć, przełożyć, przenieść lub usunąć</li>
-<li>Przełóż zadanie lub przypomnienie, od 5 minut do przyszłego tygodnia</li>
-<li>Skrzynka notatek, a chaotyczna notatka zamienia się w zadania linijka po linijce</li>
-<li>Widżety na ekranie głównym z dzisiejszymi zadaniami i szybkim dodawaniem</li>
-<li>Powiedz zadanie na głos, a data i godzina uzupełnią się same</li>
-<li>Podzadania, zadania cykliczne, etykiety, przypomnienia i godzina „zrób o”</li>
-<li>Przegląd dnia, który przeprowadzi cię przez zaległe zadania jedno po drugim</li>
-<li>Eksport i import danych</li>
-</ul>
-<h3>Pro, jedna płatność</h3>
-<ul>
-<li>Pływający dymek do dodawania zadań z dowolnej innej aplikacji</li>
-<li>Dodawanie wielu zadań: wklej listę i rozdziel ją między pola</li>
-<li>Automatyczne kopie zapasowe w wybranym folderze</li>
-<li>Zablokuj prywatne notatki i zadania jednym hasłem, zapisane w formie zaszyfrowanej</li>
-<li>Dźwięki przypomnień dla każdej ćwiartki i etykiety</li>
-</ul>
+<h3 id="free-and-pro">Co jest za darmo, a co daje Pro</h3>
+<table class="cmp">
+<thead><tr><th scope="col">Funkcja</th><th scope="col">Za darmo</th><th scope="col">Pro</th></tr></thead>
+<tbody>
+<tr><td>Macierz z dziennym i miesięcznym widokiem kalendarza</td><td>✓</td><td>✓</td></tr>
+<tr><td>Przesuń zadanie, aby je ukończyć, przełożyć, przenieść lub usunąć</td><td>✓</td><td>✓</td></tr>
+<tr><td>Przełóż zadanie lub przypomnienie, od 5 minut do przyszłego tygodnia</td><td>✓</td><td>✓</td></tr>
+<tr><td>Skrzynka notatek, a chaotyczna notatka zamienia się w zadania linijka po linijce</td><td>✓</td><td>✓</td></tr>
+<tr><td>Widżety na ekranie głównym z dzisiejszymi zadaniami i szybkim dodawaniem</td><td>✓</td><td>✓</td></tr>
+<tr><td>Powiedz zadanie na głos, a data i godzina uzupełnią się same</td><td>✓</td><td>✓</td></tr>
+<tr><td>Podzadania, zadania cykliczne, etykiety, przypomnienia i godzina „zrób o”</td><td>✓</td><td>✓</td></tr>
+<tr><td>Przegląd dnia, który przeprowadzi cię przez zaległe zadania jedno po drugim</td><td>✓</td><td>✓</td></tr>
+<tr><td>Eksport i import danych</td><td>✓</td><td>✓</td></tr>
+<tr><td>Zestawy kolorów: klasyczny, dla daltonistów, wysoki kontrast i spokojny</td><td>✓</td><td>✓</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="colgroup" colspan="3">Pro, jedna płatność</th></tr>
+<tr><td>Android: pływający dymek do dodawania zadań z dowolnej innej aplikacji</td><td>–</td><td>✓</td></tr>
+<tr><td>iPhone: szybkie dodawanie przez Siri, przycisk czynności, centrum sterowania lub widżet na ekranie blokady, bez otwierania aplikacji</td><td>–</td><td>✓</td></tr>
+<tr><td>Dodawanie wielu zadań: wklej listę i rozdziel ją między pola</td><td>–</td><td>✓</td></tr>
+<tr><td>Automatyczne kopie zapasowe w wybranym folderze</td><td>–</td><td>✓</td></tr>
+<tr><td>Zablokuj prywatne notatki i zadania jednym hasłem, zapisane w formie zaszyfrowanej</td><td>–</td><td>✓</td></tr>
+<tr><td>Dźwięki przypomnień dla każdej ćwiartki i etykiety</td><td>–</td><td>✓</td></tr>
+<tr><td>Własne nazwy czterech pól</td><td>–</td><td>✓</td></tr>
+<tr><td>Cztery dodatkowe zestawy kolorów, własne kolory oraz tło papierowe lub w czystej czerni</td><td>–</td><td>✓</td></tr>
+</tbody>
+</table>
 <p>Pro możesz testować za darmo przez 7 dni, bez karty i bez rejestracji. Nie ma subskrypcji.</p>
 <h3>Prywatność od podstaw</h3>
 <p>Bez konta, bez reklam, bez śledzenia i bez analityki. Twoje zadania zostają na telefonie, chyba że zdecydujesz się zrobić kopię albo je udostępnić. Przeczytaj <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">politykę prywatności (po angielsku)</a>. <a href="https://willtoforge.com/eisenhower-matrix/your-data/">Zobacz dokładnie, gdzie są Twoje dane (po angielsku).</a></p>
@@ -128,6 +141,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </ul>
 <p>Pozostałe artykuły są po angielsku.</p>
 <ul>
+<li><a href="../blog/why-people-give-up-on-to-do-lists.html" hreflang="en">Dlaczego porzucamy listy zadań</a></li>
 <li><a href="../blog/eisenhower-matrix-apps-android.html" hreflang="en">Aplikacje z macierzą Eisenhowera na Androida: co porównać</a></li>
 <li><a href="../blog/new-year-plan-eisenhower-matrix.html" hreflang="en">Plan noworoczny, który przetrwa styczeń</a></li>
 <li><a href="../blog/clear-overdue-task-list.html" hreflang="en">Jak uporać się z listą zaległych zadań</a></li>

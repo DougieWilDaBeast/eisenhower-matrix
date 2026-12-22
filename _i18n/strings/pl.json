@@ -43,7 +43,7 @@
 "f5": "Przegląd dnia, który przeprowadzi cię przez zaległe zadania jedno po drugim",
 "f6": "Eksport i import danych", "n1": "Przesuń zadanie, aby je ukończyć, przełożyć, przenieść lub usunąć", "n2": "Przełóż zadanie lub przypomnienie, od 5 minut do przyszłego tygodnia", "n3": "Skrzynka notatek, a chaotyczna notatka zamienia się w zadania linijka po linijce",
 "pro_h3": "Pro, jedna płatność",
-"p1": "Pływający dymek do dodawania zadań z dowolnej innej aplikacji",
+"p1": "Android: pływający dymek do dodawania zadań z dowolnej innej aplikacji",
 "p2": "Dodawanie wielu zadań: wklej listę i rozdziel ją między pola",
 "p3": "Automatyczne kopie zapasowe w wybranym folderze", "p4": "Zablokuj prywatne notatki i zadania jednym hasłem, zapisane w formie zaszyfrowanej", "p5": "Dźwięki przypomnień dla każdej ćwiartki i etykiety",
 "pro_trial": "Pro możesz testować za darmo przez 7 dni, bez karty i bez rejestracji. Nie ma subskrypcji.",
@@ -75,5 +75,14 @@
 "pdf_de": "Pilne, nieważne. Przekaż komuś albo zrób szybko.",
 "pdf_ba": "Ani to, ani to. Wróć później albo odpuść.",
 "pdf_quote": "„To, co ważne, rzadko jest pilne, a to, co pilne, rzadko jest ważne”.",
-"pdf_credit": "Darmowy szablon od aplikacji Macierz Eisenhowera: Zadania na Androida"
+"pdf_credit": "Darmowy szablon od aplikacji Macierz Eisenhowera: Zadania na Androida",
+"promise": "Za darmo. Bez subskrypcji, bez konta, bez reklam, a twoje zadania zostają na telefonie. Pro ma jedną cenę i płacisz raz.",
+"aka": "Spotkasz też nazwy: kwadrat Eisenhowera, macierz priorytetów albo macierz pilne-ważne.",
+"cmp_h3": "Co jest za darmo, a co daje Pro",
+"cmp_what": "Funkcja",
+"f7": "Zestawy kolorów: klasyczny, dla daltonistów, wysoki kontrast i spokojny",
+"p6": "Własne nazwy czterech pól",
+"p7": "Cztery dodatkowe zestawy kolorów, własne kolory oraz tło papierowe lub w czystej czerni",
+"p8": "iPhone: szybkie dodawanie przez Siri, przycisk czynności, centrum sterowania lub widżet na ekranie blokady, bez otwierania aplikacji",
+"b7": "Dlaczego porzucamy listy zadań"
 }

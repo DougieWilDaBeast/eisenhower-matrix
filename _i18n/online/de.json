@@ -67,5 +67,10 @@
  "q4": "Kann ich sie ausdrucken?",
  "a4": "Ja. „{print}“ bringt nur die vier Felder und deine Aufgaben aufs Papier. Eine leere Matrix zum Ausfüllen von Hand gibt es hier:",
  "q5": "Warum heißt das vierte Feld „Später“?",
- "a5": "Manche nennen es „Eliminieren“ oder „Löschen“. Viele dieser Aufgaben sind aber einen zweiten Blick wert, bevor man sie streicht."
+ "a5": "Manche nennen es „Eliminieren“ oder „Löschen“. Viele dieser Aufgaben sind aber einen zweiten Blick wert, bevor man sie streicht.",
+ "ny_h": "Neustart zum neuen Jahr",
+ "ny_p": "Neun fertige Aufgaben für einen frischen Start im Januar, schon in ihren Feldern. Passe die Texte an dich an.",
+ "ny_go": "Neujahrsaufgaben hinzufügen",
+ "t_ny": "Neujahrsaufgaben hinzugefügt",
+ "ny": ["Eine Sache aus dem letzten Jahr abschließen", "Bezahlen oder kündigen, was im Januar fällig ist", "Ein Ziel für das Jahr wählen und den ersten Schritt aufschreiben", "Den Vorsorgetermin buchen, den ich aufschiebe", "Diese Liste jeden Sonntag durchgehen, 10 Minuten", "Nachrichten beantworten, die über die Feiertage liegen blieben", "Eine Aufgabe abgeben, die jemand anderes übernehmen kann", "Alte Pläne, auf die ich vielleicht zurückkomme", "Fotos vom letzten Jahr sortieren"]
 }

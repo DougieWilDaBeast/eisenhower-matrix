@@ -43,6 +43,11 @@ a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}
 ul{padding-left:22px}li{margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.promise{max-width:620px;margin:0 auto 20px;font-weight:600;text-wrap:balance}
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;border-spacing:0;overflow:hidden;margin:12px 0 18px}
+.cmp th,.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top;line-height:1.45}.cmp td:first-child,.cmp th:first-child{text-align:start}.cmp tr>:nth-child(n+2){width:92px}
+.cmp td:nth-child(n+2){font-weight:700;color:var(--blue)}.cmp th[colspan]{padding-top:20px;font-size:19px}
+@media (max-width:520px){.cmp th,.cmp td{padding:10px 8px}.cmp tr>:nth-child(n+2){width:60px;font-size:15px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
 footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 .langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
@@ -55,6 +60,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/icon-192.png" alt="Icône de l'appli Matrice d'Eisenhower" width="84" height="84">
 <h1>Triez votre liste de tâches par urgence et importance</h1>
 <p class="lead">Une matrice d'Eisenhower gratuite à imprimer, un petit guide pour s'en servir et une appli privée pour Android et iPhone qui fait le tri pour vous.</p>
+<p class="promise">Gratuit. Pas d'abonnement, pas de compte, pas de pub, et vos tâches restent sur votre téléphone. Pro a un seul prix, payé une seule fois.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dsite-fr&amp;hl=fr">Télécharger l'appli sur Google Play</a>
 <a class="btn" href="https://apps.apple.com/app/id6839258150">Télécharger dans l'App Store</a>
 <a class="btn ghost" href="online/">L'utiliser en ligne, gratuitement</a>
@@ -62,7 +68,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </header>
 
 <h2>Qu'est-ce que la matrice d'Eisenhower ?</h2>
-<p>La matrice d'Eisenhower aide à décider quoi faire ensuite en posant deux questions sur chaque tâche : est-elle urgente ? Est-elle importante ? Les réponses placent la tâche dans l'une des quatre cases.</p>
+<p>La matrice d'Eisenhower aide à décider quoi faire ensuite en posant deux questions sur chaque tâche : est-elle urgente ? Est-elle importante ? Les réponses placent la tâche dans l'une des quatre cases. On l'appelle aussi la boîte d'Eisenhower, la matrice des priorités ou la matrice urgent-important.</p>
 <div class="grid">
 <div class="q do"><b>Faire</b><small>Urgent et important</small>Échéances du jour, vrais problèmes. À traiter tout de suite.</div>
 <div class="q sc"><b>Planifier</b><small>Important, pas urgent</small>Santé, organisation, apprentissage, relations. Donnez une date à chacune.</div>
@@ -96,26 +102,33 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/04-bubble.jpg" alt="Bulle de saisie rapide par-dessus une autre appli" width="230" height="409" loading="lazy">
 <img src="../img/07-lock.jpg" alt="Une tâche verrouillée" width="230" height="409" loading="lazy">
 </div>
-<h3>Gratuit</h3>
-<ul>
-<li>La matrice, avec vues calendrier jour et mois</li>
-<li>Balayez une tâche pour la terminer, la reporter, la déplacer ou la supprimer</li>
-<li>Reportez une tâche ou un rappel, de 5 minutes à la semaine prochaine</li>
-<li>Une boîte de notes, et une note en vrac triée en tâches ligne par ligne</li>
-<li>Widgets d'écran d'accueil pour les tâches du jour et l'ajout rapide</li>
-<li>Dictez une tâche, la date et l'heure se remplissent toutes seules</li>
-<li>Sous-tâches, tâches récurrentes, étiquettes, rappels et une heure « à faire à »</li>
-<li>Une revue quotidienne qui passe en revue les tâches en retard une par une</li>
-<li>Export et import de vos données</li>
-</ul>
-<h3>Pro, en un seul paiement</h3>
-<ul>
-<li>Une bulle flottante pour noter une tâche depuis n'importe quelle autre appli</li>
-<li>Ajout groupé : collez une liste et répartissez-la dans les cases</li>
-<li>Sauvegardes automatiques dans le dossier de votre choix</li>
-<li>Verrouillez notes et tâches privées avec un seul mot de passe, stockées chiffrées</li>
-<li>Des sons de rappel pour chaque quadrant et étiquette</li>
-</ul>
+<h3 id="free-and-pro">Ce qui est gratuit et ce qu'ajoute Pro</h3>
+<table class="cmp">
+<thead><tr><th scope="col">Fonction</th><th scope="col">Gratuit</th><th scope="col">Pro</th></tr></thead>
+<tbody>
+<tr><td>La matrice, avec vues calendrier jour et mois</td><td>✓</td><td>✓</td></tr>
+<tr><td>Balayez une tâche pour la terminer, la reporter, la déplacer ou la supprimer</td><td>✓</td><td>✓</td></tr>
+<tr><td>Reportez une tâche ou un rappel, de 5 minutes à la semaine prochaine</td><td>✓</td><td>✓</td></tr>
+<tr><td>Une boîte de notes, et une note en vrac triée en tâches ligne par ligne</td><td>✓</td><td>✓</td></tr>
+<tr><td>Widgets d'écran d'accueil pour les tâches du jour et l'ajout rapide</td><td>✓</td><td>✓</td></tr>
+<tr><td>Dictez une tâche, la date et l'heure se remplissent toutes seules</td><td>✓</td><td>✓</td></tr>
+<tr><td>Sous-tâches, tâches récurrentes, étiquettes, rappels et une heure « à faire à »</td><td>✓</td><td>✓</td></tr>
+<tr><td>Une revue quotidienne qui passe en revue les tâches en retard une par une</td><td>✓</td><td>✓</td></tr>
+<tr><td>Export et import de vos données</td><td>✓</td><td>✓</td></tr>
+<tr><td>Jeux de couleurs : classique, adapté au daltonisme, contraste élevé et calme</td><td>✓</td><td>✓</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="colgroup" colspan="3">Pro, en un seul paiement</th></tr>
+<tr><td>Android: une bulle flottante pour noter une tâche depuis n'importe quelle autre appli</td><td>–</td><td>✓</td></tr>
+<tr><td>iPhone : ajout rapide avec Siri, le bouton Action, le centre de contrôle ou un widget de l'écran verrouillé, sans ouvrir l'appli</td><td>–</td><td>✓</td></tr>
+<tr><td>Ajout groupé : collez une liste et répartissez-la dans les cases</td><td>–</td><td>✓</td></tr>
+<tr><td>Sauvegardes automatiques dans le dossier de votre choix</td><td>–</td><td>✓</td></tr>
+<tr><td>Verrouillez notes et tâches privées avec un seul mot de passe, stockées chiffrées</td><td>–</td><td>✓</td></tr>
+<tr><td>Des sons de rappel pour chaque quadrant et étiquette</td><td>–</td><td>✓</td></tr>
+<tr><td>Vos propres noms pour les quatre cases</td><td>–</td><td>✓</td></tr>
+<tr><td>Quatre jeux de couleurs de plus, vos propres couleurs et des fonds papier ou noir pur</td><td>–</td><td>✓</td></tr>
+</tbody>
+</table>
 <p>Pro s'essaie gratuitement pendant 7 jours, sans carte et sans inscription. Il n'y a pas d'abonnement.</p>
 <h3>Privée dès la conception</h3>
 <p>Pas de compte, pas de pub, pas de pistage, pas de statistiques. Vos tâches restent sur votre téléphone, sauf si vous choisissez de les sauvegarder ou de les partager. Lire la <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">politique de confidentialité (en anglais)</a>. <a href="https://willtoforge.com/eisenhower-matrix/your-data/">Voyez exactement où sont vos données (en anglais).</a></p>
@@ -128,6 +141,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </ul>
 <p>Les autres articles sont en anglais.</p>
 <ul>
+<li><a href="../blog/why-people-give-up-on-to-do-lists.html" hreflang="en">Pourquoi on abandonne ses listes de tâches</a></li>
 <li><a href="../blog/eisenhower-matrix-apps-android.html" hreflang="en">Applis matrice d'Eisenhower pour Android : quoi comparer</a></li>
 <li><a href="../blog/new-year-plan-eisenhower-matrix.html" hreflang="en">Un plan du Nouvel An qui tient au-delà de janvier</a></li>
 <li><a href="../blog/clear-overdue-task-list.html" hreflang="en">Comment vider une liste de tâches en retard</a></li>

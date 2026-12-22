@@ -67,5 +67,10 @@
  "q4": "Yazdırabilir miyim?",
  "a4": "Evet. “{print}” sayfaya yalnızca dört kutuyu ve görevlerinizi koyar. Elle doldurmak üzere boş bir matris için:",
  "q5": "Dördüncü kutunun adı neden Sonraya?",
- "a5": "Bazıları bu kutuya Sil ya da Ele diyor. Bu görevlerin çoğu vazgeçilmeden önce ikinci bir bakışı hak eder."
+ "a5": "Bazıları bu kutuya Sil ya da Ele diyor. Bu görevlerin çoğu vazgeçilmeden önce ikinci bir bakışı hak eder.",
+ "ny_h": "Yeni yıla temiz başlangıç",
+ "ny_p": "Ocak ayına temiz bir başlangıç için kutularına yerleştirilmiş dokuz hazır görev. Metinleri kendinize göre değiştirin.",
+ "ny_go": "Yeni yıl görevlerini ekle",
+ "t_ny": "Yeni yıl görevleri eklendi",
+ "ny": ["Geçen yıldan kalan bir işi bitir", "Ocakta günü gelen ödemeleri yap veya iptal et", "Yıl için bir hedef seç ve ilk adımını yaz", "Ertelediğim sağlık kontrolü için randevu al", "Her pazar bu listeyi gözden geçir, 10 dakika", "Tatilde biriken mesajları yanıtla", "Başkasının yapabileceği bir işi devret", "Belki geri döneceğim eski planlar", "Geçen yılın fotoğraflarını düzenle"]
 }

@@ -58,7 +58,7 @@
 "f5": "Una revisione giornaliera che ti fa scorrere le attività scadute una alla volta",
 "f6": "Esportazione e importazione dei tuoi dati", "n1": "Scorri un'attività per completarla, rimandarla, spostarla o eliminarla", "n2": "Rimanda un'attività o un promemoria, da 5 minuti alla prossima settimana", "n3": "Una casella delle note, e una nota confusa divisa in attività riga per riga",
 "pro_h3": "Pro, un unico pagamento",
-"p1": "Una bolla fluttuante per annotare un'attività da qualsiasi altra app",
+"p1": "Android: una bolla fluttuante per annotare un'attività da qualsiasi altra app",
 "p2": "Aggiungi più attività: incolla una lista e smistala nei riquadri",
 "p3": "Backup automatici in una cartella a tua scelta", "p4": "Blocca note e attività private con una sola password, salvate cifrate", "p5": "Suoni dei promemoria per ogni quadrante ed etichetta",
 "pro_trial": "Puoi provare Pro gratis per 7 giorni, senza carta e senza registrazione. Non c'è nessun abbonamento.",
@@ -105,5 +105,14 @@
 "pdf_de": "Urgente, non importante. Da affidare o sbrigare in fretta.",
 "pdf_ba": "Nessuna delle due. Da rivedere più avanti o lasciar perdere.",
 "pdf_quote": "«Ciò che è importante raramente è urgente e ciò che è urgente raramente è importante».",
-"pdf_credit": "Modello gratuito dell'app Android Matrice di Eisenhower: To-Do"
+"pdf_credit": "Modello gratuito dell'app Android Matrice di Eisenhower: To-Do",
+"promise": "Gratis. Nessun abbonamento, nessun account, nessuna pubblicità, e le tue attività restano sul telefono. Pro ha un solo prezzo e si paga una volta.",
+"aka": "È chiamata anche riquadro di Eisenhower, matrice delle priorità o matrice urgente-importante.",
+"cmp_h3": "Cosa è gratis e cosa aggiunge Pro",
+"cmp_what": "Funzione",
+"f7": "Set di colori: classico, adatto ai daltonici, contrasto elevato e calmo",
+"p6": "I tuoi nomi per i quattro riquadri",
+"p7": "Altri quattro set di colori, colori scelti da te e sfondi carta o nero puro",
+"p8": "iPhone: aggiunta rapida con Siri, il tasto Azione, Centro di Controllo o un widget della schermata di blocco, senza aprire l'app",
+"b7": "Perché si abbandonano le liste di cose da fare"
 }

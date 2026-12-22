@@ -43,6 +43,11 @@ a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}
 ul{padding-left:22px}li{margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.promise{max-width:620px;margin:0 auto 20px;font-weight:600;text-wrap:balance}
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;border-spacing:0;overflow:hidden;margin:12px 0 18px}
+.cmp th,.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top;line-height:1.45}.cmp td:first-child,.cmp th:first-child{text-align:start}.cmp tr>:nth-child(n+2){width:92px}
+.cmp td:nth-child(n+2){font-weight:700;color:var(--blue)}.cmp th[colspan]{padding-top:20px;font-size:19px}
+@media (max-width:520px){.cmp th,.cmp td{padding:10px 8px}.cmp tr>:nth-child(n+2){width:60px;font-size:15px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
 footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 .langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
@@ -55,6 +60,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/icon-192.png" alt="App-icoon van Eisenhower Matrix" width="84" height="84">
 <h1>Sorteer je takenlijst op urgent en belangrijk</h1>
 <p class="lead">Een gratis Eisenhower-matrix om te printen, een korte uitleg en een privé-app voor Android en iPhone die het sorteren voor je doet.</p>
+<p class="promise">Gratis te gebruiken. Geen abonnement, geen account, geen advertenties, en je taken blijven op je telefoon. Pro heeft één prijs, die je één keer betaalt.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dsite-nl&amp;hl=nl">Download de app op Google Play</a>
 <a class="btn" href="https://apps.apple.com/app/id6839258150">Download in de App Store</a>
 <a class="btn ghost" href="online/">Gratis online gebruiken</a>
@@ -62,7 +68,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </header>
 
 <h2>Wat is de Eisenhower-matrix?</h2>
-<p>Met de Eisenhower-matrix bepaal je wat je als volgende doet door over elke taak twee vragen te stellen: is het urgent, en is het belangrijk? De antwoorden zetten de taak in een van vier vakken.</p>
+<p>Met de Eisenhower-matrix bepaal je wat je als volgende doet door over elke taak twee vragen te stellen: is het urgent, en is het belangrijk? De antwoorden zetten de taak in een van vier vakken. Je komt hem ook tegen als Eisenhower-box, prioriteitenmatrix of urgent-belangrijk-matrix.</p>
 <div class="grid">
 <div class="q do"><b>Doen</b><small>Urgent en belangrijk</small>Deadlines van vandaag, echte problemen. Pak deze nu aan.</div>
 <div class="q sc"><b>Plannen</b><small>Belangrijk, niet urgent</small>Gezondheid, planning, leren, relaties. Geef elke taak een datum.</div>
@@ -96,26 +102,33 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/04-bubble.jpg" alt="Bubbel om snel iets toe te voegen, boven een andere app" width="230" height="409" loading="lazy">
 <img src="../img/07-lock.jpg" alt="Een vergrendelde taak" width="230" height="409" loading="lazy">
 </div>
-<h3>Gratis</h3>
-<ul>
-<li>De matrix, met dag- en maandweergave in de kalender</li>
-<li>Veeg over een taak om hem af te vinken, uit te stellen, te verplaatsen of te verwijderen</li>
-<li>Stel een taak of herinnering uit, van 5 minuten tot volgende week</li>
-<li>Een notitie-inbox, en een rommelige notitie regel voor regel omgezet in taken</li>
-<li>Widgets op het startscherm voor de taken van vandaag en snel toevoegen</li>
-<li>Spreek een taak in en de datum en tijd worden ingevuld</li>
-<li>Subtaken, terugkerende taken, labels, herinneringen en een tijd om het te doen</li>
-<li>Een dagelijkse review die achterstallige taken één voor één met je doorloopt</li>
-<li>Je gegevens exporteren en importeren</li>
-</ul>
-<h3>Pro, één betaling</h3>
-<ul>
-<li>Een zwevende bubbel om vanuit elke andere app een taak vast te leggen</li>
-<li>Meerdere taken toevoegen: plak een lijst en verdeel die over de vakken</li>
-<li>Automatische back-ups naar een map die je zelf kiest</li>
-<li>Vergrendel privénotities en -taken met één wachtwoord, versleuteld bewaard</li>
-<li>Herinneringsgeluiden per kwadrant en label</li>
-</ul>
+<h3 id="free-and-pro">Wat gratis is en wat bij Pro hoort</h3>
+<table class="cmp">
+<thead><tr><th scope="col">Functie</th><th scope="col">Gratis</th><th scope="col">Pro</th></tr></thead>
+<tbody>
+<tr><td>De matrix, met dag- en maandweergave in de kalender</td><td>✓</td><td>✓</td></tr>
+<tr><td>Veeg over een taak om hem af te vinken, uit te stellen, te verplaatsen of te verwijderen</td><td>✓</td><td>✓</td></tr>
+<tr><td>Stel een taak of herinnering uit, van 5 minuten tot volgende week</td><td>✓</td><td>✓</td></tr>
+<tr><td>Een notitie-inbox, en een rommelige notitie regel voor regel omgezet in taken</td><td>✓</td><td>✓</td></tr>
+<tr><td>Widgets op het startscherm voor de taken van vandaag en snel toevoegen</td><td>✓</td><td>✓</td></tr>
+<tr><td>Spreek een taak in en de datum en tijd worden ingevuld</td><td>✓</td><td>✓</td></tr>
+<tr><td>Subtaken, terugkerende taken, labels, herinneringen en een tijd om het te doen</td><td>✓</td><td>✓</td></tr>
+<tr><td>Een dagelijkse review die achterstallige taken één voor één met je doorloopt</td><td>✓</td><td>✓</td></tr>
+<tr><td>Je gegevens exporteren en importeren</td><td>✓</td><td>✓</td></tr>
+<tr><td>Kleurensets: klassiek, kleurenblind-vriendelijk, hoog contrast en rustig</td><td>✓</td><td>✓</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="colgroup" colspan="3">Pro, één betaling</th></tr>
+<tr><td>Android: een zwevende bubbel om vanuit elke andere app een taak vast te leggen</td><td>–</td><td>✓</td></tr>
+<tr><td>iPhone: snel toevoegen met Siri, de Actieknop, het bedieningspaneel of een widget op het toegangsscherm, zonder de app te openen</td><td>–</td><td>✓</td></tr>
+<tr><td>Meerdere taken toevoegen: plak een lijst en verdeel die over de vakken</td><td>–</td><td>✓</td></tr>
+<tr><td>Automatische back-ups naar een map die je zelf kiest</td><td>–</td><td>✓</td></tr>
+<tr><td>Vergrendel privénotities en -taken met één wachtwoord, versleuteld bewaard</td><td>–</td><td>✓</td></tr>
+<tr><td>Herinneringsgeluiden per kwadrant en label</td><td>–</td><td>✓</td></tr>
+<tr><td>Je eigen namen voor de vier vakken</td><td>–</td><td>✓</td></tr>
+<tr><td>Vier extra kleurensets, je eigen kleuren en een achtergrond van papier of echt zwart</td><td>–</td><td>✓</td></tr>
+</tbody>
+</table>
 <p>Pro probeer je 7 dagen gratis, zonder kaart en zonder aanmelden. Er is geen abonnement.</p>
 <h3>Privé vanaf het begin</h3>
 <p>Geen account, geen advertenties, geen tracking en geen analytics. Je taken blijven op je telefoon, tenzij je zelf kiest om ze te back-uppen of te delen. Lees het <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">privacybeleid (in het Engels)</a>. <a href="https://willtoforge.com/eisenhower-matrix/your-data/">Lees precies waar je gegevens staan (in het Engels).</a></p>
@@ -128,6 +141,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </ul>
 <p>De andere artikelen zijn in het Engels.</p>
 <ul>
+<li><a href="../blog/why-people-give-up-on-to-do-lists.html" hreflang="en">Waarom mensen hun to-dolijst opgeven</a></li>
 <li><a href="../blog/eisenhower-matrix-apps-android.html" hreflang="en">Eisenhower-matrix-apps voor Android: waar je op let</a></li>
 <li><a href="../blog/new-year-plan-eisenhower-matrix.html" hreflang="en">Een nieuwjaarsplan dat januari overleeft</a></li>
 <li><a href="../blog/clear-overdue-task-list.html" hreflang="en">Zo ruim je een lijst met achterstallige taken op</a></li>

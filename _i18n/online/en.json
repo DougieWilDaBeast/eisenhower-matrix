@@ -67,5 +67,10 @@
  "q4": "Can I print it?",
  "a4": "Yes. \"{print}\" puts just the four boxes and your tasks on the page. For a blank one to fill in by hand:",
  "q5": "Why is the fourth box called Backlog?",
- "a5": "Some versions call it Delete or Eliminate. Many of these tasks are worth a second look before you drop them, so Backlog is kinder."
+ "a5": "Some versions call it Delete or Eliminate. Many of these tasks are worth a second look before you drop them, so Backlog is kinder.",
+ "ny_h": "New Year reset",
+ "ny_p": "Nine ready-made tasks for a fresh start in January, already in their boxes. Change the words to suit you.",
+ "ny_go": "Add the New Year tasks",
+ "t_ny": "New Year tasks added",
+ "ny": ["Finish one thing left over from last year", "Pay or cancel anything due in January", "Pick one goal for the year and write its first step", "Book the check-up I keep putting off", "Look over this list every Sunday, 10 minutes", "Reply to messages that piled up over the holidays", "Hand over one job someone else could do", "Old plans I might come back to", "Sort last year's photos"]
 }

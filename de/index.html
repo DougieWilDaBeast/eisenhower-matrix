@@ -43,6 +43,11 @@ a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}
 ul{padding-left:22px}li{margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.promise{max-width:620px;margin:0 auto 20px;font-weight:600;text-wrap:balance}
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;border-spacing:0;overflow:hidden;margin:12px 0 18px}
+.cmp th,.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top;line-height:1.45}.cmp td:first-child,.cmp th:first-child{text-align:start}.cmp tr>:nth-child(n+2){width:92px}
+.cmp td:nth-child(n+2){font-weight:700;color:var(--blue)}.cmp th[colspan]{padding-top:20px;font-size:19px}
+@media (max-width:520px){.cmp th,.cmp td{padding:10px 8px}.cmp tr>:nth-child(n+2){width:60px;font-size:15px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
 footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 .langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
@@ -55,6 +60,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/icon-192.png" alt="App-Symbol der Eisenhower-Matrix" width="84" height="84">
 <h1>Sortiere deine To-do-Liste nach dringend und wichtig</h1>
 <p class="lead">Eine kostenlose Eisenhower-Matrix zum Ausdrucken, eine kurze Anleitung und eine private App für Android und iPhone, die das Sortieren für dich übernimmt.</p>
+<p class="promise">Kostenlos nutzbar. Kein Abo, kein Konto, keine Werbung, und deine Aufgaben bleiben auf deinem Handy. Pro hat einen Preis und wird einmal bezahlt.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dsite-de&amp;hl=de">App bei Google Play holen</a>
 <a class="btn" href="https://apps.apple.com/app/id6839258150">Im App Store laden</a>
 <a class="btn ghost" href="online/">Kostenlos online nutzen</a>
@@ -62,7 +68,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </header>
 
 <h2>Was ist die Eisenhower-Matrix?</h2>
-<p>Die Eisenhower-Matrix hilft dir zu entscheiden, was du als Nächstes tust. Du stellst jeder Aufgabe zwei Fragen: Ist sie dringend? Ist sie wichtig? Die Antworten ordnen die Aufgabe einem von vier Feldern zu.</p>
+<p>Die Eisenhower-Matrix hilft dir zu entscheiden, was du als Nächstes tust. Du stellst jeder Aufgabe zwei Fragen: Ist sie dringend? Ist sie wichtig? Die Antworten ordnen die Aufgabe einem von vier Feldern zu. Sie heißt auch Eisenhower-Prinzip, Prioritätenmatrix oder Dringend-Wichtig-Matrix.</p>
 <div class="grid">
 <div class="q do"><b>Erledigen</b><small>Dringend und wichtig</small>Fristen von heute, echte Probleme. Sofort angehen.</div>
 <div class="q sc"><b>Planen</b><small>Wichtig, nicht dringend</small>Gesundheit, Planung, Lernen, Beziehungen. Gib jeder Aufgabe ein Datum.</div>
@@ -96,26 +102,33 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/04-bubble.jpg" alt="Schnellerfassungs-Bubble über einer anderen App" width="230" height="409" loading="lazy">
 <img src="../img/07-lock.jpg" alt="Eine gesperrte Aufgabe" width="230" height="409" loading="lazy">
 </div>
-<h3>Kostenlos</h3>
-<ul>
-<li>Die Matrix, mit Tages- und Monatsansicht im Kalender</li>
-<li>Wische über eine Aufgabe, um sie zu erledigen, zu verschieben, zu verlagern oder zu löschen</li>
-<li>Aufgaben und Erinnerungen verschieben, von 5 Minuten bis nächste Woche</li>
-<li>Ein Notiz-Eingang, und eine wirre Notiz wird Zeile für Zeile zu Aufgaben</li>
-<li>Widgets für den Startbildschirm mit den Aufgaben von heute und Schnellerfassung</li>
-<li>Sprich eine Aufgabe ein, und Datum und Uhrzeit werden ausgefüllt</li>
-<li>Unteraufgaben, wiederkehrende Aufgaben, Labels, Erinnerungen und eine „Erledigen um“-Zeit</li>
-<li>Ein Tagesrückblick, der überfällige Aufgaben einzeln mit dir durchgeht</li>
-<li>Export und Import deiner Daten</li>
-</ul>
-<h3>Pro, eine einmalige Zahlung</h3>
-<ul>
-<li>Eine schwebende Bubble, mit der du aus jeder anderen App heraus eine Aufgabe erfasst</li>
-<li>Mehrere hinzufügen: Liste einfügen und auf die Felder verteilen</li>
-<li>Automatische Sicherungen in einen Ordner deiner Wahl</li>
-<li>Private Notizen und Aufgaben mit einem Passwort sperren, verschlüsselt gespeichert</li>
-<li>Erinnerungstöne für jeden Quadranten und jedes Label</li>
-</ul>
+<h3 id="free-and-pro">Was kostenlos ist und was zu Pro gehört</h3>
+<table class="cmp">
+<thead><tr><th scope="col">Funktion</th><th scope="col">Kostenlos</th><th scope="col">Pro</th></tr></thead>
+<tbody>
+<tr><td>Die Matrix, mit Tages- und Monatsansicht im Kalender</td><td>✓</td><td>✓</td></tr>
+<tr><td>Wische über eine Aufgabe, um sie zu erledigen, zu verschieben, zu verlagern oder zu löschen</td><td>✓</td><td>✓</td></tr>
+<tr><td>Aufgaben und Erinnerungen verschieben, von 5 Minuten bis nächste Woche</td><td>✓</td><td>✓</td></tr>
+<tr><td>Ein Notiz-Eingang, und eine wirre Notiz wird Zeile für Zeile zu Aufgaben</td><td>✓</td><td>✓</td></tr>
+<tr><td>Widgets für den Startbildschirm mit den Aufgaben von heute und Schnellerfassung</td><td>✓</td><td>✓</td></tr>
+<tr><td>Sprich eine Aufgabe ein, und Datum und Uhrzeit werden ausgefüllt</td><td>✓</td><td>✓</td></tr>
+<tr><td>Unteraufgaben, wiederkehrende Aufgaben, Labels, Erinnerungen und eine „Erledigen um“-Zeit</td><td>✓</td><td>✓</td></tr>
+<tr><td>Ein Tagesrückblick, der überfällige Aufgaben einzeln mit dir durchgeht</td><td>✓</td><td>✓</td></tr>
+<tr><td>Export und Import deiner Daten</td><td>✓</td><td>✓</td></tr>
+<tr><td>Farbsets: Klassisch, Farbenblind-freundlich, Hoher Kontrast und Ruhig</td><td>✓</td><td>✓</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="colgroup" colspan="3">Pro, eine einmalige Zahlung</th></tr>
+<tr><td>Android: eine schwebende Bubble, mit der du aus jeder anderen App heraus eine Aufgabe erfasst</td><td>–</td><td>✓</td></tr>
+<tr><td>iPhone: schnell hinzufügen mit Siri, der Aktionstaste, dem Kontrollzentrum oder einem Sperrbildschirm-Widget, ohne die App zu öffnen</td><td>–</td><td>✓</td></tr>
+<tr><td>Mehrere hinzufügen: Liste einfügen und auf die Felder verteilen</td><td>–</td><td>✓</td></tr>
+<tr><td>Automatische Sicherungen in einen Ordner deiner Wahl</td><td>–</td><td>✓</td></tr>
+<tr><td>Private Notizen und Aufgaben mit einem Passwort sperren, verschlüsselt gespeichert</td><td>–</td><td>✓</td></tr>
+<tr><td>Erinnerungstöne für jeden Quadranten und jedes Label</td><td>–</td><td>✓</td></tr>
+<tr><td>Eigene Namen für die vier Felder</td><td>–</td><td>✓</td></tr>
+<tr><td>Vier weitere Farbsets, eigene Farben und Hintergründe in Papier oder echtem Schwarz</td><td>–</td><td>✓</td></tr>
+</tbody>
+</table>
 <p>Pro kannst du 7 Tage lang kostenlos testen, ohne Karte und ohne Anmeldung. Es gibt kein Abo.</p>
 <h3>Privat von Grund auf</h3>
 <p>Kein Konto, keine Werbung, kein Tracking und keine Analyse. Deine Aufgaben bleiben auf deinem Handy, außer du sicherst oder teilst sie selbst. Lies die <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">Datenschutzerklärung (Englisch)</a>. <a href="https://willtoforge.com/eisenhower-matrix/your-data/">Hier steht genau, wo deine Daten liegen (auf Englisch).</a></p>
@@ -128,6 +141,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </ul>
 <p>Die übrigen Artikel sind auf Englisch.</p>
 <ul>
+<li><a href="../blog/why-people-give-up-on-to-do-lists.html" hreflang="en">Warum Menschen ihre To-do-Listen aufgeben</a></li>
 <li><a href="../blog/eisenhower-matrix-apps-android.html" hreflang="en">Eisenhower-Matrix-Apps für Android: worauf du achten solltest</a></li>
 <li><a href="../blog/new-year-plan-eisenhower-matrix.html" hreflang="en">Ein Neujahrsplan, der länger als bis Februar hält</a></li>
 <li><a href="../blog/clear-overdue-task-list.html" hreflang="en">So räumst du eine überfällige Aufgabenliste auf</a></li>

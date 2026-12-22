@@ -43,6 +43,11 @@ a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}
 ul{padding-left:22px}li{margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.promise{max-width:620px;margin:0 auto 20px;font-weight:600;text-wrap:balance}
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;border-spacing:0;overflow:hidden;margin:12px 0 18px}
+.cmp th,.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top;line-height:1.45}.cmp td:first-child,.cmp th:first-child{text-align:start}.cmp tr>:nth-child(n+2){width:92px}
+.cmp td:nth-child(n+2){font-weight:700;color:var(--blue)}.cmp th[colspan]{padding-top:20px;font-size:19px}
+@media (max-width:520px){.cmp th,.cmp td{padding:10px 8px}.cmp tr>:nth-child(n+2){width:60px;font-size:15px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
 footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 .langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
@@ -55,6 +60,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/icon-192.png" alt="Ícone da app Matriz de Eisenhower" width="84" height="84">
 <h1>Organize a sua lista de tarefas por urgente e importante</h1>
 <p class="lead">Uma matriz de Eisenhower gratuita para imprimir, um pequeno guia para a usar e uma app privada para Android e iPhone que faz a triagem por si.</p>
+<p class="promise">Grátis. Sem subscrição, sem conta, sem anúncios, e as suas tarefas ficam no seu telemóvel. O Pro tem um só preço, pago uma vez.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dsite-pt&amp;hl=pt-PT">Obter a app no Google Play</a>
 <a class="btn" href="https://apps.apple.com/app/id6839258150">Descarregar na App Store</a>
 <a class="btn ghost" href="online/">Usar online, grátis</a>
@@ -62,7 +68,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </header>
 
 <h2>O que é a matriz de Eisenhower?</h2>
-<p>A matriz de Eisenhower é uma forma de decidir o que fazer a seguir, fazendo duas perguntas sobre cada tarefa: é urgente? É importante? As respostas colocam a tarefa num de quatro quadros.</p>
+<p>A matriz de Eisenhower é uma forma de decidir o que fazer a seguir, fazendo duas perguntas sobre cada tarefa: é urgente? É importante? As respostas colocam a tarefa num de quatro quadros. Também é conhecida como caixa de Eisenhower, matriz de prioridades ou matriz urgente-importante.</p>
 <div class="grid">
 <div class="q do"><b>Fazer</b><small>Urgente e importante</small>Prazos de hoje, problemas reais. Tratar já.</div>
 <div class="q sc"><b>Agendar</b><small>Importante, não urgente</small>Saúde, planeamento, aprendizagem, relações. Dê uma data a cada uma.</div>
@@ -96,26 +102,33 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/04-bubble.jpg" alt="Bolha de captura rápida por cima de outra app" width="230" height="409" loading="lazy">
 <img src="../img/07-lock.jpg" alt="Uma tarefa bloqueada" width="230" height="409" loading="lazy">
 </div>
-<h3>Grátis</h3>
-<ul>
-<li>A matriz, com vistas de calendário diária e mensal</li>
-<li>Deslize uma tarefa para a concluir, adiar, mover ou eliminar</li>
-<li>Adie uma tarefa ou um lembrete, de 5 minutos à próxima semana</li>
-<li>Uma caixa de notas, e uma nota desarrumada transformada em tarefas linha a linha</li>
-<li>Widgets no ecrã principal para as tarefas de hoje e adição rápida</li>
-<li>Diga uma tarefa em voz alta e a data e a hora ficam preenchidas</li>
-<li>Subtarefas, tarefas recorrentes, etiquetas, lembretes e uma hora para a fazer</li>
-<li>Uma revisão diária que percorre as tarefas em atraso uma de cada vez</li>
-<li>Exportação e importação dos seus dados</li>
-</ul>
-<h3>Pro, um único pagamento</h3>
-<ul>
-<li>Uma bolha flutuante para registar uma tarefa a partir de qualquer outra app</li>
-<li>Adicionar várias tarefas: cole uma lista e distribua-a pelos quadros</li>
-<li>Cópias de segurança automáticas para uma pasta à sua escolha</li>
-<li>Bloqueie notas e tarefas privadas com uma palavra-passe, guardadas encriptadas</li>
-<li>Sons de lembrete para cada quadrante e etiqueta</li>
-</ul>
+<h3 id="free-and-pro">O que é grátis e o que o Pro acrescenta</h3>
+<table class="cmp">
+<thead><tr><th scope="col">Função</th><th scope="col">Grátis</th><th scope="col">Pro</th></tr></thead>
+<tbody>
+<tr><td>A matriz, com vistas de calendário diária e mensal</td><td>✓</td><td>✓</td></tr>
+<tr><td>Deslize uma tarefa para a concluir, adiar, mover ou eliminar</td><td>✓</td><td>✓</td></tr>
+<tr><td>Adie uma tarefa ou um lembrete, de 5 minutos à próxima semana</td><td>✓</td><td>✓</td></tr>
+<tr><td>Uma caixa de notas, e uma nota desarrumada transformada em tarefas linha a linha</td><td>✓</td><td>✓</td></tr>
+<tr><td>Widgets no ecrã principal para as tarefas de hoje e adição rápida</td><td>✓</td><td>✓</td></tr>
+<tr><td>Diga uma tarefa em voz alta e a data e a hora ficam preenchidas</td><td>✓</td><td>✓</td></tr>
+<tr><td>Subtarefas, tarefas recorrentes, etiquetas, lembretes e uma hora para a fazer</td><td>✓</td><td>✓</td></tr>
+<tr><td>Uma revisão diária que percorre as tarefas em atraso uma de cada vez</td><td>✓</td><td>✓</td></tr>
+<tr><td>Exportação e importação dos seus dados</td><td>✓</td><td>✓</td></tr>
+<tr><td>Conjuntos de cores: clássico, adequado a daltónicos, contraste elevado e calmo</td><td>✓</td><td>✓</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="colgroup" colspan="3">Pro, um único pagamento</th></tr>
+<tr><td>Android: uma bolha flutuante para registar uma tarefa a partir de qualquer outra app</td><td>–</td><td>✓</td></tr>
+<tr><td>iPhone: adição rápida com a Siri, o botão Ação, a central de controlo ou um widget do ecrã bloqueado, sem abrir a app</td><td>–</td><td>✓</td></tr>
+<tr><td>Adicionar várias tarefas: cole uma lista e distribua-a pelos quadros</td><td>–</td><td>✓</td></tr>
+<tr><td>Cópias de segurança automáticas para uma pasta à sua escolha</td><td>–</td><td>✓</td></tr>
+<tr><td>Bloqueie notas e tarefas privadas com uma palavra-passe, guardadas encriptadas</td><td>–</td><td>✓</td></tr>
+<tr><td>Sons de lembrete para cada quadrante e etiqueta</td><td>–</td><td>✓</td></tr>
+<tr><td>Os seus próprios nomes para os quatro quadros</td><td>–</td><td>✓</td></tr>
+<tr><td>Mais quatro conjuntos de cores, cores à sua escolha e fundos em papel ou preto puro</td><td>–</td><td>✓</td></tr>
+</tbody>
+</table>
 <p>Pode experimentar o Pro grátis durante 7 dias, sem cartão e sem registo. Não há subscrição.</p>
 <h3>Privada de raiz</h3>
 <p>Sem conta, sem anúncios, sem rastreio e sem análises. As suas tarefas ficam no seu telemóvel, a não ser que escolha fazer uma cópia de segurança ou partilhá-las. Leia a <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">política de privacidade (em inglês)</a>. <a href="https://willtoforge.com/eisenhower-matrix/your-data/">Veja exatamente onde ficam os seus dados (em inglês).</a></p>
@@ -128,6 +141,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </ul>
 <p>Os outros artigos estão em inglês.</p>
 <ul>
+<li><a href="../blog/why-people-give-up-on-to-do-lists.html" hreflang="en">Porque desistimos das listas de tarefas</a></li>
 <li><a href="../blog/eisenhower-matrix-apps-android.html" hreflang="en">Apps de matriz de Eisenhower para Android: o que comparar</a></li>
 <li><a href="../blog/new-year-plan-eisenhower-matrix.html" hreflang="en">Um plano de Ano Novo que dura para lá de janeiro</a></li>
 <li><a href="../blog/clear-overdue-task-list.html" hreflang="en">Como limpar uma lista de tarefas em atraso</a></li>

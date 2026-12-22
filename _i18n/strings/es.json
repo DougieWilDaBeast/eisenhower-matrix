@@ -43,7 +43,7 @@
 "f5": "Una revisión diaria que repasa contigo las tareas vencidas una a una",
 "f6": "Exportar e importar tus datos", "n1": "Desliza una tarea para completarla, posponerla, moverla o borrarla", "n2": "Pospón una tarea o un aviso, de 5 minutos a la semana que viene", "n3": "Una bandeja de notas, y una nota caótica convertida en tareas línea a línea",
 "pro_h3": "Pro, un solo pago",
-"p1": "Una burbuja flotante para apuntar una tarea desde cualquier otra app",
+"p1": "Android: una burbuja flotante para apuntar una tarea desde cualquier otra app",
 "p2": "Añadir varias tareas: pega una lista y repártela entre las casillas",
 "p3": "Copias de seguridad automáticas en la carpeta que elijas", "p4": "Bloquea notas y tareas privadas con una contraseña, guardadas cifradas", "p5": "Sonidos de aviso para cada cuadrante y etiqueta",
 "pro_trial": "Puedes probar Pro gratis durante 7 días, sin tarjeta y sin registrarte. No hay suscripción.",
@@ -75,5 +75,14 @@
 "pdf_de": "Urgente, no importante. Pásalo a alguien o hazlo rápido.",
 "pdf_ba": "Ninguna de las dos. Revísalo más adelante o déjalo estar.",
 "pdf_quote": "«Lo importante rara vez es urgente y lo urgente rara vez es importante».",
-"pdf_credit": "Plantilla gratis de la app para Android Matriz de Eisenhower: Tareas"
+"pdf_credit": "Plantilla gratis de la app para Android Matriz de Eisenhower: Tareas",
+"promise": "Gratis. Sin suscripción, sin cuenta, sin anuncios, y tus tareas se quedan en tu teléfono. Pro tiene un solo precio y se paga una vez.",
+"aka": "También se conoce como caja de Eisenhower, matriz de prioridades o matriz urgente-importante.",
+"cmp_h3": "Qué es gratis y qué incluye Pro",
+"cmp_what": "Función",
+"f7": "Juegos de colores: clásico, apto para daltonismo, alto contraste y tranquilo",
+"p6": "Tus propios nombres para las cuatro casillas",
+"p7": "Cuatro juegos de colores más, tus propios colores y fondos de papel o negro puro",
+"p8": "iPhone: añade rápido con Siri, el botón de acción, el centro de control o un widget de la pantalla de bloqueo, sin abrir la app",
+"b7": "Por qué abandonamos las listas de tareas"
 }

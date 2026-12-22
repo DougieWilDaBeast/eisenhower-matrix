@@ -43,6 +43,11 @@ a{color:var(--blue)}.btn{display:inline-block;background:var(--blue);color:#fff;
 .shots{display:flex;gap:14px;overflow-x:auto;padding:6px 0 14px}.shots img{width:230px;height:auto;border-radius:18px;flex:none}
 ul{padding-left:22px}li{margin:6px 0}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:16px 0}
+.promise{max-width:620px;margin:0 auto 20px;font-weight:600;text-wrap:balance}
+.cmp{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:16px;border-spacing:0;overflow:hidden;margin:12px 0 18px}
+.cmp th,.cmp td{padding:11px 14px;border-bottom:1px solid var(--line);text-align:center;vertical-align:top;line-height:1.45}.cmp td:first-child,.cmp th:first-child{text-align:start}.cmp tr>:nth-child(n+2){width:92px}
+.cmp td:nth-child(n+2){font-weight:700;color:var(--blue)}.cmp th[colspan]{padding-top:20px;font-size:19px}
+@media (max-width:520px){.cmp th,.cmp td{padding:10px 8px}.cmp tr>:nth-child(n+2){width:60px;font-size:15px}}
 details{border-bottom:1px solid var(--line);padding:12px 0}summary{font-weight:700;cursor:pointer}
 footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 .langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
@@ -55,6 +60,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/icon-192.png" alt="Значок приложения «Матрица Эйзенхауэра»" width="84" height="84">
 <h1>Распределите список дел по срочности и важности</h1>
 <p class="lead">Бесплатная матрица Эйзенхауэра для печати, короткое руководство и приватное приложение для Android и iPhone, которое распределит задачи за вас.</p>
+<p class="promise">Пользоваться можно бесплатно. Без подписки, аккаунта и рекламы, а задачи остаются на вашем телефоне. У Pro одна цена, и платите вы один раз.</p>
 <a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&referrer=utm_source%3Dwebsite%26utm_medium%3Dbadge%26utm_campaign%3Dsite-ru&amp;hl=ru">Скачать приложение в Google Play</a>
 <a class="btn" href="https://apps.apple.com/app/id6839258150">Загрузить в App Store</a>
 <a class="btn ghost" href="online/">Открыть онлайн бесплатно</a>
@@ -62,7 +68,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </header>
 
 <h2>Что такое матрица Эйзенхауэра?</h2>
-<p>Матрица Эйзенхауэра помогает решить, что делать дальше. О каждой задаче нужно задать два вопроса: срочная ли она и важная ли она? Ответы помещают задачу в один из четырёх квадратов.</p>
+<p>Матрица Эйзенхауэра помогает решить, что делать дальше. О каждой задаче нужно задать два вопроса: срочная ли она и важная ли она? Ответы помещают задачу в один из четырёх квадратов. Её также называют квадратом Эйзенхауэра, матрицей приоритетов или матрицей «срочно — важно».</p>
 <div class="grid">
 <div class="q do"><b>Сделать</b><small>Срочно и важно</small>Сегодняшние сроки, настоящие проблемы. Займитесь ими сейчас.</div>
 <div class="q sc"><b>Запланировать</b><small>Важно, но не срочно</small>Здоровье, планирование, учёба, отношения. Назначьте каждой задаче дату.</div>
@@ -96,26 +102,33 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 <img src="../img/04-bubble.jpg" alt="Плавающая кнопка быстрой записи поверх другого приложения" width="230" height="409" loading="lazy">
 <img src="../img/07-lock.jpg" alt="Заблокированная задача" width="230" height="409" loading="lazy">
 </div>
-<h3>Бесплатно</h3>
-<ul>
-<li>Матрица с календарём на день и на месяц</li>
-<li>Смахните задачу, чтобы выполнить, отложить, перенести или удалить её</li>
-<li>Откладывайте задачу или напоминание — от 5 минут до следующей недели</li>
-<li>Входящие для заметок, а хаотичная заметка построчно превращается в задачи</li>
-<li>Виджеты на главном экране с задачами на сегодня и быстрым добавлением</li>
-<li>Произнесите задачу, и дата и время заполнятся сами</li>
-<li>Подзадачи, повторяющиеся задачи, метки, напоминания и время «сделать в»</li>
-<li>Обзор дня, который проводит по просроченным задачам по одной</li>
-<li>Экспорт и импорт ваших данных</li>
-</ul>
-<h3>Pro, один платёж</h3>
-<ul>
-<li>Плавающая кнопка, чтобы записать задачу из любого другого приложения</li>
-<li>Добавление нескольких задач: вставьте список и разложите его по квадратам</li>
-<li>Автоматические резервные копии в выбранную вами папку</li>
-<li>Блокируйте личные заметки и задачи одним паролем, они хранятся в зашифрованном виде</li>
-<li>Звуки напоминаний для каждого квадранта и метки</li>
-</ul>
+<h3 id="free-and-pro">Что бесплатно, а что входит в Pro</h3>
+<table class="cmp">
+<thead><tr><th scope="col">Функция</th><th scope="col">Бесплатно</th><th scope="col">Pro</th></tr></thead>
+<tbody>
+<tr><td>Матрица с календарём на день и на месяц</td><td>✓</td><td>✓</td></tr>
+<tr><td>Смахните задачу, чтобы выполнить, отложить, перенести или удалить её</td><td>✓</td><td>✓</td></tr>
+<tr><td>Откладывайте задачу или напоминание — от 5 минут до следующей недели</td><td>✓</td><td>✓</td></tr>
+<tr><td>Входящие для заметок, а хаотичная заметка построчно превращается в задачи</td><td>✓</td><td>✓</td></tr>
+<tr><td>Виджеты на главном экране с задачами на сегодня и быстрым добавлением</td><td>✓</td><td>✓</td></tr>
+<tr><td>Произнесите задачу, и дата и время заполнятся сами</td><td>✓</td><td>✓</td></tr>
+<tr><td>Подзадачи, повторяющиеся задачи, метки, напоминания и время «сделать в»</td><td>✓</td><td>✓</td></tr>
+<tr><td>Обзор дня, который проводит по просроченным задачам по одной</td><td>✓</td><td>✓</td></tr>
+<tr><td>Экспорт и импорт ваших данных</td><td>✓</td><td>✓</td></tr>
+<tr><td>Цветовые наборы: классический, для дальтоников, высокий контраст и спокойный</td><td>✓</td><td>✓</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="colgroup" colspan="3">Pro, один платёж</th></tr>
+<tr><td>Android: плавающая кнопка, чтобы записать задачу из любого другого приложения</td><td>–</td><td>✓</td></tr>
+<tr><td>iPhone: быстрое добавление через Siri, кнопку действия, Пункт управления или виджет на экране блокировки, не открывая приложение</td><td>–</td><td>✓</td></tr>
+<tr><td>Добавление нескольких задач: вставьте список и разложите его по квадратам</td><td>–</td><td>✓</td></tr>
+<tr><td>Автоматические резервные копии в выбранную вами папку</td><td>–</td><td>✓</td></tr>
+<tr><td>Блокируйте личные заметки и задачи одним паролем, они хранятся в зашифрованном виде</td><td>–</td><td>✓</td></tr>
+<tr><td>Звуки напоминаний для каждого квадранта и метки</td><td>–</td><td>✓</td></tr>
+<tr><td>Свои названия для четырёх квадратов</td><td>–</td><td>✓</td></tr>
+<tr><td>Ещё четыре цветовых набора, свои цвета и фон «Бумага» или «Чистый чёрный»</td><td>–</td><td>✓</td></tr>
+</tbody>
+</table>
 <p>Pro можно бесплатно попробовать 7 дней, без карты и без регистрации. Подписки нет.</p>
 <h3>Приватность по умолчанию</h3>
 <p>Без аккаунта, рекламы, слежки и аналитики. Ваши задачи остаются на телефоне, если только вы сами не решите сделать резервную копию или поделиться ими. Прочитайте <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">политику конфиденциальности (на английском)</a>. <a href="https://willtoforge.com/eisenhower-matrix/your-data/">Подробно о том, где хранятся ваши данные (на английском).</a></p>
@@ -128,6 +141,7 @@ footer{margin:60px 0 40px;color:var(--mute);font-size:15px;text-align:center}
 </ul>
 <p>Остальные статьи на английском языке.</p>
 <ul>
+<li><a href="../blog/why-people-give-up-on-to-do-lists.html" hreflang="en">Почему люди бросают списки дел</a></li>
 <li><a href="../blog/eisenhower-matrix-apps-android.html" hreflang="en">Приложения с матрицей Эйзенхауэра для Android: что сравнить</a></li>
 <li><a href="../blog/new-year-plan-eisenhower-matrix.html" hreflang="en">Новогодний план, который переживёт январь</a></li>
 <li><a href="../blog/clear-overdue-task-list.html" hreflang="en">Как разобрать список просроченных задач</a></li>
