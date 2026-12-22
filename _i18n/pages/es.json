@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Plantilla de la matriz de Eisenhower: PDF gratis para imprimir (A4 y US Letter)",
+  "description": "Plantillas gratis de la matriz de Eisenhower para imprimir: las cuatro casillas clásicas y un planificador semanal con el Top 3 de hoy. En PDF, sin registro y sin correo.",
+  "h1": "Plantilla gratis de la matriz de Eisenhower",
+  "lead": "Dos plantillas para imprimir que puedes descargar, imprimir y compartir gratis. Sin registro y sin dar tu correo. Elige las cuatro casillas clásicas o el planificador semanal con el Top 3 de hoy.",
+  "classic": [
+   "Matriz clásica (horizontal)",
+   "Cuatro casillas con líneas, un espacio para la fecha y un recordatorio breve de lo que va en cada una."
+  ],
+  "weekly": [
+   "Mi semana, ordenada (vertical)",
+   "El Top 3 de hoy, las cuatro casillas y líneas «Cuando ___, voy a ___» que dan un momento concreto a cada tarea de Planificar."
+  ],
+  "alts": [
+   "Matriz de Eisenhower para imprimir con cuatro casillas: Hacer, Planificar, Delegar y Pendiente",
+   "Planificador semanal para imprimir con el Top 3 de hoy y líneas Cuando, voy a en la casilla Planificar"
+  ],
+  "how": "Cómo rellenarla en diez minutos",
+  "steps": [
+   [
+    "Primero, vacía la cabeza.",
+    "Escribe todas las tareas en un papel antes de tocar la plantilla. Ordenar es más fácil cuando no queda nada escondido."
+   ],
+   [
+    "Hazle dos preguntas a cada tarea.",
+    "¿Es <em>importante</em>, es decir, hace avanzar algo que te importa? ¿Es <em>urgente</em>, es decir, tiene un coste real si espera? Las dos cosas: Hacer. Solo importante: Planificar. Solo urgente: Delegar. Ninguna: Pendiente."
+   ],
+   [
+    "Mantén Hacer corta.",
+    "Si hay más de unas pocas tareas, algunas solo hacen ruido. Cámbialas de casilla."
+   ],
+   [
+    "Dale un momento a cada tarea de Planificar.",
+    "En la hoja semanal, escríbelo así: «Cuando termine de comer el martes, voy a escribir la primera página». Una tarea sin momento suele quedarse ahí."
+   ],
+   [
+    "Elige tres para hoy,",
+    "primero de Hacer y luego de Planificar. Vuelve a ordenar en uno o dos días: las tareas cambian de casilla cuando se acercan los plazos."
+   ]
+  ],
+  "why": "Por qué ayuda una matriz",
+  "why_p": [
+   "Un equipo dirigido por Meng Zhu, de la Universidad Johns Hopkins, descubrió que tendemos a elegir las tareas urgentes antes que las importantes, incluso cuando la importante compensa más. Lo llamaron el <em>efecto de mera urgencia</em>. Era más fuerte en quienes se sienten ocupados y se reducía cuando se recordaba, en el momento de elegir, lo que aportaba cada tarea (Zhu, Yang y Hsee, <cite>Journal of Consumer Research</cite>, 2018). Escribir «importante» y «urgente» como dos preguntas distintas hace justo eso.",
+   "Las líneas «Cuando ___, voy a ___» vienen de la investigación sobre las <em>intenciones de implementación</em>: en 94 estudios, quienes decidían de antemano cuándo y dónde actuar cumplían más a menudo que quienes solo se fijaban la meta (Gollwitzer y Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "¿De verdad es gratis?",
+    "Sí. Imprime todas las que quieras, para ti, una clase o un equipo. Si la compartes, enlaza esta página en lugar de volver a subir los archivos, así todo el mundo tendrá la última versión."
+   ],
+   [
+    "¿Puedo rellenarla en el ordenador o la tableta?",
+    "Sí. La matriz online funciona en el navegador, sin registro. También puedes abrir el PDF en cualquier app que permita escribir sobre archivos PDF."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "Mi semana, ordenada",
+  "week": "Semana del:",
+  "top3": "Top 3 de hoy",
+  "pick": "Elige primero de Hacer. Con tres basta.",
+  "when": "Cuando",
+  "will": "voy a",
+  "schedule": "Importante, no urgente. Dale un momento a cada una.",
+  "rows": "Fila de arriba: importante. Fila de abajo: no importante.",
+  "free": "Gratis en willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 de diciembre de 2026",
+ "examples": {
+  "title": "50 ejemplos de la matriz de Eisenhower: tareas reales ordenadas",
+  "description": "50 tareas cotidianas del trabajo, la casa, los estudios y la salud, cada una en su casilla: Hacer, Planificar, Delegar o Pendiente.",
+  "lead": "La matriz de Eisenhower es fácil de explicar y difícil de aplicar. El problema empieza con la primera tarea real. Aquí tienes 50 tareas corrientes repartidas en las cuatro casillas, y lo que nos dice el patrón.",
+  "remind": "Un repaso rápido de las dos preguntas. <strong>Importante</strong> significa que hace avanzar algo que te importa. <strong>Urgente</strong> significa que tiene un coste real si no se hace pronto. Las dos cosas llevan a Hacer. Solo importante, a Planificar. Solo urgente, a Delegar. Ninguna, a Pendiente, que hay quien llama Eliminar.",
+  "sections": [
+   [
+    "En el trabajo",
+    [
+     "Corregir la factura que un cliente espera hoy",
+     "Responder a la pregunta de tu jefa antes de la reunión de las 14:00",
+     "Llamar al cliente cuyo pedido se perdió"
+    ],
+    [
+     "Escribir el plan del próximo trimestre",
+     "Aprender la función de la hoja de cálculo que ahorraría una hora a la semana",
+     "Quedar con la persona con la que vas a trabajar todo el año",
+     "Actualizar el currículum mientras tienes fresco el último proyecto"
+    ],
+    [
+     "Buscar una sala de reuniones para el jueves",
+     "Rellenar el informe de estado semanal",
+     "Contestar una pregunta que otra persona del equipo conoce mejor"
+    ],
+    [
+     "Ordenar la unidad compartida",
+     "Leer el informe de 40 páginas que nadie te ha pedido",
+     "Renombrar archivos antiguos para que coincidan"
+    ]
+   ],
+   [
+    "En casa",
+    [
+     "Pagar la factura de la luz que vence mañana",
+     "Recoger la receta antes de que cierre la farmacia",
+     "Llamar al fontanero por la fuga"
+    ],
+    [
+     "Pedir cita para la revisión del dentista",
+     "Renovar el pasaporte que caduca en primavera",
+     "Programar una transferencia periódica para ahorrar",
+     "Planificar el domingo las cenas de la semana"
+    ],
+    [
+     "Esperar un paquete, si de todos modos hay otra persona en casa",
+     "Devolver los libros, si alguien de casa pasa por la biblioteca",
+     "Comprar bolsas de basura: apúntalas en la lista compartida"
+    ],
+    [
+     "Ordenar diez años de fotos del móvil",
+     "Volver a pintar el trastero",
+     "Poner la estantería por orden alfabético"
+    ]
+   ],
+   [
+    "Estudios",
+    [
+     "Terminar el trabajo que se entrega a medianoche",
+     "Repasar el tema del examen de mañana",
+     "Escribir a la profesora antes de que acabe el plazo de la prórroga"
+    ],
+    [
+     "Empezar el proyecto que se entrega en tres semanas",
+     "Hacer un examen antiguo cada sábado",
+     "Ir a la tutoría sobre el tema que siempre evitas",
+     "Pasar los apuntes a una página por capítulo"
+    ],
+    [
+     "Reservar la sala de estudio: pídeselo a quien esté en el campus",
+     "Imprimir los apuntes: repartidlo en el grupo",
+     "Averiguar el aula del examen: pregunta en el chat de clase"
+    ],
+    [
+     "Poner un color a cada carpeta",
+     "Volver a ver una clase que ya entiendes",
+     "Comparar cinco apps de notas"
+    ]
+   ],
+   [
+    "Salud y personas",
+    [
+     "Llamar a alguien que está pasando una mala semana",
+     "Reponer la medicación que se acaba en dos días"
+    ],
+    [
+     "Tres paseos a la semana, con días concretos",
+     "Pedir cita para la revisión de la vista",
+     "Organizar una visita a tus padres",
+     "Dormirte a las once si al día siguiente trabajas"
+    ],
+    [
+     "Elegir el restaurante: que decida quien tenga más ganas",
+     "Recoger el dinero del regalo de grupo: repartidlo"
+    ],
+    [
+     "Buscar un gimnasio nuevo al que no te vas a apuntar este mes",
+     "Contestar a todos los mensajes de un chat de grupo",
+     "Reorganizar el botiquín"
+    ]
+   ]
+  ],
+  "common": "Lo que tienen en común los ejemplos",
+  "points": [
+   [
+    "Hacer es corta.",
+    "Cada tarea de Hacer tiene un plazo real de uno o dos días y un coste real si se te pasa. Si en tu casilla hay diez cosas, algunas solo hacen ruido."
+   ],
+   [
+    "En Planificar es donde mejora la vida.",
+    "Nada de esa casilla te va a gritar. Por eso cada tarea necesita una fecha. Una tarea de Planificar sin fecha es un deseo."
+   ],
+   [
+    "Para Delegar no hace falta tener empleados.",
+    "Si no hay nadie a quien pasarle la tarea, la casilla sigue sirviendo: hazla rápido, hazla sin buscar la perfección, compártela o júntala con otras tareas pequeñas."
+   ],
+   [
+    "Pendiente es sincera.",
+    "La mayoría de esas tareas están muy bien. Simplemente no son para este mes. Escribirlas en la cuarta casilla es la forma de dejar de cargar con ellas."
+   ]
+  ],
+  "move": [
+   "La misma tarea puede moverse",
+   "Renovar el pasaporte está en Planificar en enero y acaba en Hacer la semana antes del vuelo. Así funciona la matriz. Lo que planificas pronto se mantiene tranquilo. Lo que dejas estar se vuelve urgente solo, normalmente en mal momento.",
+   "Por eso conviene volver a ordenar cada uno o dos días. Son un par de minutos, y es la parte que casi todo el mundo se salta."
+  ],
+  "try": [
+   "Pruébalo con tu propia lista",
+   "Escribe todo lo que tienes en la cabeza y luego dale dos respuestas a cada tarea. Puedes hacerlo en el navegador, en papel o en la app. Las tres opciones son gratis y sin cuenta."
+  ]
+ },
+ "urgent": {
+  "title": "Urgente o importante: 10 tareas que acaban en la casilla equivocada",
+  "description": "La diferencia entre urgente e importante, con diez tareas cotidianas que mucha gente clasifica mal y tres preguntas que lo aclaran.",
+  "h1": "¿Urgente o importante? Diez tareas que solemos clasificar mal",
+  "lead": "Urgente e importante parecen lo mismo hasta que ordenas una lista real. Aquí tienes diez tareas que mucha gente pone en la casilla equivocada, y dónde encajan mejor.",
+  "tests": "Las dos pruebas",
+  "urgent": [
+   "Urgente:",
+   "¿tiene un coste real si no se hace pronto? Un plazo perdido, un recargo, alguien que se queda atascado."
+  ],
+  "important": [
+   "Importante:",
+   "¿hace avanzar algo que te importa? Salud, dinero, personas, un trabajo del que sentirte orgulloso."
+  ],
+  "gap": "La urgencia se nota enseguida. La importancia es silenciosa. Por esa diferencia existe la matriz, y por eso estas diez se clasifican mal.",
+  "ten": "Diez tareas que solemos clasificar mal",
+  "labels": [
+   "Parece:",
+   "Mejor:"
+  ],
+  "tasks": [
+   [
+    "Contestar el correo según llega",
+    "do",
+    "Delegar, o a horas fijas",
+    "Un mensaje nuevo parece urgente porque es nuevo. Casi ningún correo tiene un coste si espera tres horas. Míralo dos o tres veces al día a horas fijas y esa sensación desaparece."
+   ],
+   [
+    "Hacer ejercicio",
+    "ba",
+    "Planificar",
+    "Nunca tiene plazo, así que nunca gana a lo que sí lo tiene. Esa es la señal de una tarea de Planificar. Ponle días concretos."
+   ],
+   [
+    "Una reunión que ha convocado otra persona",
+    "do",
+    "A menudo, Delegar",
+    "Tiene hora de inicio, así que parece urgente. Pregúntate qué pasa si no estás. Si la respuesta es «nada», manda una nota o pide el resumen."
+   ],
+   [
+    "Una llamada de un número desconocido",
+    "do",
+    "Delegar",
+    "Un teléfono que suena es lo urgente sin importancia en estado puro. Si es importante, dejarán un mensaje."
+   ],
+   [
+    "Hacer copia de tus fotos",
+    "ba",
+    "Planificar",
+    "Hoy no cuesta nada dejarlo; un día cualquiera costará muchísimo. Las tareas que protegen de desastres raros son importantes y nunca urgentes."
+   ],
+   [
+    "Una oferta que acaba esta noche",
+    "do",
+    "Pendiente",
+    "El plazo es de la tienda, no tuyo. Si ayer no lo querías, el reloj no lo hace importante."
+   ],
+   [
+    "Planificar la semana que viene",
+    "ba",
+    "Planificar",
+    "Veinte minutos un viernes o un domingo. Es la tarea que mantiene pequeña la casilla Hacer, y la primera que se cae en una semana cargada."
+   ],
+   [
+    "Un favor para alguien del trabajo, «cuando tengas un momento»",
+    "do",
+    "Delegar, o Planificar con fecha",
+    "Ser amable es importante. Dejar tu trabajo a medias, no. Ponle una hora y dísela."
+   ],
+   [
+    "Aprender algo para el trabajo que quieres",
+    "ba",
+    "Planificar",
+    "Importante para los próximos cinco años y urgente ningún día. Una hora a la semana en un día fijo vale más que la idea de «ponerse algún día»."
+   ],
+   [
+    "Una factura que vence en tres semanas",
+    "do",
+    "Planificar",
+    "Es importante y todavía no es urgente. Ponle una fecha unos días antes del vencimiento, o págala ya si tardas menos de dos minutos."
+   ]
+  ],
+  "three": "Tres preguntas que resuelven casi todos los casos",
+  "questions": [
+   [
+    "¿Quién puso el plazo?",
+    "Si no fuiste tú ni alguien a quien debas responder, puede que solo sea urgente."
+   ],
+   [
+    "¿Qué pasa si esto espera una semana?",
+    "Si la respuesta sincera es «nada», no es urgente."
+   ],
+   [
+    "¿Te alegrarías dentro de un año de haberlo hecho?",
+    "Si la respuesta es sí, es importante, aunque nadie te lo pida."
+   ]
+  ],
+  "rule": [
+   "Una regla práctica para la casilla Hacer",
+   "Si hay más de unas pocas tareas en Hacer, vuelve a mirar. Algunas solo son urgentes. Una casilla Hacer llena suele significar que el mes pasado se descuidó Planificar."
+  ],
+  "more": "Más ejemplos ordenados:"
+ }
+}

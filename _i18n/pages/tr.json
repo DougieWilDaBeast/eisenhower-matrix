@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Eisenhower Matrisi şablonu: ücretsiz yazdırılabilir PDF (A4 ve US Letter)",
+  "description": "Ücretsiz yazdırılabilir Eisenhower Matrisi şablonları: klasik dört kutu ve bugünün ilk 3 işini içeren haftalık plan. PDF, kayıt ve e-posta gerekmez.",
+  "h1": "Ücretsiz Eisenhower Matrisi şablonu",
+  "lead": "Ücretsiz indirip yazdırabileceğiniz ve paylaşabileceğiniz iki şablon. Kayıt ya da e-posta adresi gerekmez. Klasik dört kutuyu ya da bugünün ilk 3 işini içeren haftalık planı seçin.",
+  "classic": [
+   "Klasik matris (yatay)",
+   "Çizgili dört kutu, tarih alanı ve her kutuya ne gireceğini anlatan kısa bir hatırlatma."
+  ],
+  "weekly": [
+   "Haftam, düzenli (dikey)",
+   "Bugünün ilk 3 işi, dört kutu ve Planla kutusundaki her göreve bir zaman veren “Ne zaman, ne yapacağım” satırları."
+  ],
+  "alts": [
+   "Dört kutulu yazdırılabilir Eisenhower Matrisi: Yap, Planla, Devret ve Sonraya",
+   "Bugünün ilk 3 işi ve Planla kutusunda ne zaman, ne yapacağım satırları olan yazdırılabilir haftalık plan"
+  ],
+  "how": "On dakikada nasıl doldurulur",
+  "steps": [
+   [
+    "Önce zihninizi boşaltın.",
+    "Şablona dokunmadan önce tüm görevleri bir kâğıda yazın. Hiçbir şey saklanmadığında ayırmak daha kolaydır."
+   ],
+   [
+    "Her göreve iki soru sorun.",
+    "<em>Önemli</em> mi, yani değer verdiğiniz bir şeyi ilerletiyor mu? <em>Acil</em> mi, yani beklerse gerçek bir bedeli var mı? İkisi de evetse Yap. Yalnızca önemliyse Planla. Yalnızca acilse Devret. Hiçbiri değilse Sonraya."
+   ],
+   [
+    "Yap kutusunu kısa tutun.",
+    "İçinde birkaç görevden fazlası varsa, bazıları yalnızca gürültü yapıyordur. Onları taşıyın."
+   ],
+   [
+    "Planla kutusundaki her göreve bir zaman verin.",
+    "Haftalık sayfaya örneğin şöyle yazın: “Salı günü öğle yemeğini bitirince ilk sayfayı yazacağım.” Zamanı olmayan görev genellikle orada kalır."
+   ],
+   [
+    "Bugün için üç görev seçin,",
+    "önce Yap, sonra Planla kutusundan. Bir iki gün sonra yeniden ayırın: son tarihler yaklaştıkça görevler kutu değiştirir."
+   ]
+  ],
+  "why": "Matris neden işe yarar",
+  "why_p": [
+   "Johns Hopkins Üniversitesi'nden Meng Zhu'nun yönettiği bir ekip, önemli görev daha çok kazandırsa bile insanların acil görevleri önemli olanlara tercih etme eğiliminde olduğunu buldu. Buna <em>mere urgency effect</em>, yani salt aciliyet etkisi dediler. Etki, kendini meşgul hissedenlerde daha güçlüydü; seçim anında her görevin getirisi hatırlatıldığında ise azaldı (Zhu, Yang ve Hsee, <cite>Journal of Consumer Research</cite>, 2018). “Önemli” ve “acil” sorularını ayrı ayrı yazmak tam da bunu yapar.",
+   "“Ne zaman, ne yapacağım” satırları <em>uygulama niyetleri</em> araştırmalarından geliyor: 94 çalışmada, ne zaman ve nerede harekete geçeceğine önceden karar verenler, yalnızca hedef koyanlardan daha sık sonuca ulaştı (Gollwitzer ve Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "Gerçekten ücretsiz mi?",
+    "Evet. Kendiniz, bir sınıf ya da ekip için istediğiniz kadar yazdırın. Paylaşırken dosyaları yeniden yüklemek yerine bu sayfaya bağlantı verin, böylece herkes en son sürümü alır."
+   ],
+   [
+    "Bilgisayarda ya da tablette doldurabilir miyim?",
+    "Evet. Çevrimiçi matris tarayıcınızda çalışır, kayıt gerekmez. PDF'yi, PDF üzerine yazmaya izin veren herhangi bir uygulamada da açabilirsiniz."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "Haftam, düzenli",
+  "week": "Hafta:",
+  "top3": "Bugünün ilk 3 işi",
+  "pick": "Önce Yap kutusundan seçin. Üç tane yeter.",
+  "when": "Ne zaman",
+  "will": "Ne yapacağım",
+  "schedule": "Önemli, acil değil. Her birine bir zaman verin.",
+  "rows": "Üst sıra: önemli. Alt sıra: önemli değil.",
+  "free": "Ücretsiz: willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 Aralık 2026",
+ "examples": {
+  "title": "50 Eisenhower Matrisi örneği: kutulara ayrılmış gerçek görevler",
+  "description": "İş, ev, ders ve sağlıkla ilgili 50 günlük görev, her biri kendi kutusunda: Yap, Planla, Devret ya da Sonraya.",
+  "lead": "Eisenhower Matrisi'ni anlatmak kolay, uygulamak zordur. Zorluk ilk gerçek görevle başlar. İşte dört kutuya ayrılmış 50 sıradan görev ve bu tablonun bize söyledikleri.",
+  "remind": "İki soruyu kısaca hatırlayalım. <strong>Önemli</strong>, değer verdiğiniz bir şeyi ilerletmesi demektir. <strong>Acil</strong>, yakında yapılmazsa gerçek bir bedeli olması demektir. İkisi birden Yap kutusuna gider. Yalnızca önemli olan Planla, yalnızca acil olan Devret kutusuna. Hiçbiri değilse Sonraya, bazılarının deyişiyle Sil.",
+  "sections": [
+   [
+    "İşte",
+    [
+     "Müşterinin bugün beklediği faturayı düzelt",
+     "Saat 14.00'teki toplantıdan önce yöneticinin sorusunu yanıtla",
+     "Siparişi kaybolan müşteriyi geri ara"
+    ],
+    [
+     "Gelecek çeyreğin planını yaz",
+     "Haftada bir saat kazandıracak tablo işlevini öğren",
+     "Yıl boyunca birlikte çalışacağın iş arkadaşınla görüşme ayarla",
+     "Son proje hâlâ tazeyken özgeçmişini güncelle"
+    ],
+    [
+     "Perşembe için toplantı odası bul",
+     "Haftalık durum formunu doldur",
+     "Ekipte bir başkasının daha iyi bildiği bir soruyu yanıtla"
+    ],
+    [
+     "Ortak klasörü topla",
+     "Kimsenin istemediği 40 sayfalık raporu oku",
+     "Eski dosyaları birbirine uyacak şekilde yeniden adlandır"
+    ]
+   ],
+   [
+    "Evde",
+    [
+     "Son günü yarın olan elektrik faturasını öde",
+     "Eczane kapanmadan ilaçları al",
+     "Sızıntı için tesisatçıyı ara"
+    ],
+    [
+     "Diş kontrolü için randevu al",
+     "İlkbaharda süresi dolacak pasaportu yenile",
+     "Birikim için otomatik ödeme talimatı ver",
+     "Pazar günü haftanın akşam yemeklerini planla"
+    ],
+    [
+     "Kargoyu beklemek, evde zaten başka biri varsa",
+     "Kitapları iade etmek, ev arkadaşın kütüphanenin önünden geçiyorsa",
+     "Çöp poşeti almak: ortak alışveriş listesine ekle"
+    ],
+    [
+     "On yıllık telefon fotoğraflarını ayır",
+     "Kulübeyi yeniden boya",
+     "Kitaplığı alfabetik sıraya diz"
+    ]
+   ],
+   [
+    "Ders",
+    [
+     "Gece yarısına kadar teslim edilecek ödevi bitir",
+     "Yarınki sınavın konusunu tekrar et",
+     "Ek süre başvurusu bitmeden hocaya yaz"
+    ],
+    [
+     "Üç hafta sonra teslim edilecek projeye başla",
+     "Her cumartesi bir çıkmış sınav çöz",
+     "Sürekli kaçındığın konu için hocanın görüşme saatine git",
+     "Notlarını bölüm başına bir sayfaya indir"
+    ],
+    [
+     "Grup çalışma odasını ayırtmak: kampüste kim varsa ona sor",
+     "Ders notlarını yazdırmak: grupla paylaşın",
+     "Sınav salonunu öğrenmek: sınıf grubuna sor"
+    ],
+    [
+     "Her klasöre bir renk ver",
+     "Zaten anladığın bir dersi yeniden izle",
+     "Beş not uygulamasını karşılaştır"
+    ]
+   ],
+   [
+    "Sağlık ve insanlar",
+    [
+     "Zor bir hafta geçiren arkadaşını ara",
+     "İki gün içinde bitecek ilacı yenile"
+    ],
+    [
+     "Haftada üç yürüyüş, günleri belli",
+     "Göz muayenesi için randevu al",
+     "Annenle babanı ziyaret etmeyi planla",
+     "Ertesi gün iş varsa on birde uyu"
+    ],
+    [
+     "Restoranı seçmek: en hevesli olan karar versin",
+     "Ortak hediye için para toplamak: işi bölüşün"
+    ],
+    [
+     "Bu ay yazılmayacağın yeni bir spor salonu araştır",
+     "Grup sohbetindeki her mesajı yanıtla",
+     "İlaç dolabını yeniden düzenle"
+    ]
+   ]
+  ],
+  "common": "Örneklerin ortak yanı",
+  "points": [
+   [
+    "Yap kutusu kısadır.",
+    "Oradaki her görevin bir iki gün içinde gerçek bir son tarihi ve kaçırılırsa gerçek bir bedeli vardır. Kutunuzda on iş varsa, bazıları yalnızca gürültü yapıyordur."
+   ],
+   [
+    "Hayat Planla kutusunda güzelleşir.",
+    "O kutudaki hiçbir şey size seslenmez. Bu yüzden her birinin bir tarihe ihtiyacı var. Tarihi olmayan bir plan yalnızca bir dilektir."
+   ],
+   [
+    "Devret için çalışanınız olması gerekmez.",
+    "Görevi verecek kimse yoksa kutunun yine de bir anlamı var: hızlı yapın, kusursuz olmasına uğraşmayın, paylaşın ya da öteki küçük işlerle birleştirin."
+   ],
+   [
+    "Sonraya dürüst bir kutudur.",
+    "Oradaki işlerin çoğu gayet güzel işlerdir. Yalnızca bu aya ait değillerdir. Onları dördüncü kutuya yazmak, aklınızda taşımayı bırakmanın yoludur."
+   ]
+  ],
+  "move": [
+   "Aynı görev yer değiştirebilir",
+   "Pasaport yenilemek ocakta Planla kutusundadır, uçuştan önceki hafta Yap kutusuna düşer. Matris tam da böyle çalışır. Erken planladığınız işler sakin kalır. Bıraktığınız işler kendiliğinden, genellikle de kötü bir zamanda acil olur.",
+   "Bu yüzden her gün ya da iki günde bir yeniden ayırın. Birkaç dakika sürer ve çoğu kişinin atladığı kısım budur."
+  ],
+  "try": [
+   "Kendi listenizle deneyin",
+   "Aklınızdaki her şeyi yazın, sonra her göreve iki yanıt verin. Bunu tarayıcıda, kâğıtta ya da uygulamada yapabilirsiniz. Üçü de ücretsizdir ve hesap gerekmez."
+  ]
+ },
+ "urgent": {
+  "title": "Acil mi, önemli mi: yanlış kutuya konan 10 görev",
+  "description": "Acil ile önemli arasındaki fark, çoğu kişinin yanlış ayırdığı on günlük görev ve durumu netleştiren üç soruyla.",
+  "h1": "Acil mi, önemli mi? Sık yanlış sınıflandırılan on görev",
+  "lead": "Acil ve önemli, gerçek bir listeyi ayırana kadar aynı şey gibi gelir. İşte çoğu kişinin yanlış kutuya koyduğu on görev ve daha iyi uydukları yerler.",
+  "tests": "İki sınama",
+  "urgent": [
+   "Acil:",
+   "Yakında yapılmazsa gerçek bir bedeli var mı? Kaçan bir son tarih, bir ceza, işi yarım kalan biri."
+  ],
+  "important": [
+   "Önemli:",
+   "Değer verdiğiniz bir şeyi ilerletiyor mu? Sağlık, para, insanlar, gurur duyduğunuz bir iş."
+  ],
+  "gap": "Aciliyet hemen hissedilir. Önem ise sessizdir. Matris bu fark yüzünden var ve bu on görev de bu yüzden yanlış yere gidiyor.",
+  "ten": "Sık yanlış sınıflandırılan on görev",
+  "labels": [
+   "Hissettirdiği:",
+   "Daha iyisi:"
+  ],
+  "tasks": [
+   [
+    "E-postaları geldikçe yanıtlamak",
+    "do",
+    "Devret ya da belirli saatler",
+    "Yeni bir mesaj, yeni olduğu için acil gelir. E-postaların çoğu üç saat beklese bir şey olmaz. Günde iki üç kez belirli saatlerde bakın, aciliyet hissi geçer."
+   ],
+   [
+    "Spor yapmak",
+    "ba",
+    "Planla",
+    "Hiçbir zaman son tarihi olmaz, bu yüzden son tarihi olan işlere hep yenilir. Planla kutusuna ait bir görevi böyle tanırsınız. Günlerini belirleyin."
+   ],
+   [
+    "Başkasının düzenlediği bir toplantı",
+    "do",
+    "Çoğu zaman Devret",
+    "Bir başlangıç saati vardır, bu yüzden acil gelir. Siz orada olmazsanız ne olacağını sorun. Yanıt “hiçbir şey” ise bir not gönderin ya da özetini isteyin."
+   ],
+   [
+    "Bilinmeyen bir numaradan gelen arama",
+    "do",
+    "Devret",
+    "Çalan telefon, önemsiz aciliyetin en saf hâlidir. Önemliyse mesaj bırakırlar."
+   ],
+   [
+    "Fotoğrafları yedeklemek",
+    "ba",
+    "Planla",
+    "Bugün ertelemenin bedeli yok, bilinmeyen bir günde ise çok büyük. Nadir felaketlere karşı koruyan işler önemlidir ve hiçbir zaman acil olmaz."
+   ],
+   [
+    "Bu gece biten bir indirim",
+    "do",
+    "Sonraya",
+    "Son tarih mağazanındır, sizin değil. Dün istemediğiniz bir şeyi saat önemli yapmaz."
+   ],
+   [
+    "Gelecek haftayı planlamak",
+    "ba",
+    "Planla",
+    "Cuma ya da pazar günü yirmi dakika. Yap kutusunu küçük tutan görev budur ve yoğun haftada ilk vazgeçilen de odur."
+   ],
+   [
+    "Bir iş arkadaşına iyilik, “bir ara vaktin olursa”",
+    "do",
+    "Devret ya da tarih verip Planla",
+    "Yardımsever olmak önemlidir. Kendi işinizi yarıda bırakmak değildir. Bir saat belirleyin ve ona söyleyin."
+   ],
+   [
+    "İstediğiniz iş için bir beceri öğrenmek",
+    "ba",
+    "Planla",
+    "Önümüzdeki beş yıl için önemli, ama hiçbir gün acil değil. Belli bir günde haftada bir saat, “bir gün başlarım” demekten iyidir."
+   ],
+   [
+    "Üç hafta sonra ödenecek bir fatura",
+    "do",
+    "Planla",
+    "Önemli ama henüz acil değil. Son tarihten birkaç gün öncesine bir tarih verin ya da iki dakikadan kısa sürecekse hemen ödeyin."
+   ]
+  ],
+  "three": "Çoğu durumu çözen üç soru",
+  "questions": [
+   [
+    "Son tarihi kim koydu?",
+    "Siz ya da hesap verdiğiniz biri değilse, yalnızca acil olabilir."
+   ],
+   [
+    "Bu iş bir hafta beklerse ne olur?",
+    "Dürüst yanıt “hiçbir şey” ise acil değildir."
+   ],
+   [
+    "Bir yıl sonra bunu yaptığınıza sevinir misiniz?",
+    "Evetse, kimse istemese bile önemlidir."
+   ]
+  ],
+  "rule": [
+   "Yap kutusu için pratik bir kural",
+   "Yap kutusunda birkaç görevden fazlası varsa yeniden bakın. Bazıları yalnızca acildir. Dolu bir Yap kutusu genellikle geçen ay Planla kutusunun ihmal edildiği anlamına gelir."
+  ],
+  "more": "Ayrılmış başka örnekler:"
+ }
+}

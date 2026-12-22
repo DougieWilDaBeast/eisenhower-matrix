@@ -4,12 +4,15 @@
 Usage (from the repo root):
   python3 _i18n/build.py          # pages + sitemap
   python3 _i18n/build.py --pdf    # also the translated PDF templates (needs node + Playwright with Chromium)
+  python3 _i18n/build.py --planner  # also the translated one-week planners and preview pictures (needs pdftoppm too)
 
 English text lives in _i18n/strings/en.json and the layout in _i18n/template.html.
 index.html (English) is generated too, so edit the template or en.json, not index.html.
 The English PDFs at the repo root are kept as they are and never regenerated.
 """
 import html, json, os, re, sys
+
+import articles
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.join(ROOT, '_i18n')
@@ -67,14 +70,14 @@ def page(lang, s):
         'campaign': 'site' if lang['code'] == 'en' else 'site-' + lang['code'],
         'hl': '&hl=' + lang['play_hl'] if lang['play_hl'] else '',
         'blog_hreflang': '' if lang['code'] == 'en' else ' hreflang="en"',
-        'blog_note': '' if not s['blog_note'] else f'<p>{s["blog_note"]}</p>\n',
+        'english_posts': '' if not s['blog_note'] else f'</ul>\n<p>{s["blog_note"]}</p>\n<ul>\n',
         'pdf_a4': 'eisenhower-matrix-template.pdf',
         'pdf_letter': 'eisenhower-matrix-template-letter.pdf',
         'lang_links': ' '.join(links),
         'structured_data': structured_data(lang),
     })
     # Only these keys may contain markup; everything else is escaped.
-    markup = {'hreflang', 'lang_links', 'blog_note', 'history_p', 'structured_data'}
+    markup = {'hreflang', 'lang_links', 'english_posts', 'history_p', 'structured_data'}
     attrs = {'title', 'description', 'og_desc', 'icon_alt', 'alt1', 'alt2', 'alt3', 'alt4', 'lang_label', 'canonical', 'og_locale', 'lang'}
 
     def sub(m):
@@ -124,12 +127,11 @@ def online_page(lang, home):
         'structured_data': '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>',
         'js_strings': json.dumps(js, ensure_ascii=False).replace('</', '<\\/'),
         'blog_hreflang': '' if en_page else ' hreflang="en"',
-        'blog_note': f'<p>{s["blog_note"]}</p>' if s['blog_note'] else '',
         'hl': '&amp;hl=' + lang['play_hl'] if lang['play_hl'] else '',
     }
     text = dict(s, lang=lang['hreflang'], canonical=url, og_locale=lang['og_locale'], root=root, home='../',
                 campaign='online-tool' if en_page else 'online-tool-' + lang['code'],
-                print_href='../template/' if en_page else '../eisenhower-matrix-template.pdf',
+                print_href='../template/',
                 add_ba=s['add_to'].replace('{box}', s['ba']))
 
     def sub(m):
@@ -161,8 +163,8 @@ html,body{{margin:0;height:100%}}body{{font-family:Inter,sans-serif;color:#111;p
 <div class="cols"><div></div><div>{e['pdf_urgent']}</div><div>{e['pdf_not_urgent']}</div></div>
 <div class="grid">
 <div class="side">{e['pdf_important']}</div>
-<div class="box"><b>{e['do']}</b><small>{e['pdf_do']}</small></div>
-<div class="box"><b>{e['sc']}</b><small>{e['pdf_sc']}</small></div>
+<div class="box"><b>{e['do']}</b><small>{e['pdf_do']}</small><div class="lines">{lines}</div></div>
+<div class="box"><b>{e['sc']}</b><small>{e['pdf_sc']}</small><div class="lines">{lines}</div></div>
 <div class="side">{e['pdf_not_important']}</div>
 <div class="box"><b>{e['de']}</b><small>{e['pdf_de']}</small><div class="lines">{lines}</div></div>
 <div class="box"><b>{e['ba']}</b><small>{e['pdf_ba']}</small><div class="lines">{lines}</div></div>
@@ -190,8 +192,9 @@ def build_pdfs(targets):
 def sitemap():
     old = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
     keep = [u for u in re.findall(r'  <url><loc>[^<]+</loc>.*?</url>', old) if '/blog/' in u or '/backup/' in u or '/your-data/' in u or '/template/' in u]
+    keep = [u for u in keep if not any(f'<loc>{BASE}{p}</loc>' in u or re.search(f'<loc>{BASE}[a-z]+/{p}</loc>', u) for p in articles.PATHS.values())]
     homes = []
-    for sub in ('', 'online/'):
+    for sub in ('', 'online/', *articles.PATHS.values()):
         alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l["hreflang"]}" href="{BASE}{l["dir"]}{sub}"/>' for l in LANGS)
         alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{sub}"/>'
         homes += [f'  <url><loc>{BASE}{l["dir"]}{sub}</loc>{alts}</url>' for l in LANGS]
@@ -212,9 +215,12 @@ def main():
         open(os.path.join(outdir, 'online', 'index.html'), 'w', encoding='utf-8').write(online_page(lang, s))
         if lang['dir']:
             pdf_targets.append((lang, s, outdir))
+    articles.build(ROOT, LANGS)
     sitemap()
     if '--pdf' in sys.argv:
         build_pdfs(pdf_targets)
+    if '--pdf' in sys.argv or '--planner' in sys.argv:
+        articles.build_planners(ROOT, LANGS)
     print('built', ', '.join(l['code'] for l in LANGS))
 
 

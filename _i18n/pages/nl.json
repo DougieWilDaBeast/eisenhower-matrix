@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Eisenhower-matrix sjabloon: gratis pdf om te printen (A4 en US Letter)",
+  "description": "Gratis sjablonen voor de Eisenhower-matrix om te printen: de klassieke vier vakken en een weekplanner met de top 3 voor vandaag. Als pdf, zonder aanmelden en zonder e-mail.",
+  "h1": "Gratis sjabloon voor de Eisenhower-matrix",
+  "lead": "Twee sjablonen om gratis te downloaden, te printen en te delen. Zonder aanmelden en zonder e-mailadres. Kies de klassieke vier vakken of de weekplanner met de top 3 voor vandaag.",
+  "classic": [
+   "Klassieke matrix (liggend)",
+   "Vier vakken met lijnen, een plek voor de datum en een korte geheugensteun over wat in elk vak hoort."
+  ],
+  "weekly": [
+   "Mijn week, gesorteerd (staand)",
+   "De top 3 voor vandaag, de vier vakken en regels met „Als ___, dan ___” die elke taak in Plannen een moment geven."
+  ],
+  "alts": [
+   "Eisenhower-matrix om te printen met vier vakken: Doen, Plannen, Delegeren en Later",
+   "Weekplanner om te printen met de top 3 voor vandaag en als-danregels in het vak Plannen"
+  ],
+  "how": "Zo vul je hem in tien minuten in",
+  "steps": [
+   [
+    "Maak eerst je hoofd leeg.",
+    "Schrijf alle taken op een kladblaadje voordat je het sjabloon aanraakt. Sorteren gaat makkelijker als er niets meer verstopt zit."
+   ],
+   [
+    "Stel elke taak twee vragen.",
+    "Is het <em>belangrijk</em>: helpt het iets vooruit waar je om geeft? Is het <em>urgent</em>: kost het echt iets als het blijft liggen? Allebei is Doen. Alleen belangrijk is Plannen. Alleen urgent is Delegeren. Geen van beide is Later."
+   ],
+   [
+    "Houd Doen kort.",
+    "Staan er meer dan een handvol taken in, dan maken sommige alleen lawaai. Verplaats ze."
+   ],
+   [
+    "Geef elke taak in Plannen een moment.",
+    "Schrijf op het weekblad bijvoorbeeld: „Als ik dinsdag klaar ben met lunchen, dan schrijf ik de eerste pagina.” Een taak zonder moment blijft daar vaak staan."
+   ],
+   [
+    "Kies er drie voor vandaag,",
+    "eerst uit Doen, dan uit Plannen. Sorteer na een dag of twee opnieuw: taken schuiven op als deadlines dichterbij komen."
+   ]
+  ],
+  "why": "Waarom een matrix helpt",
+  "why_p": [
+   "Een team onder leiding van Meng Zhu van Johns Hopkins University ontdekte dat mensen eerder urgente dan belangrijke taken kiezen, zelfs als de belangrijke taak meer oplevert. Ze noemden dat het <em>mere urgency effect</em>, het effect van louter urgentie. Het was sterker bij mensen die zich druk voelen en zwakker als ze op het moment van kiezen werden herinnerd aan wat elke taak oplevert (Zhu, Yang en Hsee, <cite>Journal of Consumer Research</cite>, 2018). Als je „belangrijk” en „urgent” als twee aparte vragen opschrijft, doe je precies dat.",
+   "De regels met „Als ___, dan ___” komen uit onderzoek naar <em>implementatie-intenties</em>: in 94 studies kwamen mensen die vooraf bepaalden wanneer en waar ze iets zouden doen vaker in actie dan mensen die alleen een doel stelden (Gollwitzer en Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "Is het echt gratis?",
+    "Ja. Print er zoveel als je wilt, voor jezelf, een klas of een team. Deel liever een link naar deze pagina dan de bestanden opnieuw te uploaden, dan heeft iedereen de nieuwste versie."
+   ],
+   [
+    "Kan ik hem op een computer of tablet invullen?",
+    "Ja. De online matrix werkt in je browser, zonder aanmelden. Je kunt de pdf ook openen in elke app waarmee je op pdf's kunt schrijven."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "Mijn week, gesorteerd",
+  "week": "Week van:",
+  "top3": "Top 3 voor vandaag",
+  "pick": "Kies eerst uit Doen. Drie is genoeg.",
+  "when": "Als",
+  "will": "dan",
+  "schedule": "Belangrijk, niet urgent. Geef elke taak een moment.",
+  "rows": "Bovenste rij: belangrijk. Onderste rij: niet belangrijk.",
+  "free": "Gratis van willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 december 2026",
+ "examples": {
+  "title": "50 voorbeelden van de Eisenhower-matrix: echte taken gesorteerd",
+  "description": "50 alledaagse taken van werk, thuis, studie en gezondheid, elk in het juiste vak: Doen, Plannen, Delegeren of Later.",
+  "lead": "De Eisenhower-matrix is makkelijk uit te leggen en lastig toe te passen. Het wordt moeilijk bij de eerste echte taak. Hier zijn 50 gewone taken, verdeeld over de vier vakken, en wat het patroon je vertelt.",
+  "remind": "Even de twee vragen op een rij. <strong>Belangrijk</strong> betekent dat het iets vooruithelpt waar je om geeft. <strong>Urgent</strong> betekent dat het echt iets kost als het niet snel gebeurt. Allebei wordt Doen. Alleen belangrijk wordt Plannen. Alleen urgent wordt Delegeren. Geen van beide wordt Later, dat sommigen Schrappen noemen.",
+  "sections": [
+   [
+    "Op het werk",
+    [
+     "De factuur corrigeren waar een klant vandaag op wacht",
+     "De vraag van je leidinggevende beantwoorden voor de vergadering van 14.00 uur",
+     "De klant terugbellen van wie de bestelling zoek is"
+    ],
+    [
+     "Het plan voor het volgende kwartaal schrijven",
+     "De spreadsheetfunctie leren die een uur per week scheelt",
+     "Een afspraak maken met de collega met wie je het hele jaar gaat werken",
+     "Je cv bijwerken nu het laatste project nog vers is"
+    ],
+    [
+     "Een vergaderruimte regelen voor donderdag",
+     "Het wekelijkse statusformulier invullen",
+     "Een vraag beantwoorden waar iemand anders in het team meer van weet"
+    ],
+    [
+     "De gedeelde map opruimen",
+     "Het rapport van 40 pagina's lezen waar niemand je om vroeg",
+     "Oude bestanden hernoemen zodat ze op elkaar lijken"
+    ]
+   ],
+   [
+    "Thuis",
+    [
+     "De energierekening betalen die morgen moet zijn voldaan",
+     "Je medicijnen ophalen voordat de apotheek sluit",
+     "De loodgieter bellen over het lek"
+    ],
+    [
+     "De controle bij de tandarts afspreken",
+     "Het paspoort verlengen dat in het voorjaar verloopt",
+     "Een automatische overschrijving naar je spaarrekening instellen",
+     "Op zondag het avondeten voor de week plannen"
+    ],
+    [
+     "Wachten op een pakje, als er toch al iemand anders thuis is",
+     "De boeken terugbrengen, als een huisgenoot langs de bibliotheek komt",
+     "Nieuwe vuilniszakken kopen: zet ze op de gedeelde boodschappenlijst"
+    ],
+    [
+     "Tien jaar telefoonfoto's uitzoeken",
+     "De schuur opnieuw verven",
+     "De boekenkast op alfabet zetten"
+    ]
+   ],
+   [
+    "Studie",
+    [
+     "Het essay afmaken dat om middernacht binnen moet zijn",
+     "De stof voor de toets van morgen herhalen",
+     "De docent mailen voordat de termijn voor uitstel voorbij is"
+    ],
+    [
+     "Beginnen aan het project dat over drie weken af moet zijn",
+     "Elke zaterdag een oud examen maken",
+     "Naar het spreekuur gaan over het onderwerp dat je steeds ontwijkt",
+     "Je aantekeningen samenvatten op één pagina per hoofdstuk"
+    ],
+    [
+     "De groepsruimte reserveren: vraag wie er op de campus is",
+     "De hand-outs printen: verdeel het in de groep",
+     "De examenzaal opzoeken: vraag het in de klassenchat"
+    ],
+    [
+     "Elke map een kleur geven",
+     "Een college terugkijken dat je al snapt",
+     "Vijf notitie-apps vergelijken"
+    ]
+   ],
+   [
+    "Gezondheid en mensen",
+    [
+     "Iemand bellen die een zware week heeft",
+     "Medicijnen bijbestellen die over twee dagen op zijn"
+    ],
+    [
+     "Drie wandelingen per week, op vaste dagen",
+     "De oogmeting afspreken",
+     "Een bezoek aan je ouders plannen",
+     "Om elf uur slapen als je de volgende dag werkt"
+    ],
+    [
+     "Het restaurant kiezen: laat degene beslissen die er het meeste zin in heeft",
+     "Geld ophalen voor het groepscadeau: verdeel het"
+    ],
+    [
+     "Een nieuwe sportschool zoeken waar je deze maand toch niet lid van wordt",
+     "Op elk bericht in een groepschat reageren",
+     "Het medicijnkastje opnieuw indelen"
+    ]
+   ]
+  ],
+  "common": "Wat de voorbeelden gemeen hebben",
+  "points": [
+   [
+    "Doen is kort.",
+    "Elke taak daar heeft een echte deadline binnen een dag of twee, en het kost echt iets als je die mist. Staan er tien dingen in jouw vak, dan maken sommige alleen lawaai."
+   ],
+   [
+    "In Plannen wordt het leven beter.",
+    "Niets in dat vak gaat ooit om aandacht roepen. Daarom heeft elke taak een datum nodig. Een taak in Plannen zonder datum is een wens."
+   ],
+   [
+    "Voor Delegeren heb je geen personeel nodig.",
+    "Is er niemand aan wie je de taak kunt geven, dan heeft het vak nog steeds zin: doe het snel, doe het expres niet perfect, deel het of combineer het met andere klusjes."
+   ],
+   [
+    "Later is eerlijk.",
+    "De meeste van die taken zijn prima om te doen. Alleen niet deze maand. Als je ze in het vierde vak schrijft, hoef je ze niet meer met je mee te dragen."
+   ]
+  ],
+  "move": [
+   "Dezelfde taak kan verhuizen",
+   "Een paspoort verlengen staat in januari in Plannen en belandt in de week voor de vlucht in Doen. Zo werkt de matrix. Wat je vroeg plant, blijft rustig. Wat je laat liggen, wordt vanzelf urgent, meestal op een slecht moment.",
+   "Sorteer dus elke dag of om de dag opnieuw. Het kost een paar minuten, en het is het deel dat de meeste mensen overslaan."
+  ],
+  "try": [
+   "Probeer het met je eigen lijst",
+   "Schrijf alles op wat er in je hoofd zit en geef elke taak dan twee antwoorden. Dat kan in je browser, op papier of in de app. Alle drie zijn gratis en zonder account."
+  ]
+ },
+ "urgent": {
+  "title": "Urgent of belangrijk: 10 taken die vaak in het verkeerde vak belanden",
+  "description": "Het verschil tussen urgent en belangrijk, aan de hand van tien alledaagse taken die veel mensen verkeerd indelen, en drie vragen die de knoop doorhakken.",
+  "h1": "Urgent of belangrijk? Tien taken die vaak verkeerd worden ingedeeld",
+  "lead": "Urgent en belangrijk klinkt als hetzelfde, tot je een echte lijst sorteert. Hier zijn tien taken die veel mensen in het verkeerde vak zetten, en waar ze beter passen.",
+  "tests": "De twee tests",
+  "urgent": [
+   "Urgent:",
+   "kost het echt iets als dit niet snel gebeurt? Een gemiste deadline, een boete, iemand die niet verder kan."
+  ],
+  "important": [
+   "Belangrijk:",
+   "helpt dit iets vooruit waar je om geeft? Gezondheid, geld, mensen, werk waar je trots op bent."
+  ],
+  "gap": "Urgentie voel je meteen. Belang is stil. Door dat verschil bestaat de matrix, en daarom gaan deze tien vaak mis.",
+  "ten": "Tien taken die vaak verkeerd worden ingedeeld",
+  "labels": [
+   "Voelt als:",
+   "Beter:"
+  ],
+  "tasks": [
+   [
+    "E-mail beantwoorden zodra die binnenkomt",
+    "do",
+    "Delegeren, of op vaste tijden",
+    "Een nieuw bericht voelt urgent omdat het nieuw is. De meeste e-mail kan best drie uur wachten. Kijk twee of drie keer per dag op vaste tijden, en het urgente gevoel verdwijnt."
+   ],
+   [
+    "Sporten",
+    "ba",
+    "Plannen",
+    "Het heeft nooit een deadline, dus het wint nooit van iets dat er wel een heeft. Daaraan herken je een taak voor Plannen. Kies vaste dagen."
+   ],
+   [
+    "Een vergadering die iemand anders heeft gepland",
+    "do",
+    "Vaak Delegeren",
+    "Er staat een begintijd, dus het voelt urgent. Vraag je af wat er gebeurt als je er niet bij bent. Is het antwoord „niets”, stuur dan een berichtje of vraag om de samenvatting."
+   ],
+   [
+    "Een telefoontje van een onbekend nummer",
+    "do",
+    "Delegeren",
+    "Een rinkelende telefoon is de zuiverste vorm van urgent zonder belangrijk. Als het ertoe doet, laten ze een bericht achter."
+   ],
+   [
+    "Een back-up van je foto's maken",
+    "ba",
+    "Plannen",
+    "Vandaag kost uitstel niets, op een onbekende dag heel veel. Taken die beschermen tegen zeldzame rampen zijn belangrijk en nooit urgent."
+   ],
+   [
+    "Een aanbieding die vanavond afloopt",
+    "do",
+    "Later",
+    "De deadline is van de winkel, niet van jou. Als je het gisteren niet wilde, maakt de klok het niet belangrijk."
+   ],
+   [
+    "De komende week plannen",
+    "ba",
+    "Plannen",
+    "Twintig minuten op vrijdag of zondag. Deze taak houdt het vak Doen klein, en is de eerste die sneuvelt in een drukke week."
+   ],
+   [
+    "Een gunst voor een collega, „als je even tijd hebt”",
+    "do",
+    "Delegeren, of Plannen met een datum",
+    "Behulpzaam zijn is belangrijk. Midden in je eigen werk stoppen niet. Kies een tijd en laat weten wanneer."
+   ],
+   [
+    "Iets leren voor de baan die je wilt",
+    "ba",
+    "Plannen",
+    "Belangrijk voor de komende vijf jaar en op geen enkele dag urgent. Een uur per week op een vaste dag is beter dan het plan om er „ooit aan te beginnen”."
+   ],
+   [
+    "Een rekening die over drie weken betaald moet zijn",
+    "do",
+    "Plannen",
+    "Die is belangrijk en nog niet urgent. Geef hem een datum een paar dagen voor de deadline, of betaal nu als het minder dan twee minuten kost."
+   ]
+  ],
+  "three": "Drie vragen die de meeste gevallen oplossen",
+  "questions": [
+   [
+    "Wie heeft de deadline bepaald?",
+    "Was jij dat niet, en ook niet iemand aan wie je verantwoording schuldig bent, dan is het misschien alleen urgent."
+   ],
+   [
+    "Wat gebeurt er als dit een week wacht?",
+    "Is het eerlijke antwoord „niets”, dan is het niet urgent."
+   ],
+   [
+    "Ben je over een jaar blij dat je het hebt gedaan?",
+    "Zo ja, dan is het belangrijk, ook als niemand erom vraagt."
+   ]
+  ],
+  "rule": [
+   "Een vuistregel voor het vak Doen",
+   "Staan er meer dan een handvol taken in Doen, kijk dan nog eens. Sommige zijn alleen urgent. Een vol vak Doen betekent meestal dat Plannen vorige maand is blijven liggen."
+  ],
+  "more": "Meer gesorteerde voorbeelden:"
+ }
+}
