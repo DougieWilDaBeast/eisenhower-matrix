@@ -1,17 +1,14 @@
-// The online matrix. Tasks live in localStorage only; nothing is sent anywhere.
+// The online matrix, shared by every language: the page holds its text in #strings. Tasks live in localStorage only; nothing is sent anywhere.
 (function () {
   'use strict';
   var KEY = 'eisenhower-matrix-online';
-  var NAMES = { do: 'Do', sc: 'Schedule', de: 'Delegate', ba: 'Backlog' };
+  var T = JSON.parse(document.getElementById('strings').textContent);
+  var NAMES = { do: T.do, sc: T.sc, de: T.de, ba: T.ba };
   var ORDER = ['do', 'sc', 'de', 'ba'];
   var DO_LIMIT = 6;
-  var EXAMPLES = [
-    ['do', 'Send the invoice due today'], ['do', 'Call the plumber about the leak'],
-    ['sc', 'Book a dentist check-up'], ['sc', 'Plan next month\'s budget'], ['sc', 'Walk for 30 minutes'],
-    ['de', 'Reply to the meeting invite'], ['de', 'Pick up a parcel'],
-    ['ba', 'Sort old photos'], ['ba', 'Compare phone cases']
-  ];
+  var EXAMPLE_BOXES = ['do', 'do', 'sc', 'sc', 'sc', 'de', 'de', 'ba', 'ba'];
   function $(id) { return document.getElementById(id); }
+  function fill(s, vals) { return s.replace(/\{(\w+)\}/g, function (m, k) { return vals[k]; }); }
 
   var tasks = load();
   var undoState = null, toastTimer = null, dragId = null;
@@ -45,15 +42,15 @@
     var tick = el('input');
     tick.type = 'checkbox';
     tick.checked = t.done;
-    tick.setAttribute('aria-label', 'Done: ' + t.text);
+    tick.setAttribute('aria-label', fill(T.done_x, { task: t.text }));
     tick.onchange = function () { t.done = tick.checked; commit(); focusIn(t.id, 'input'); };
     var words = el('button', 'words', t.text);
     words.type = 'button';
-    words.title = 'Edit';
+    words.title = T.edit;
     words.onclick = function () { edit(words.closest('li'), t); };
     var move = el('select', 'move');
-    move.setAttribute('aria-label', 'Move: ' + t.text);
-    var hint = el('option', '', 'Move');
+    move.setAttribute('aria-label', fill(T.move_x, { task: t.text }));
+    var hint = el('option', '', T.move);
     hint.value = '';
     hint.hidden = true;
     move.appendChild(hint);
@@ -66,12 +63,12 @@
     move.onchange = function () { place(t.id, move.value, null); focusIn(t.id, '.move'); };
     var del = el('button', 'del', '×');
     del.type = 'button';
-    del.setAttribute('aria-label', 'Delete: ' + t.text);
+    del.setAttribute('aria-label', fill(T.delete_x, { task: t.text }));
     del.onclick = function () {
       remember();
       tasks = tasks.filter(function (x) { return x.id !== t.id; });
       commit();
-      toast('Task deleted', true);
+      toast(T.t_deleted, true);
       $('undo').focus();
     };
     [tick, words, move, del].forEach(function (n) { li.appendChild(n); });
@@ -83,7 +80,7 @@
     input.type = 'text';
     input.maxLength = 300;
     input.value = t.text;
-    input.setAttribute('aria-label', 'Edit task');
+    input.setAttribute('aria-label', T.edit_task);
     li.draggable = false;
     li.replaceChild(input, li.querySelector('.words'));
     input.focus();
@@ -96,9 +93,9 @@
       if (!li.isConnected) return;
       var fresh = row(t);
       li.replaceChild(fresh.querySelector('.words'), input);
-      li.querySelector('input[type=checkbox]').setAttribute('aria-label', 'Done: ' + t.text);
-      li.querySelector('.move').setAttribute('aria-label', 'Move: ' + t.text);
-      li.querySelector('.del').setAttribute('aria-label', 'Delete: ' + t.text);
+      li.querySelector('input[type=checkbox]').setAttribute('aria-label', fill(T.done_x, { task: t.text }));
+      li.querySelector('.move').setAttribute('aria-label', fill(T.move_x, { task: t.text }));
+      li.querySelector('.del').setAttribute('aria-label', fill(T.delete_x, { task: t.text }));
       li.draggable = true;
       if (refocus) li.querySelector('.words').focus();
     }
@@ -154,13 +151,13 @@
     if (undoState) tasks = clean(JSON.parse(undoState));
     undoState = null;
     commit();
-    toast('Put back', false);
+    toast(T.t_back, false);
   };
 
   // Adding
   function on(id) { return $(id).getAttribute('aria-pressed') === 'true'; }
   function target() { return on('important') ? (on('urgent') ? 'do' : 'sc') : (on('urgent') ? 'de' : 'ba'); }
-  function label() { $('go').textContent = 'Add to ' + NAMES[target()]; }
+  function label() { $('go').textContent = fill(T.add_to, { box: NAMES[target()] }); }
   ['important', 'urgent'].forEach(function (id) {
     $(id).onclick = function () { $(id).setAttribute('aria-pressed', String(!on(id))); label(); };
   });
@@ -183,7 +180,7 @@
     e.preventDefault();
     remember();
     addAll(lines, target());
-    toast(lines.length + ' tasks added to ' + NAMES[target()], true);
+    toast(fill(T.t_added, { n: lines.length, box: NAMES[target()] }), true);
   };
 
   // Dragging
@@ -225,31 +222,31 @@
   // Buttons under the matrix
   $('examples').onclick = function () {
     remember();
-    tasks = EXAMPLES.map(function (x) { return { id: newId(), text: x[1], box: x[0], done: false }; });
+    tasks = T.ex.map(function (x, i) { return { id: newId(), text: x, box: EXAMPLE_BOXES[i], done: false }; });
     commit();
-    toast('Examples added', true);
+    toast(T.t_examples, true);
   };
   $('copy').onclick = function () {
     var out = ORDER.map(function (q) {
       var mine = tasks.filter(function (t) { return t.box === q; });
-      return NAMES[q] + '\n' + (mine.map(function (t) { return (t.done ? '[x] ' : '[ ] ') + t.text; }).join('\n') || '(empty)');
+      return NAMES[q] + '\n' + (mine.map(function (t) { return (t.done ? '[x] ' : '[ ] ') + t.text; }).join('\n') || T.empty_box);
     }).join('\n\n');
-    var fail = function () { toast('Your browser blocked copying. Print still works.', false); };
+    var fail = function () { toast(T.t_copyfail, false); };
     if (!navigator.clipboard) return fail();
-    navigator.clipboard.writeText(out).then(function () { toast('Copied', false); }, fail);
+    navigator.clipboard.writeText(out).then(function () { toast(T.t_copied, false); }, fail);
   };
   $('print').onclick = function () { window.print(); };
   $('cleardone').onclick = function () {
     remember();
     tasks = tasks.filter(function (t) { return !t.done; });
     commit();
-    toast('Done tasks cleared', true);
+    toast(T.t_cleared, true);
   };
   $('reset').onclick = function () {
     remember();
     tasks = [];
     commit();
-    toast('All tasks cleared', true);
+    toast(T.t_reset, true);
   };
 
   // Keep two open tabs in step.
