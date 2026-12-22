@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the translated home pages, printable PDFs and sitemap.
+"""Build the translated home pages, browser tool pages, printable PDFs and sitemap.
 
 Usage (from the repo root):
   python3 _i18n/build.py          # pages + sitemap
@@ -91,6 +91,56 @@ def page(lang, s):
     return out
 
 
+def online_page(lang, home):
+    """The browser tool. Its own text is in online/<lang>.json; box names, steps and buttons come from the home strings."""
+    def load_online(code):
+        return json.load(open(os.path.join(HERE, 'online', code + '.json'), encoding='utf-8'))
+    own, en = load_online(lang['code']), load_online('en')
+    if set(own) != set(en):
+        sys.exit(f"online/{lang['code']}.json: missing or extra keys {sorted(set(own) ^ set(en))}")
+    s = dict(home, **own)
+    for k, v in own.items():
+        if isinstance(v, str) and k != 'move':
+            s[k] = v.replace('{move}', own['move']).replace('{copy}', own['copy']).replace('{print}', own['print'])
+    url = BASE + lang['dir'] + 'online/'
+    root = '../../' if lang['dir'] else '../'
+    alts = [f'<link rel="alternate" hreflang="{l["hreflang"]}" href="{BASE}{l["dir"]}online/">' for l in LANGS]
+    alts.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}online/">')
+    links = []
+    for l in LANGS:
+        name = html.escape(load(l['code'])['_name'])
+        links.append(f'<span lang="{l["hreflang"]}">{name}</span>' if l is lang else
+                     f'<a href="{root}{l["dir"]}online/" hreflang="{l["hreflang"]}" lang="{l["hreflang"]}">{name}</a>')
+    data = {'@context': 'https://schema.org', '@type': 'WebApplication', 'name': s['h1'], 'description': s['description'],
+            'url': url, 'image': url + 'preview.png', 'inLanguage': lang['hreflang'],
+            'applicationCategory': 'ProductivityApplication', 'operatingSystem': 'Any',
+            'browserRequirements': 'Requires JavaScript', 'isAccessibleForFree': True,
+            'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'}}
+    js = {k: s[k] for k in s if k in ('do', 'sc', 'de', 'ba', 'add_to', 'edit', 'edit_task', 'done_x', 'move', 'move_x',
+                                      'delete_x', 'empty_box', 'ex') or k.startswith('t_')}
+    en_page = lang['code'] == 'en'
+    raw = {
+        'hreflang': '\n'.join(alts), 'lang_links': ' '.join(links),
+        'structured_data': '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False).replace('</', '<\\/') + '</script>',
+        'js_strings': json.dumps(js, ensure_ascii=False).replace('</', '<\\/'),
+        'blog_hreflang': '' if en_page else ' hreflang="en"',
+        'blog_note': f'<p>{s["blog_note"]}</p>' if s['blog_note'] else '',
+        'hl': '&amp;hl=' + lang['play_hl'] if lang['play_hl'] else '',
+    }
+    text = dict(s, lang=lang['hreflang'], canonical=url, og_locale=lang['og_locale'], root=root, home='../',
+                campaign='online-tool' if en_page else 'online-tool-' + lang['code'],
+                print_href='../template/' if en_page else '../eisenhower-matrix-template.pdf',
+                add_ba=s['add_to'].replace('{box}', s['ba']))
+
+    def sub(m):
+        k = m.group(1)
+        if k not in raw and k not in text:
+            sys.exit(f'online template key {k} has no value for {lang["code"]}')
+        return raw[k] if k in raw else html.escape(text[k], quote=False).replace('"', '&quot;')
+
+    return re.sub(r'\{\{(\w+)\}\}', sub, open(os.path.join(HERE, 'online-template.html'), encoding='utf-8').read())
+
+
 def pdf_html(s, letter):
     e = {k: html.escape(v) for k, v in s.items()}
     size = 'letter landscape' if letter else 'A4 landscape'
@@ -139,10 +189,12 @@ def build_pdfs(targets):
 
 def sitemap():
     old = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
-    keep = [u for u in re.findall(r'  <url><loc>[^<]+</loc>.*?</url>', old) if '/blog/' in u or '/backup/' in u or '/your-data/' in u or '/template/' in u or '/online/' in u]
-    alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l["hreflang"]}" href="{BASE}{l["dir"]}"/>' for l in LANGS)
-    alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}"/>'
-    homes = [f'  <url><loc>{BASE}{l["dir"]}</loc>{alts}</url>' for l in LANGS]
+    keep = [u for u in re.findall(r'  <url><loc>[^<]+</loc>.*?</url>', old) if '/blog/' in u or '/backup/' in u or '/your-data/' in u or '/template/' in u]
+    homes = []
+    for sub in ('', 'online/'):
+        alts = ''.join(f'<xhtml:link rel="alternate" hreflang="{l["hreflang"]}" href="{BASE}{l["dir"]}{sub}"/>' for l in LANGS)
+        alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{BASE}{sub}"/>'
+        homes += [f'  <url><loc>{BASE}{l["dir"]}{sub}</loc>{alts}</url>' for l in LANGS]
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
            + '\n'.join(homes + keep) + '\n</urlset>\n')
@@ -156,6 +208,8 @@ def main():
         outdir = os.path.join(ROOT, lang['dir'])
         os.makedirs(outdir, exist_ok=True)
         open(os.path.join(outdir, 'index.html'), 'w', encoding='utf-8').write(page(lang, s))
+        os.makedirs(os.path.join(outdir, 'online'), exist_ok=True)
+        open(os.path.join(outdir, 'online', 'index.html'), 'w', encoding='utf-8').write(online_page(lang, s))
         if lang['dir']:
             pdf_targets.append((lang, s, outdir))
     sitemap()

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{canonical}}">
+{{hreflang}}
+<link rel="icon" href="{{root}}img/icon-192.png">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{og_desc}}">
+<meta property="og:image" content="{{canonical}}preview.png">
+<meta property="og:url" content="{{canonical}}">
+<meta property="og:locale" content="{{og_locale}}">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{root}}blog/blog.css">
+<link rel="stylesheet" href="{{root}}online/online.css">
+{{structured_data}}
+</head>
+<body>
+<div class="wrap tool-wrap">
+<nav><a href="{{home}}"><img src="{{root}}img/icon-192.png" alt="" width="28" height="28">{{pdf_title}}</a><span><a href="./">{{nav_online}}</a> · <a href="{{print_href}}">{{nav_print}}</a> · <a href="{{root}}blog/"{{blog_hreflang}}>{{footer_blog}}</a></span></nav>
+
+<h1>{{h1}}</h1>
+<p class="lead">{{lead}}</p>
+
+<noscript><p class="card">{{noscript}} <a href="{{print_href}}">{{cta_template}}</a></p></noscript>
+
+<section id="tool" aria-label="{{tool}}" hidden>
+<form id="add" autocomplete="off">
+<input id="text" type="text" maxlength="300" placeholder="{{placeholder}}" aria-label="{{new_task}}" enterkeyhint="done">
+<div class="flags">
+<button type="button" class="flag" id="important" aria-pressed="false">{{pdf_important}}</button>
+<button type="button" class="flag" id="urgent" aria-pressed="false">{{pdf_urgent}}</button>
+</div>
+<button type="submit" class="go" id="go">{{add_ba}}</button>
+</form>
+<p id="saveerr" class="note" role="alert" hidden>{{saveerr}}</p>
+
+<div class="axis" aria-hidden="true"><span>{{pdf_urgent}}</span><span>{{pdf_not_urgent}}</span></div>
+<div class="matrix">
+<div class="side" aria-hidden="true">{{pdf_important}}</div>
+<section class="box do" data-q="do" aria-labelledby="h-do"><h2 id="h-do">{{do}} <span class="n"></span></h2><small>{{do_sub}}</small><ul></ul><p class="empty">{{empty_do}}</p></section>
+<section class="box sc" data-q="sc" aria-labelledby="h-sc"><h2 id="h-sc">{{sc}} <span class="n"></span></h2><small>{{sc_sub}}</small><ul></ul><p class="empty">{{empty_sc}}</p></section>
+<div class="side" aria-hidden="true">{{pdf_not_important}}</div>
+<section class="box de" data-q="de" aria-labelledby="h-de"><h2 id="h-de">{{de}} <span class="n"></span></h2><small>{{de_sub}}</small><ul></ul><p class="empty">{{empty_de}}</p></section>
+<section class="box ba" data-q="ba" aria-labelledby="h-ba"><h2 id="h-ba">{{ba}} <span class="n"></span></h2><small>{{ba_sub}}</small><ul></ul><p class="empty">{{empty_ba}}</p></section>
+</div>
+<p id="full" class="note" hidden>{{full}}</p>
+
+<div class="bar">
+<button type="button" id="examples">{{examples}}</button>
+<button type="button" id="copy">{{copy}}</button>
+<button type="button" id="print">{{print}}</button>
+<button type="button" id="cleardone">{{cleardone}}</button>
+<button type="button" id="reset">{{reset}}</button>
+</div>
+<div id="toast" role="status"><span></span><button type="button" id="undo" hidden>{{undo}}</button></div>
+</section>
+</div>
+
+<div class="wrap rest">
+<div class="card app">
+<h2>{{app_h2}}</h2>
+<p>{{app_p}}</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Donline-tool%26utm_campaign%3D{{campaign}}{{hl}}">{{cta_play}}</a><a class="btn" href="https://apps.apple.com/app/id6839258150">{{cta_appstore}}</a></p>
+</div>
+
+<h2>{{how_h2}}</h2>
+<ol>
+<li><strong>{{s1b}}</strong> {{s1t}}</li>
+<li><strong>{{s2b}}</strong> {{s2t}}</li>
+<li><strong>{{s3b}}</strong> {{s3t}}</li>
+<li><strong>{{s4b}}</strong> {{s4t}}</li>
+<li><strong>{{s5b}}</strong> {{s5t}}</li>
+</ol>
+<p>{{unsure}}</p>
+<ul>
+<li><a href="{{root}}blog/eisenhower-matrix-examples.html"{{blog_hreflang}}>{{b1}}</a></li>
+<li><a href="{{root}}blog/urgent-vs-important.html"{{blog_hreflang}}>{{b2}}</a></li>
+</ul>
+{{blog_note}}
+<h2>{{faq_h2}}</h2>
+<details><summary>{{q1}}</summary><p>{{a1}}</p></details>
+<details><summary>{{q2}}</summary><p>{{a2}}</p></details>
+<details><summary>{{q3}}</summary><p>{{a3}}</p></details>
+<details><summary>{{q4}}</summary><p>{{a4}} <a href="{{print_href}}">{{cta_template}}</a></p></details>
+<details><summary>{{q5}}</summary><p>{{a5}}</p></details>
+
+<footer>{{footer_made}}<br><a href="{{home}}">{{pdf_title}}</a> · <a href="{{root}}blog/"{{blog_hreflang}}>{{footer_blog}}</a> · <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">{{footer_privacy}}</a> · <a href="mailto:eisenhower.mtrx@gmail.com">{{footer_contact}}</a>
+<div class="langs">{{lang_links}}</div></footer>
+</div>
+<script type="application/json" id="strings">{{js_strings}}</script>
+<script src="{{root}}online/online.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Matriz de Eisenhower online: grátis e sem registo</title>
+<meta name="description" content="Matriz de Eisenhower online e gratuita. Escreva as tarefas, marque-as como urgentes ou importantes e cada uma vai para o quadro certo. Funciona no navegador, sem conta, e as tarefas ficam no seu dispositivo.">
+<link rel="canonical" href="https://willtoforge.com/eisenhower-matrix/pt/online/">
+<link rel="alternate" hreflang="en" href="https://willtoforge.com/eisenhower-matrix/online/">
+<link rel="alternate" hreflang="de" href="https://willtoforge.com/eisenhower-matrix/de/online/">
+<link rel="alternate" hreflang="es" href="https://willtoforge.com/eisenhower-matrix/es/online/">
+<link rel="alternate" hreflang="fr" href="https://willtoforge.com/eisenhower-matrix/fr/online/">
+<link rel="alternate" hreflang="it" href="https://willtoforge.com/eisenhower-matrix/it/online/">
+<link rel="alternate" hreflang="pt-PT" href="https://willtoforge.com/eisenhower-matrix/pt/online/">
+<link rel="alternate" hreflang="nl" href="https://willtoforge.com/eisenhower-matrix/nl/online/">
+<link rel="alternate" hreflang="pl" href="https://willtoforge.com/eisenhower-matrix/pl/online/">
+<link rel="alternate" hreflang="tr" href="https://willtoforge.com/eisenhower-matrix/tr/online/">
+<link rel="alternate" hreflang="ru" href="https://willtoforge.com/eisenhower-matrix/ru/online/">
+<link rel="alternate" hreflang="id" href="https://willtoforge.com/eisenhower-matrix/id/online/">
+<link rel="alternate" hreflang="x-default" href="https://willtoforge.com/eisenhower-matrix/online/">
+<link rel="icon" href="../../img/icon-192.png">
+<meta property="og:title" content="Matriz de Eisenhower online: grátis e sem registo">
+<meta property="og:description" content="Organize as tarefas por urgente e importante, diretamente no navegador. Sem conta, e as tarefas ficam no seu dispositivo.">
+<meta property="og:image" content="https://willtoforge.com/eisenhower-matrix/pt/online/preview.png">
+<meta property="og:url" content="https://willtoforge.com/eisenhower-matrix/pt/online/">
+<meta property="og:locale" content="pt_PT">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../../blog/blog.css">
+<link rel="stylesheet" href="../../online/online.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Matriz de Eisenhower online", "description": "Matriz de Eisenhower online e gratuita. Escreva as tarefas, marque-as como urgentes ou importantes e cada uma vai para o quadro certo. Funciona no navegador, sem conta, e as tarefas ficam no seu dispositivo.", "url": "https://willtoforge.com/eisenhower-matrix/pt/online/", "image": "https://willtoforge.com/eisenhower-matrix/pt/online/preview.png", "inLanguage": "pt-PT", "applicationCategory": "ProductivityApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}}</script>
+</head>
+<body>
+<div class="wrap tool-wrap">
+<nav><a href="../"><img src="../../img/icon-192.png" alt="" width="28" height="28">Matriz de Eisenhower</a><span><a href="./">Usar online</a> · <a href="../eisenhower-matrix-template.pdf">Para imprimir</a> · <a href="../../blog/" hreflang="en">Blog</a></span></nav>
+
+<h1>Matriz de Eisenhower online</h1>
+<p class="lead">Escreva uma tarefa, indique se é importante ou urgente, e ela vai para o quadro certo. Grátis, sem registo, e as suas tarefas ficam neste navegador.</p>
+
+<noscript><p class="card">Esta ferramenta precisa de JavaScript. Em alternativa, pode usar o modelo: <a href="../eisenhower-matrix-template.pdf">Transferir o modelo para imprimir</a></p></noscript>
+
+<section id="tool" aria-label="Matriz de Eisenhower" hidden>
+<form id="add" autocomplete="off">
+<input id="text" type="text" maxlength="300" placeholder="O que é preciso fazer?" aria-label="Nova tarefa" enterkeyhint="done">
+<div class="flags">
+<button type="button" class="flag" id="important" aria-pressed="false">Importante</button>
+<button type="button" class="flag" id="urgent" aria-pressed="false">Urgente</button>
+</div>
+<button type="submit" class="go" id="go">Adicionar a Mais tarde</button>
+</form>
+<p id="saveerr" class="note" role="alert" hidden>Este navegador não deixa a página guardar nada, por isso as suas tarefas perdem-se quando a fechar. Copie-as ou imprima-as antes.</p>
+
+<div class="axis" aria-hidden="true"><span>Urgente</span><span>Não urgente</span></div>
+<div class="matrix">
+<div class="side" aria-hidden="true">Importante</div>
+<section class="box do" data-q="do" aria-labelledby="h-do"><h2 id="h-do">Fazer <span class="n"></span></h2><small>Urgente e importante</small><ul></ul><p class="empty">Prazos de hoje, problemas reais.</p></section>
+<section class="box sc" data-q="sc" aria-labelledby="h-sc"><h2 id="h-sc">Agendar <span class="n"></span></h2><small>Importante, não urgente</small><ul></ul><p class="empty">Saúde, planeamento, aprendizagem, relações.</p></section>
+<div class="side" aria-hidden="true">Não importante</div>
+<section class="box de" data-q="de" aria-labelledby="h-de"><h2 id="h-de">Delegar <span class="n"></span></h2><small>Urgente, não importante</small><ul></ul><p class="empty">Interrupções. Passe a alguém ou faça depressa.</p></section>
+<section class="box ba" data-q="ba" aria-labelledby="h-ba"><h2 id="h-ba">Mais tarde <span class="n"></span></h2><small>Nenhum dos dois</small><ul></ul><p class="empty">Rever mais tarde, ou deixar cair.</p></section>
+</div>
+<p id="full" class="note" hidden>Fazer está a ficar longo. Se tudo é urgente e importante, uma parte é apenas urgente. Pergunte quem definiu o prazo.</p>
+
+<div class="bar">
+<button type="button" id="examples">Experimentar com exemplos</button>
+<button type="button" id="copy">Copiar como texto</button>
+<button type="button" id="print">Imprimir</button>
+<button type="button" id="cleardone">Retirar as concluídas</button>
+<button type="button" id="reset">Recomeçar</button>
+</div>
+<div id="toast" role="status"><span></span><button type="button" id="undo" hidden>Anular</button></div>
+</section>
+</div>
+
+<div class="wrap rest">
+<div class="card app">
+<h2>Também quer lembretes?</h2>
+<p>A app Matriz de Eisenhower organiza as tarefas da mesma forma no telemóvel e acrescenta datas, lembretes, tarefas recorrentes, widgets para o ecrã principal e uma revisão diária. Pode ser usada gratuitamente, sem conta e sem anúncios.</p>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.willjkdouglas.eisenhower_matrix&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Donline-tool%26utm_campaign%3Donline-tool-pt&amp;hl=pt-PT">Obter a app no Google Play</a><a class="btn" href="https://apps.apple.com/app/id6839258150">Descarregar na App Store</a></p>
+</div>
+
+<h2>Como usar</h2>
+<ol>
+<li><strong>Escreva tudo.</strong> Adicione as tarefas uma a uma ou cole uma lista com uma tarefa por linha.</li>
+<li><strong>Pergunte primeiro: «é importante?»</strong> Importante quer dizer que faz avançar algo que lhe interessa. A urgência sente-se com mais facilidade, por isso avalie-a em segundo lugar.</li>
+<li><strong>Depois pergunte: «é urgente?»</strong> Urgente quer dizer que há um custo real se não for feita em breve.</li>
+<li><strong>Mova as tarefas quando algo mudar.</strong> Arraste uma tarefa para outro quadro ou use o menu «Mover» ao lado. Clique no texto para o editar.</li>
+<li><strong>Comece por Fazer e depois reserve tempo para Agendar.</strong> Em Agendar está o que mais importa, mas nunca faz barulho.</li>
+</ol>
+<p>Não sabe onde colocar uma tarefa? Isto ajuda:</p>
+<ul>
+<li><a href="../../blog/eisenhower-matrix-examples.html" hreflang="en">50 tarefas reais distribuídas pelos quatro quadros</a></li>
+<li><a href="../../blog/urgent-vs-important.html" hreflang="en">Urgente ou importante? Dez tarefas que costumam ser mal classificadas</a></li>
+</ul>
+<p>Os artigos do blog estão em inglês.</p>
+<h2>Perguntas</h2>
+<details><summary>É grátis?</summary><p>Sim. Não há registo, nem período experimental, nem limite de tarefas.</p></details>
+<details><summary>Onde ficam guardadas as minhas tarefas?</summary><p>Neste navegador, neste dispositivo. O que escreve não é enviado para lado nenhum e eu não o consigo ver. Por isso, a lista também não aparece nos seus outros dispositivos.</p></details>
+<details><summary>A minha lista pode desaparecer?</summary><p>Pode. Perde-se se apagar os dados do navegador ou fechar uma janela privada, e alguns navegadores apagam-na se não voltar durante cerca de uma semana. Use «Copiar como texto» para guardar uma cópia do que for importante.</p></details>
+<details><summary>Posso imprimi-la?</summary><p>Sim. «Imprimir» põe na página apenas os quatro quadros e as suas tarefas. Para uma em branco, para preencher à mão: <a href="../eisenhower-matrix-template.pdf">Transferir o modelo para imprimir</a></p></details>
+<details><summary>Porque é que o quarto quadro se chama Mais tarde?</summary><p>Há quem lhe chame Eliminar. Muitas destas tarefas merecem um segundo olhar antes de serem abandonadas.</p></details>
+
+<footer>Feita na Irlanda por um programador independente. Google Play é uma marca da Google LLC. App Store é uma marca de serviço da Apple Inc.<br><a href="../">Matriz de Eisenhower</a> · <a href="../../blog/" hreflang="en">Blog</a> · <a href="https://willtoforge.com/eisenhower_matrix_privacy_policy/">Privacidade</a> · <a href="mailto:eisenhower.mtrx@gmail.com">Contacto</a>
+<div class="langs"><a href="../../online/" hreflang="en" lang="en">English</a> <a href="../../de/online/" hreflang="de" lang="de">Deutsch</a> <a href="../../es/online/" hreflang="es" lang="es">Español</a> <a href="../../fr/online/" hreflang="fr" lang="fr">Français</a> <a href="../../it/online/" hreflang="it" lang="it">Italiano</a> <span lang="pt-PT">Português</span> <a href="../../nl/online/" hreflang="nl" lang="nl">Nederlands</a> <a href="../../pl/online/" hreflang="pl" lang="pl">Polski</a> <a href="../../tr/online/" hreflang="tr" lang="tr">Türkçe</a> <a href="../../ru/online/" hreflang="ru" lang="ru">Русский</a> <a href="../../id/online/" hreflang="id" lang="id">Bahasa Indonesia</a></div></footer>
+</div>
+<script type="application/json" id="strings">{"do": "Fazer", "sc": "Agendar", "de": "Delegar", "ba": "Mais tarde", "add_to": "Adicionar a {box}", "t_deleted": "Tarefa eliminada", "t_back": "Reposto", "t_added": "Tarefas adicionadas a {box}: {n}", "t_examples": "Exemplos adicionados", "t_copied": "Copiado", "t_copyfail": "O navegador bloqueou a cópia. Imprimir continua a funcionar.", "t_cleared": "Tarefas concluídas retiradas", "t_reset": "Todas as tarefas apagadas", "edit": "Editar", "edit_task": "Editar tarefa", "done_x": "Concluída: {task}", "move": "Mover", "move_x": "Mover: {task}", "delete_x": "Eliminar: {task}", "empty_box": "(vazio)", "ex": ["Enviar a fatura que vence hoje", "Ligar ao canalizador por causa da fuga", "Marcar consulta no dentista", "Planear o orçamento do próximo mês", "Caminhar 30 minutos", "Responder ao convite para a reunião", "Levantar uma encomenda", "Organizar fotografias antigas", "Comparar capas de telemóvel"]}</script>
+<script src="../../online/online.js"></script>
+</body>
+</html>

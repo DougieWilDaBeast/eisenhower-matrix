@@ -26,10 +26,10 @@
 .box li.dragging{opacity:.4}
 .box li.before{box-shadow:0 -3px 0 var(--blue)}
 .box li input[type=checkbox]{width:20px;height:20px;margin:0 8px;flex:none;accent-color:var(--blue)}
-#tool .words{flex:1;min-width:0;min-height:40px;padding:8px 2px;border:0;background:none;text-align:left;overflow-wrap:anywhere;cursor:text}
+#tool .words{flex:1;min-width:0;min-height:40px;padding:8px 2px;border:0;background:none;text-align:left;overflow-wrap:anywhere;hyphens:auto;cursor:text}
 .done .words{text-decoration:line-through;color:var(--mute)!important}
 #tool .edit{flex:1;min-width:0;min-height:40px;border:1px solid var(--mute);border-radius:8px;background:var(--bg);padding:0 8px}
-#tool .move{flex:none;width:74px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:14px;color:var(--mute);padding:0 4px}
+#tool .move{flex:none;width:78px;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);font-size:14px;color:var(--mute);padding:0 4px}
 #tool .del{flex:none;width:40px;min-height:40px;border:0;background:none;font-size:20px;line-height:1;color:var(--mute);cursor:pointer}
 #tool .del:hover{color:var(--doi)}
 .note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:16px}
@@ -54,3 +54,6 @@ nav,.lead,#add,.bar,.rest,.note,#toast,.move,.del,.empty{display:none!important}
 .axis{display:grid}.side{display:block}.matrix{grid-template-columns:22px minmax(0,1fr) minmax(0,1fr)}
 .box{border:1px solid #111;min-height:72mm}.box li{padding:0;margin:0}#tool .words{min-height:0;padding:3px 2px}
 }
+html:not([lang=en]) #tool .go{min-width:265px}
+#tool:lang(ru) .move{width:88px}
+.langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}
