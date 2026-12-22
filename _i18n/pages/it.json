@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Modello della matrice di Eisenhower: PDF gratis da stampare (A4 e US Letter)",
+  "description": "Modelli gratuiti della matrice di Eisenhower da stampare: i quattro riquadri classici e un planner settimanale con i 3 di oggi. In PDF, senza registrazione e senza e-mail.",
+  "h1": "Modello gratuito della matrice di Eisenhower",
+  "lead": "Due modelli da scaricare, stampare e condividere gratis. Senza registrazione e senza indirizzo e-mail. Scegli i quattro riquadri classici o il planner settimanale con i 3 di oggi.",
+  "classic": [
+   "Matrice classica (orizzontale)",
+   "Quattro riquadri con le righe, uno spazio per la data e un breve promemoria di che cosa va in ciascuno."
+  ],
+  "weekly": [
+   "La mia settimana, in ordine (verticale)",
+   "I 3 di oggi, i quattro riquadri e le righe «Quando ___, allora ___» che danno un momento preciso a ogni attività di Pianificare."
+  ],
+  "alts": [
+   "Matrice di Eisenhower da stampare con quattro riquadri: Fare, Pianificare, Delegare e Più tardi",
+   "Planner settimanale da stampare con i 3 di oggi e le righe Quando, allora nel riquadro Pianificare"
+  ],
+  "how": "Come compilarla in dieci minuti",
+  "steps": [
+   [
+    "Prima svuota la testa.",
+    "Scrivi tutte le attività su un foglio prima di toccare il modello. Ordinare è più facile quando non c'è nulla di nascosto."
+   ],
+   [
+    "Fai due domande per ogni attività.",
+    "È <em>importante</em>, cioè fa avanzare qualcosa a cui tieni? È <em>urgente</em>, cioè c'è un costo reale se aspetta? Entrambe: Fare. Solo importante: Pianificare. Solo urgente: Delegare. Nessuna delle due: Più tardi."
+   ],
+   [
+    "Tieni corto Fare.",
+    "Se contiene più di una manciata di attività, alcune fanno solo rumore. Spostale."
+   ],
+   [
+    "Dai un momento a ogni attività di Pianificare.",
+    "Sul foglio settimanale scrivi per esempio: «Quando finisco di pranzare martedì, allora scrivo la prima pagina». Un'attività senza un momento preciso tende a restare lì."
+   ],
+   [
+    "Scegline tre per oggi,",
+    "prima da Fare, poi da Pianificare. Riordina dopo un giorno o due: le attività cambiano riquadro quando le scadenze si avvicinano."
+   ]
+  ],
+  "why": "Perché una matrice aiuta",
+  "why_p": [
+   "Un gruppo guidato da Meng Zhu, della Johns Hopkins University, ha scoperto che tendiamo a scegliere le attività urgenti invece di quelle importanti, anche quando quella importante rende di più. Lo ha chiamato <em>mere urgency effect</em>, effetto della semplice urgenza. Era più forte in chi si sente molto occupato e più debole quando, al momento della scelta, veniva ricordato che cosa portava ogni attività (Zhu, Yang e Hsee, <cite>Journal of Consumer Research</cite>, 2018). Scrivere «importante» e «urgente» come due domande separate fa proprio questo.",
+   "Le righe «Quando ___, allora ___» vengono dalla ricerca sulle <em>intenzioni di implementazione</em>: in 94 studi, chi decideva in anticipo quando e dove agire portava a termine le cose più spesso di chi fissava solo l'obiettivo (Gollwitzer e Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "È davvero gratis?",
+    "Sì. Stampane quante ne vuoi, per te, una classe o un gruppo di lavoro. Se lo condividi, metti un link a questa pagina invece di ricaricare i file, così tutti hanno l'ultima versione."
+   ],
+   [
+    "Posso compilarla al computer o sul tablet?",
+    "Sì. La matrice online funziona nel browser, senza registrazione. Puoi anche aprire il PDF in qualsiasi app che permetta di scrivere sui PDF."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "La mia settimana, in ordine",
+  "week": "Settimana del:",
+  "top3": "I 3 di oggi",
+  "pick": "Scegli prima da Fare. Tre bastano.",
+  "when": "Quando",
+  "will": "allora",
+  "schedule": "Importante, non urgente. Dai un momento a ogni attività.",
+  "rows": "Riga in alto: importante. Riga in basso: non importante.",
+  "free": "Gratis su willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 dicembre 2026",
+ "examples": {
+  "title": "50 esempi di matrice di Eisenhower: attività reali in ordine",
+  "description": "50 attività quotidiane di lavoro, casa, studio e salute, ognuna nel suo riquadro: Fare, Pianificare, Delegare o Più tardi.",
+  "lead": "La matrice di Eisenhower è facile da spiegare e difficile da applicare. I problemi iniziano con la prima attività reale. Ecco 50 attività comuni, distribuite nei quattro riquadri, e che cosa ci dice l'insieme.",
+  "remind": "Un breve ripasso delle due domande. <strong>Importante</strong> significa che fa avanzare qualcosa a cui tieni. <strong>Urgente</strong> significa che c'è un costo reale se non viene fatta presto. Entrambe portano a Fare. Solo importante porta a Pianificare. Solo urgente porta a Delegare. Nessuna delle due porta a Più tardi, che alcuni chiamano Eliminare.",
+  "sections": [
+   [
+    "Al lavoro",
+    [
+     "Correggere la fattura che un cliente aspetta oggi",
+     "Rispondere alla domanda della tua responsabile prima della riunione delle 14",
+     "Richiamare il cliente il cui ordine è andato perso"
+    ],
+    [
+     "Scrivere il piano del prossimo trimestre",
+     "Imparare la funzione del foglio di calcolo che farebbe risparmiare un'ora a settimana",
+     "Fissare un incontro con la persona con cui lavorerai tutto l'anno",
+     "Aggiornare il CV finché l'ultimo progetto è fresco"
+    ],
+    [
+     "Trovare una sala riunioni per giovedì",
+     "Compilare il modulo settimanale di avanzamento",
+     "Rispondere a una domanda che qualcun altro nel gruppo conosce meglio"
+    ],
+    [
+     "Riordinare la cartella condivisa",
+     "Leggere il rapporto di 40 pagine che nessuno ti ha chiesto",
+     "Rinominare i vecchi file in modo uniforme"
+    ]
+   ],
+   [
+    "A casa",
+    [
+     "Pagare la bolletta della luce che scade domani",
+     "Ritirare i medicinali prima che chiuda la farmacia",
+     "Chiamare l'idraulico per la perdita"
+    ],
+    [
+     "Prenotare il controllo dal dentista",
+     "Rinnovare il passaporto che scade in primavera",
+     "Impostare un bonifico automatico per risparmiare",
+     "Pianificare la domenica le cene della settimana"
+    ],
+    [
+     "Aspettare un pacco, se qualcun altro è comunque a casa",
+     "Restituire i libri, se qualcuno passa dalla biblioteca",
+     "Comprare i sacchi della spazzatura: aggiungili alla lista della spesa condivisa"
+    ],
+    [
+     "Riordinare dieci anni di foto sul telefono",
+     "Ridipingere il capanno",
+     "Mettere la libreria in ordine alfabetico"
+    ]
+   ],
+   [
+    "Studio",
+    [
+     "Finire la tesina da consegnare entro mezzanotte",
+     "Ripassare l'argomento della verifica di domani",
+     "Scrivere alla docente prima che scada il termine per la proroga"
+    ],
+    [
+     "Iniziare il progetto da consegnare fra tre settimane",
+     "Fare una vecchia prova d'esame ogni sabato",
+     "Andare al ricevimento per l'argomento che continui a evitare",
+     "Riscrivere gli appunti in una pagina per capitolo"
+    ],
+    [
+     "Prenotare l'aula studio: chiedi a chi è in facoltà",
+     "Stampare le dispense: dividetevi il compito",
+     "Scoprire l'aula dell'esame: chiedi nella chat del corso"
+    ],
+    [
+     "Dare un colore a ogni cartella",
+     "Riguardare una lezione che hai già capito",
+     "Confrontare cinque app per appunti"
+    ]
+   ],
+   [
+    "Salute e persone",
+    [
+     "Chiamare un'amica che sta passando una settimana difficile",
+     "Rinnovare i farmaci che finiscono fra due giorni"
+    ],
+    [
+     "Tre passeggiate a settimana, in giorni precisi",
+     "Prenotare il controllo della vista",
+     "Organizzare una visita ai tuoi genitori",
+     "Dormire alle undici se il giorno dopo si lavora"
+    ],
+    [
+     "Scegliere il ristorante: lascia decidere a chi ci tiene di più",
+     "Raccogliere i soldi per il regalo di gruppo: dividetevi il compito"
+    ],
+    [
+     "Cercare una nuova palestra a cui non ti iscriverai questo mese",
+     "Rispondere a ogni messaggio in una chat di gruppo",
+     "Riorganizzare l'armadietto dei medicinali"
+    ]
+   ]
+  ],
+  "common": "Che cosa hanno in comune gli esempi",
+  "points": [
+   [
+    "Fare è corto.",
+    "Ogni attività lì ha una scadenza reale entro uno o due giorni e un costo reale se la manchi. Se nel tuo riquadro ci sono dieci cose, alcune fanno solo rumore."
+   ],
+   [
+    "In Pianificare la vita migliora.",
+    "Niente in quel riquadro alzerà mai la voce. Per questo ogni attività ha bisogno di una data. Un'attività pianificata senza data è un desiderio."
+   ],
+   [
+    "Per Delegare non serve avere personale.",
+    "Se non c'è nessuno a cui affidare l'attività, il riquadro ha comunque un senso: falla in fretta, falla senza cercare la perfezione, dividila con qualcuno o raggruppala con altri lavoretti."
+   ],
+   [
+    "Più tardi è onesto.",
+    "Molte di quelle attività vanno benissimo. Semplicemente non sono per questo mese. Scriverle nel quarto riquadro è il modo per smettere di portartele dietro."
+   ]
+  ],
+  "move": [
+   "La stessa attività può spostarsi",
+   "Rinnovare il passaporto sta in Pianificare a gennaio e finisce in Fare la settimana prima del volo. È la matrice che funziona. Ciò che pianifichi presto resta tranquillo. Ciò che lasci stare diventa urgente da solo, di solito nel momento sbagliato.",
+   "Quindi riordina ogni giorno o due. Bastano un paio di minuti, ed è la parte che quasi tutti saltano."
+  ],
+  "try": [
+   "Provala con il tuo elenco",
+   "Scrivi tutto quello che hai in testa, poi dai due risposte a ogni attività. Puoi farlo nel browser, su carta o nell'app. Tutte e tre le opzioni sono gratis e senza account."
+  ]
+ },
+ "urgent": {
+  "title": "Urgente o importante: 10 attività che finiscono nel riquadro sbagliato",
+  "description": "La differenza tra urgente e importante, spiegata con dieci attività quotidiane che molti classificano male e tre domande che chiariscono tutto.",
+  "h1": "Urgente o importante? Dieci attività che spesso si classificano male",
+  "lead": "Urgente e importante sembrano la stessa cosa finché non si riordina un elenco vero. Ecco dieci attività che molti mettono nel riquadro sbagliato, e dove stanno meglio.",
+  "tests": "Le due prove",
+  "urgent": [
+   "Urgente:",
+   "c'è un costo reale se non viene fatta presto? Una scadenza mancata, una penale, qualcuno che resta bloccato."
+  ],
+  "important": [
+   "Importante:",
+   "fa avanzare qualcosa a cui tieni? Salute, soldi, persone, un lavoro di cui andare fieri."
+  ],
+  "gap": "L'urgenza si sente subito. L'importanza è silenziosa. La matrice esiste per questo divario, ed è il motivo per cui queste dieci finiscono nel posto sbagliato.",
+  "ten": "Dieci attività che spesso si classificano male",
+  "labels": [
+   "Sembra:",
+   "Meglio:"
+  ],
+  "tasks": [
+   [
+    "Rispondere alle e-mail appena arrivano",
+    "do",
+    "Delegare, o a orari fissi",
+    "Un messaggio nuovo sembra urgente perché è nuovo. La maggior parte delle e-mail può aspettare tre ore senza conseguenze. Controllale due o tre volte al giorno a orari fissi e la sensazione di urgenza passa."
+   ],
+   [
+    "Fare esercizio",
+    "ba",
+    "Pianificare",
+    "Non ha mai una scadenza, quindi non vince mai contro ciò che ce l'ha. È il segno di un'attività da Pianificare. Stabilisci i giorni."
+   ],
+   [
+    "Una riunione convocata da qualcun altro",
+    "do",
+    "Spesso Delegare",
+    "Ha un orario di inizio, quindi sembra urgente. Chiediti che cosa succede se non ci sei. Se la risposta è «niente», manda una nota o chiedi il riassunto."
+   ],
+   [
+    "Una chiamata da un numero sconosciuto",
+    "do",
+    "Delegare",
+    "Il telefono che squilla è l'urgenza senza importanza allo stato puro. Se è importante, lasceranno un messaggio."
+   ],
+   [
+    "Fare il backup delle foto",
+    "ba",
+    "Pianificare",
+    "Oggi non costa nulla rimandare, un giorno qualsiasi costerà moltissimo. Le attività che proteggono da disastri rari sono importanti e mai urgenti."
+   ],
+   [
+    "Un'offerta che finisce stasera",
+    "do",
+    "Più tardi",
+    "La scadenza è del negozio, non tua. Se ieri non volevi quella cosa, l'orologio non la rende importante."
+   ],
+   [
+    "Pianificare la settimana prossima",
+    "ba",
+    "Pianificare",
+    "Venti minuti il venerdì o la domenica. È l'attività che tiene piccolo il riquadro Fare, e la prima a saltare in una settimana piena."
+   ],
+   [
+    "Un favore per un collega, «quando hai un secondo»",
+    "do",
+    "Delegare, o Pianificare con una data",
+    "La gentilezza è importante. Interrompere il tuo lavoro a metà non lo è. Dai al favore un orario e comunicalo."
+   ],
+   [
+    "Imparare qualcosa per il lavoro che vuoi",
+    "ba",
+    "Pianificare",
+    "Importante per i prossimi cinque anni e urgente in nessun giorno. Un'ora a settimana in un giorno fisso vale più dell'idea di «iniziare prima o poi»."
+   ],
+   [
+    "Una bolletta che scade fra tre settimane",
+    "do",
+    "Pianificare",
+    "È importante e non ancora urgente. Dalle una data qualche giorno prima della scadenza, o pagala subito se ci vogliono meno di due minuti."
+   ]
+  ],
+  "three": "Tre domande che risolvono quasi tutti i casi",
+  "questions": [
+   [
+    "Chi ha fissato la scadenza?",
+    "Se non sei stato tu né qualcuno a cui devi rispondere, forse è solo urgente."
+   ],
+   [
+    "Che cosa succede se aspetta una settimana?",
+    "Se la risposta sincera è «niente», non è urgente."
+   ],
+   [
+    "Fra un anno saresti contento di averlo fatto?",
+    "Se sì, è importante, anche se nessuno te lo chiede."
+   ]
+  ],
+  "rule": [
+   "Una regola pratica per il riquadro Fare",
+   "Se in Fare c'è più di una manciata di attività, guarda di nuovo. Alcune sono solo urgenti. Un riquadro Fare pieno di solito significa che il mese scorso Pianificare è stato trascurato."
+  ],
+  "more": "Altri esempi in ordine:"
+ }
+}

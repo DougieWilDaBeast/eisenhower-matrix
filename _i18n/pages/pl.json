@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Macierz Eisenhowera: szablon do druku, darmowy PDF (A4 i US Letter)",
+  "description": "Darmowe szablony macierzy Eisenhowera do druku: klasyczne cztery pola i plan tygodnia z trzema najważniejszymi zadaniami na dziś. PDF, bez rejestracji i bez e-maila.",
+  "h1": "Darmowy szablon macierzy Eisenhowera",
+  "lead": "Dwa szablony, które możesz za darmo pobrać, wydrukować i przekazać dalej. Bez rejestracji i bez podawania e-maila. Wybierz klasyczne cztery pola albo plan tygodnia z trzema zadaniami na dziś.",
+  "classic": [
+   "Klasyczna macierz (poziomo)",
+   "Cztery pola z liniami, miejsce na datę i krótkie przypomnienie, co trafia do każdego pola."
+  ],
+  "weekly": [
+   "Mój tydzień, uporządkowany (pionowo)",
+   "Trzy zadania na dziś, cztery pola i wiersze „Kiedy ___, wtedy ___”, które każdemu zadaniu w „Zaplanuj” dają konkretny moment."
+  ],
+  "alts": [
+   "Macierz Eisenhowera do druku z czterema polami: Zrób, Zaplanuj, Deleguj i Na później",
+   "Plan tygodnia do druku z trzema zadaniami na dziś i wierszami Kiedy, wtedy w polu Zaplanuj"
+  ],
+  "how": "Jak ją wypełnić w dziesięć minut",
+  "steps": [
+   [
+    "Najpierw opróżnij głowę.",
+    "Zapisz wszystkie zadania na kartce, zanim sięgniesz po szablon. Łatwiej sortować, gdy nic się nie ukrywa."
+   ],
+   [
+    "Zadaj każdemu zadaniu dwa pytania.",
+    "Czy jest <em>ważne</em>, czyli przybliża cię do czegoś, na czym ci zależy? Czy jest <em>pilne</em>, czyli czekanie będzie naprawdę kosztować? Jedno i drugie to „Zrób”. Tylko ważne to „Zaplanuj”. Tylko pilne to „Deleguj”. Ani to, ani to: „Na później”."
+   ],
+   [
+    "Pilnuj, żeby „Zrób” było krótkie.",
+    "Jeśli jest tam więcej niż kilka zadań, część z nich tylko robi hałas. Przenieś je."
+   ],
+   [
+    "Każdemu zadaniu w „Zaplanuj” wyznacz moment.",
+    "Na arkuszu tygodnia napisz na przykład: „Kiedy we wtorek skończę obiad, wtedy napiszę pierwszą stronę”. Zadanie bez konkretnego momentu zwykle tam zostaje."
+   ],
+   [
+    "Wybierz trzy na dziś,",
+    "najpierw ze „Zrób”, potem z „Zaplanuj”. Po dniu lub dwóch posortuj ponownie, bo zadania zmieniają pole, gdy zbliżają się terminy."
+   ]
+  ],
+  "why": "Dlaczego macierz pomaga",
+  "why_p": [
+   "Zespół pod kierunkiem Meng Zhu z Uniwersytetu Johnsa Hopkinsa odkrył, że ludzie częściej wybierają zadania pilne niż ważne, nawet gdy to ważne daje więcej korzyści. Nazwano to <em>mere urgency effect</em>, czyli efektem samej pilności. Był silniejszy u osób, które czują się zajęte, a słabszy, gdy w chwili wyboru przypominano, co daje każde zadanie (Zhu, Yang i Hsee, <cite>Journal of Consumer Research</cite>, 2018). Zapisanie „ważne” i „pilne” jako dwóch osobnych pytań robi dokładnie to.",
+   "Wiersze „Kiedy ___, wtedy ___” pochodzą z badań nad <em>intencjami implementacyjnymi</em>: w 94 badaniach osoby, które z góry ustalały, kiedy i gdzie coś zrobią, częściej to robiły niż osoby, które wyznaczały sobie tylko cel (Gollwitzer i Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "Czy to naprawdę jest darmowe?",
+    "Tak. Drukuj, ile chcesz: dla siebie, dla klasy albo dla zespołu. Udostępniaj raczej link do tej strony, zamiast ponownie wgrywać pliki, żeby każdy miał najnowszą wersję."
+   ],
+   [
+    "Czy mogę wypełnić ją na komputerze lub tablecie?",
+    "Tak. Macierz online działa w przeglądarce, bez rejestracji. Możesz też otworzyć PDF w dowolnej aplikacji, która pozwala pisać po plikach PDF."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "Mój tydzień, uporządkowany",
+  "week": "Tydzień od:",
+  "top3": "3 zadania na dziś",
+  "pick": "Najpierw wybierz ze „Zrób”. Trzy wystarczą.",
+  "when": "Kiedy",
+  "will": "wtedy",
+  "schedule": "Ważne, niepilne. Każdemu wyznacz konkretny moment.",
+  "rows": "Górny rząd: ważne. Dolny rząd: nieważne.",
+  "free": "Za darmo z willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 grudnia 2026",
+ "examples": {
+  "title": "Macierz Eisenhowera: 50 przykładów prawdziwych zadań",
+  "description": "50 codziennych zadań z pracy, domu, nauki i zdrowia, każde w swoim polu: Zrób, Zaplanuj, Deleguj lub Na później.",
+  "lead": "Macierz Eisenhowera łatwo wyjaśnić, a trudno stosować. Kłopoty zaczynają się przy pierwszym prawdziwym zadaniu. Oto 50 zwykłych zadań rozdzielonych na cztery pola i to, co z nich wynika.",
+  "remind": "Krótkie przypomnienie dwóch pytań. <strong>Ważne</strong> znaczy, że przybliża cię do czegoś, na czym ci zależy. <strong>Pilne</strong> znaczy, że zwłoka będzie naprawdę kosztować. Jedno i drugie daje „Zrób”. Tylko ważne daje „Zaplanuj”. Tylko pilne daje „Deleguj”. Ani to, ani to daje „Na później”, które niektórzy nazywają „Usuń”.",
+  "sections": [
+   [
+    "W pracy",
+    [
+     "Poprawić fakturę, na którą klient dziś czeka",
+     "Odpowiedzieć na pytanie przełożonej przed spotkaniem o 14:00",
+     "Oddzwonić do klienta, którego zamówienie zaginęło"
+    ],
+    [
+     "Napisać plan na przyszły kwartał",
+     "Nauczyć się funkcji arkusza, która oszczędzi godzinę w tygodniu",
+     "Umówić się na rozmowę z osobą, z którą będziesz pracować cały rok",
+     "Zaktualizować CV, póki ostatni projekt jest świeży"
+    ],
+    [
+     "Znaleźć salę na czwartkowe spotkanie",
+     "Wypełnić cotygodniowy formularz statusu",
+     "Odpowiedzieć na pytanie, na którym ktoś inny w zespole zna się lepiej"
+    ],
+    [
+     "Uporządkować wspólny dysk",
+     "Przeczytać 40-stronicowy raport, o który nikt cię nie prosił",
+     "Zmienić nazwy starych plików, żeby do siebie pasowały"
+    ]
+   ],
+   [
+    "W domu",
+    [
+     "Zapłacić rachunek za prąd z jutrzejszym terminem",
+     "Zrealizować receptę, zanim zamkną aptekę",
+     "Zadzwonić do hydraulika w sprawie przecieku"
+    ],
+    [
+     "Umówić kontrolę u dentysty",
+     "Wymienić paszport, który wygasa wiosną",
+     "Ustawić stały przelew na oszczędności",
+     "W niedzielę zaplanować obiady na cały tydzień"
+    ],
+    [
+     "Czekać na paczkę, jeśli i tak ktoś inny jest w domu",
+     "Oddać książki, jeśli ktoś z domowników przechodzi obok biblioteki",
+     "Kupić worki na śmieci: dopisz je do wspólnej listy zakupów"
+    ],
+    [
+     "Uporządkować zdjęcia z telefonu z dziesięciu lat",
+     "Pomalować szopę",
+     "Ułożyć książki alfabetycznie"
+    ]
+   ],
+   [
+    "Nauka",
+    [
+     "Skończyć esej, który trzeba oddać do północy",
+     "Powtórzyć temat na jutrzejszy sprawdzian",
+     "Napisać do wykładowczyni, zanim minie termin próśb o przedłużenie"
+    ],
+    [
+     "Zacząć projekt na za trzy tygodnie",
+     "W każdą sobotę zrobić jeden stary egzamin",
+     "Iść na konsultacje z tematu, którego ciągle unikasz",
+     "Streścić notatki do jednej strony na rozdział"
+    ],
+    [
+     "Zarezerwować salę do nauki: poproś kogoś, kto jest na uczelni",
+     "Wydrukować materiały: podzielcie się tym w grupie",
+     "Sprawdzić salę egzaminu: zapytaj na czacie grupy"
+    ],
+    [
+     "Oznaczyć każdy folder innym kolorem",
+     "Obejrzeć ponownie wykład, który już rozumiesz",
+     "Porównać pięć aplikacji do notatek"
+    ]
+   ],
+   [
+    "Zdrowie i ludzie",
+    [
+     "Zadzwonić do kogoś, kto ma ciężki tydzień",
+     "Uzupełnić leki, które kończą się za dwa dni"
+    ],
+    [
+     "Trzy spacery w tygodniu, w ustalone dni",
+     "Umówić badanie wzroku",
+     "Zaplanować odwiedziny u rodziców",
+     "Zasypiać o jedenastej przed dniem pracy"
+    ],
+    [
+     "Wybrać restaurację: niech zdecyduje ten, komu najbardziej zależy",
+     "Zebrać pieniądze na wspólny prezent: podzielcie się tym"
+    ],
+    [
+     "Szukać nowej siłowni, na którą w tym miesiącu i tak się nie zapiszesz",
+     "Odpowiadać na każdą wiadomość na czacie grupowym",
+     "Uporządkować na nowo apteczkę"
+    ]
+   ]
+  ],
+  "common": "Co łączy te przykłady",
+  "points": [
+   [
+    "„Zrób” jest krótkie.",
+    "Każde zadanie ma tam prawdziwy termin w ciągu dnia lub dwóch i prawdziwy koszt, jeśli go przegapisz. Jeśli masz w tym polu dziesięć rzeczy, część z nich tylko robi hałas."
+   ],
+   [
+    "W „Zaplanuj” życie staje się lepsze.",
+    "Nic z tego pola nigdy się o siebie nie upomni. Dlatego każde zadanie potrzebuje daty. Zadanie w „Zaplanuj” bez daty to życzenie."
+   ],
+   [
+    "„Deleguj” nie wymaga pracowników.",
+    "Jeśli nie masz komu przekazać zadania, to pole nadal ma sens: zrób je szybko, celowo nieidealnie, podziel się nim albo połącz z innymi drobiazgami."
+   ],
+   [
+    "„Na później” jest uczciwe.",
+    "Większość tych zadań jest zupełnie w porządku. Po prostu nie są na ten miesiąc. Kiedy zapiszesz je w czwartym polu, nie musisz ich już nosić w głowie."
+   ]
+  ],
+  "move": [
+   "To samo zadanie może zmienić pole",
+   "Wymiana paszportu w styczniu jest w „Zaplanuj”, a w tygodniu przed lotem ląduje w „Zrób”. Tak właśnie działa macierz. To, co zaplanujesz wcześnie, zostaje spokojne. To, co zostawisz, samo staje się pilne, zwykle w złym momencie.",
+   "Dlatego sortuj ponownie co dzień lub dwa. To zajmuje kilka minut, a większość ludzi właśnie to pomija."
+  ],
+  "try": [
+   "Wypróbuj ze swoją listą",
+   "Zapisz wszystko, co masz w głowie, a potem daj każdemu zadaniu dwie odpowiedzi. Możesz to zrobić w przeglądarce, na papierze albo w aplikacji. Wszystkie trzy sposoby są darmowe i bez konta."
+  ]
+ },
+ "urgent": {
+  "title": "Pilne czy ważne: 10 zadań, które trafiają do złego pola",
+  "description": "Różnica między pilnym a ważnym na przykładzie dziesięciu codziennych zadań, które wiele osób źle sortuje, i trzy pytania, które to rozstrzygają.",
+  "h1": "Pilne czy ważne? Dziesięć zadań, które często mylimy",
+  "lead": "Pilne i ważne brzmią podobnie, dopóki nie zaczniesz sortować prawdziwej listy. Oto dziesięć zadań, które wiele osób wkłada do złego pola, i miejsca, do których lepiej pasują.",
+  "tests": "Dwa testy",
+  "urgent": [
+   "Pilne:",
+   "czy zwłoka będzie naprawdę kosztować? Przegapiony termin, opłata, ktoś, kto przez to stoi w miejscu."
+  ],
+  "important": [
+   "Ważne:",
+   "czy przybliża cię to do czegoś, na czym ci zależy? Zdrowie, pieniądze, ludzie, praca, która daje ci powód do dumy."
+  ],
+  "gap": "Pilność czuć od razu. Ważność jest cicha. Właśnie dlatego istnieje macierz i dlatego te dziesięć zadań trafia w złe miejsce.",
+  "ten": "Dziesięć zadań, które często mylimy",
+  "labels": [
+   "Wydaje się:",
+   "Lepiej:"
+  ],
+  "tasks": [
+   [
+    "Odpowiadanie na e-maile, gdy tylko przyjdą",
+    "do",
+    "Deleguj albo stałe godziny",
+    "Nowa wiadomość wydaje się pilna, bo jest nowa. Większość e-maili może bez szkody poczekać trzy godziny. Zaglądaj do nich dwa lub trzy razy dziennie o stałych porach, a poczucie pilności zniknie."
+   ],
+   [
+    "Ćwiczenia",
+    "ba",
+    "Zaplanuj",
+    "Nigdy nie mają terminu, więc zawsze przegrywają z tym, co go ma. Po tym poznasz zadanie do pola „Zaplanuj”. Wyznacz konkretne dni."
+   ],
+   [
+    "Spotkanie zwołane przez kogoś innego",
+    "do",
+    "Często Deleguj",
+    "Ma godzinę rozpoczęcia, więc wydaje się pilne. Zapytaj, co się stanie, jeśli cię tam nie będzie. Jeśli odpowiedź brzmi „nic”, wyślij notatkę albo poproś o podsumowanie."
+   ],
+   [
+    "Telefon z nieznanego numeru",
+    "do",
+    "Deleguj",
+    "Dzwoniący telefon to najczystsza postać pilnego bez ważnego. Jeśli to istotne, zostawią wiadomość."
+   ],
+   [
+    "Kopia zapasowa zdjęć",
+    "ba",
+    "Zaplanuj",
+    "Dziś zwłoka nic nie kosztuje, a któregoś nieznanego dnia bardzo dużo. Zadania, które chronią przed rzadkimi katastrofami, są ważne i nigdy nie są pilne."
+   ],
+   [
+    "Wyprzedaż, która kończy się dziś wieczorem",
+    "do",
+    "Na później",
+    "To termin sklepu, nie twój. Jeśli wczoraj to nie było ci potrzebne, zegar nie czyni tego ważnym."
+   ],
+   [
+    "Planowanie przyszłego tygodnia",
+    "ba",
+    "Zaplanuj",
+    "Dwadzieścia minut w piątek albo w niedzielę. To zadanie sprawia, że pole „Zrób” jest małe, i to ono pierwsze wypada w napiętym tygodniu."
+   ],
+   [
+    "Przysługa dla kogoś z pracy, „jak znajdziesz chwilę”",
+    "do",
+    "Deleguj albo Zaplanuj z datą",
+    "Życzliwość jest ważna. Rzucanie własnej pracy w połowie już nie. Wyznacz godzinę i powiedz, kiedy to zrobisz."
+   ],
+   [
+    "Nauka czegoś do pracy, której chcesz",
+    "ba",
+    "Zaplanuj",
+    "Ważne na najbliższe pięć lat i żadnego dnia nie jest pilne. Godzina tygodniowo w stały dzień jest lepsza niż zamiar, że „kiedyś się za to weźmiesz”."
+   ],
+   [
+    "Rachunek płatny za trzy tygodnie",
+    "do",
+    "Zaplanuj",
+    "Jest ważny, ale jeszcze nie pilny. Wyznacz datę kilka dni przed terminem albo zapłać od razu, jeśli zajmie to mniej niż dwie minuty."
+   ]
+  ],
+  "three": "Trzy pytania, które rozstrzygają większość przypadków",
+  "questions": [
+   [
+    "Kto wyznaczył termin?",
+    "Jeśli nie ty i nie ktoś, przed kim odpowiadasz, może to być tylko pilne."
+   ],
+   [
+    "Co się stanie, jeśli to poczeka tydzień?",
+    "Jeśli szczera odpowiedź brzmi „nic”, to nie jest pilne."
+   ],
+   [
+    "Czy za rok ucieszy cię, że to zrobione?",
+    "Jeśli tak, to jest ważne, nawet gdy nikt o to nie prosi."
+   ]
+  ],
+  "rule": [
+   "Prosta zasada dla pola „Zrób”",
+   "Jeśli jest w nim więcej niż kilka zadań, spójrz jeszcze raz. Część z nich jest tylko pilna. Pełne pole „Zrób” zwykle oznacza, że w zeszłym miesiącu zaniedbano „Zaplanuj”."
+  ],
+  "more": "Więcej posortowanych przykładów:"
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Template Matriks Eisenhower: PDF gratis siap cetak (A4 dan US Letter)",
+  "description": "Template Matriks Eisenhower gratis untuk dicetak: empat kotak klasik dan rencana satu minggu dengan 3 tugas utama hari ini. PDF, tanpa daftar, tanpa email.",
+  "h1": "Template Matriks Eisenhower gratis",
+  "lead": "Dua template yang gratis diunduh, dicetak, dan dibagikan. Tanpa daftar dan tanpa alamat email. Pilih empat kotak klasik, atau rencana satu minggu dengan 3 tugas utama hari ini.",
+  "classic": [
+   "Matriks klasik (mendatar)",
+   "Empat kotak bergaris, tempat menulis tanggal, dan pengingat singkat tentang isi tiap kotak."
+  ],
+  "weekly": [
+   "Mingguku, tertata (tegak)",
+   "3 tugas utama hari ini, empat kotak, dan baris “Saat ___, aku akan ___” yang memberi waktu pada setiap tugas Jadwalkan."
+  ],
+  "alts": [
+   "Matriks Eisenhower siap cetak dengan empat kotak: Kerjakan, Jadwalkan, Delegasikan, dan Nanti",
+   "Rencana satu minggu siap cetak dengan 3 tugas utama hari ini dan baris Saat, aku akan di kotak Jadwalkan"
+  ],
+  "how": "Cara mengisinya dalam sepuluh menit",
+  "steps": [
+   [
+    "Kosongkan kepala dulu.",
+    "Tulis semua tugas di kertas coretan sebelum menyentuh template. Memilah lebih mudah kalau tidak ada yang tersembunyi."
+   ],
+   [
+    "Ajukan dua pertanyaan untuk setiap tugas.",
+    "Apakah <em>penting</em>, yaitu memajukan sesuatu yang kamu pedulikan? Apakah <em>mendesak</em>, yaitu ada kerugian nyata kalau ditunda? Keduanya berarti Kerjakan. Hanya penting berarti Jadwalkan. Hanya mendesak berarti Delegasikan. Bukan keduanya berarti Nanti."
+   ],
+   [
+    "Jaga agar Kerjakan tetap pendek.",
+    "Kalau isinya lebih dari beberapa tugas, sebagian hanya berisik. Pindahkan."
+   ],
+   [
+    "Beri waktu pada setiap tugas Jadwalkan.",
+    "Di lembar mingguan, tulis misalnya: “Saat selesai makan siang hari Selasa, aku akan menulis halaman pertama.” Tugas tanpa waktu cenderung tetap di situ."
+   ],
+   [
+    "Pilih tiga untuk hari ini,",
+    "dari Kerjakan dulu, lalu dari Jadwalkan. Pilah lagi satu atau dua hari kemudian: tugas berpindah kotak saat tenggat mendekat."
+   ]
+  ],
+  "why": "Mengapa matriks membantu",
+  "why_p": [
+   "Tim yang dipimpin Meng Zhu dari Johns Hopkins University menemukan bahwa orang cenderung memilih tugas mendesak daripada tugas penting, bahkan ketika tugas penting lebih menguntungkan. Mereka menyebutnya <em>mere urgency effect</em>, efek kemendesakan semata. Efeknya lebih kuat pada orang yang merasa sibuk, dan mengecil ketika orang diingatkan tentang manfaat tiap tugas pada saat memilih (Zhu, Yang, dan Hsee, <cite>Journal of Consumer Research</cite>, 2018). Menulis “penting” dan “mendesak” sebagai dua pertanyaan terpisah melakukan persis hal itu.",
+   "Baris “Saat ___, aku akan ___” berasal dari penelitian tentang <em>niat implementasi</em>: dalam 94 studi, orang yang memutuskan sejak awal kapan dan di mana akan bertindak lebih sering melakukannya daripada orang yang hanya menetapkan tujuan (Gollwitzer dan Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "Apakah benar-benar gratis?",
+    "Ya. Cetak sebanyak yang kamu mau, untuk diri sendiri, kelas, atau tim. Kalau membagikannya, pakai tautan ke halaman ini, jangan mengunggah ulang berkasnya, supaya semua orang mendapat versi terbaru."
+   ],
+   [
+    "Bisakah diisi di komputer atau tablet?",
+    "Bisa. Matriks online berjalan di browser, tanpa daftar. Kamu juga bisa membuka PDF di aplikasi apa pun yang bisa menulis di atas PDF."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "Mingguku, tertata",
+  "week": "Minggu:",
+  "top3": "3 tugas utama hari ini",
+  "pick": "Pilih dari Kerjakan dulu. Tiga sudah cukup.",
+  "when": "Saat",
+  "will": "aku akan",
+  "schedule": "Penting, tidak mendesak. Beri waktu pada tiap tugas.",
+  "rows": "Baris atas: penting. Baris bawah: tidak penting.",
+  "free": "Gratis dari willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 Desember 2026",
+ "examples": {
+  "title": "50 contoh Matriks Eisenhower: tugas nyata yang sudah dipilah",
+  "description": "50 tugas sehari-hari dari pekerjaan, rumah, belajar, dan kesehatan, masing-masing di kotaknya: Kerjakan, Jadwalkan, Delegasikan, atau Nanti.",
+  "lead": "Matriks Eisenhower mudah dijelaskan dan sulit diterapkan. Kesulitannya mulai pada tugas nyata pertama. Berikut 50 tugas biasa yang dipilah ke empat kotak, dan apa yang bisa dibaca dari polanya.",
+  "remind": "Sekilas tentang dua pertanyaannya. <strong>Penting</strong> berarti memajukan sesuatu yang kamu pedulikan. <strong>Mendesak</strong> berarti ada kerugian nyata kalau tidak segera dikerjakan. Keduanya masuk Kerjakan. Hanya penting masuk Jadwalkan. Hanya mendesak masuk Delegasikan. Bukan keduanya masuk Nanti, yang oleh sebagian orang disebut Hapus.",
+  "sections": [
+   [
+    "Di tempat kerja",
+    [
+     "Perbaiki tagihan yang ditunggu klien hari ini",
+     "Jawab pertanyaan atasan sebelum rapat pukul 14.00",
+     "Telepon balik pelanggan yang pesanannya hilang"
+    ],
+    [
+     "Tulis rencana kuartal depan",
+     "Pelajari fitur spreadsheet yang bisa menghemat satu jam seminggu",
+     "Atur pertemuan dengan rekan yang akan bekerja denganmu sepanjang tahun",
+     "Perbarui CV selagi proyek terakhir masih segar"
+    ],
+    [
+     "Cari ruang rapat untuk hari Kamis",
+     "Isi formulir status mingguan",
+     "Jawab pertanyaan yang lebih dikuasai orang lain di tim"
+    ],
+    [
+     "Rapikan folder bersama",
+     "Baca laporan 40 halaman yang tidak diminta siapa pun",
+     "Ganti nama berkas lama supaya seragam"
+    ]
+   ],
+   [
+    "Di rumah",
+    [
+     "Bayar tagihan listrik yang jatuh tempo besok",
+     "Ambil obat sebelum apotek tutup",
+     "Telepon tukang ledeng soal kebocoran"
+    ],
+    [
+     "Buat janji periksa gigi",
+     "Perpanjang paspor yang habis masa berlakunya beberapa bulan lagi",
+     "Atur transfer otomatis untuk tabungan",
+     "Rencanakan makan malam seminggu pada hari Minggu"
+    ],
+    [
+     "Menunggu paket, kalau memang ada orang lain di rumah",
+     "Mengembalikan buku, kalau teman serumah lewat perpustakaan",
+     "Membeli kantong sampah: tambahkan ke daftar belanja bersama"
+    ],
+    [
+     "Pilah foto ponsel selama sepuluh tahun",
+     "Cat ulang gudang",
+     "Susun rak buku menurut abjad"
+    ]
+   ],
+   [
+    "Belajar",
+    [
+     "Selesaikan esai yang harus dikumpulkan tengah malam ini",
+     "Ulangi materi untuk ujian besok",
+     "Kirim email ke dosen sebelum batas permintaan perpanjangan habis"
+    ],
+    [
+     "Mulai proyek yang dikumpulkan tiga minggu lagi",
+     "Kerjakan satu soal ujian lama setiap Sabtu",
+     "Datang ke jam konsultasi untuk topik yang selalu kamu hindari",
+     "Ringkas catatan menjadi satu halaman per bab"
+    ],
+    [
+     "Memesan ruang belajar kelompok: minta tolong yang sedang di kampus",
+     "Mencetak materi: bagi tugas dengan kelompok",
+     "Mencari tahu ruang ujian: tanya di grup kelas"
+    ],
+    [
+     "Beri warna pada setiap folder",
+     "Tonton ulang kuliah yang sudah kamu pahami",
+     "Bandingkan lima aplikasi catatan"
+    ]
+   ],
+   [
+    "Kesehatan dan orang terdekat",
+    [
+     "Telepon teman yang sedang melewati minggu berat",
+     "Isi ulang obat yang habis dua hari lagi"
+    ],
+    [
+     "Tiga kali jalan kaki seminggu, dengan hari yang ditentukan",
+     "Buat janji periksa mata",
+     "Rencanakan kunjungan ke orang tua",
+     "Tidur pukul sebelas kalau besoknya bekerja"
+    ],
+    [
+     "Memilih restoran: biarkan yang paling antusias menentukan",
+     "Mengumpulkan uang untuk hadiah bersama: bagi tugasnya"
+    ],
+    [
+     "Cari tempat gym baru yang tidak akan kamu ikuti bulan ini",
+     "Balas setiap pesan di obrolan grup",
+     "Tata ulang kotak obat"
+    ]
+   ]
+  ],
+  "common": "Kesamaan dari semua contoh",
+  "points": [
+   [
+    "Kerjakan itu pendek.",
+    "Setiap tugas di sana punya tenggat nyata dalam satu atau dua hari dan kerugian nyata kalau terlewat. Kalau kotakmu berisi sepuluh hal, sebagian hanya berisik."
+   ],
+   [
+    "Di Jadwalkan, hidup jadi lebih baik.",
+    "Tidak ada isi kotak itu yang akan berteriak. Karena itu setiap tugas butuh tanggal. Tugas Jadwalkan tanpa tanggal hanyalah harapan."
+   ],
+   [
+    "Delegasikan tidak butuh karyawan.",
+    "Kalau tidak ada orang yang bisa diserahi tugas, kotak ini tetap berguna: kerjakan dengan cepat, tidak usah sempurna, bagi dengan orang lain, atau gabungkan dengan tugas kecil lainnya."
+   ],
+   [
+    "Nanti itu jujur.",
+    "Sebagian besar tugas itu baik-baik saja. Hanya bukan untuk bulan ini. Dengan menulisnya di kotak keempat, kamu tidak perlu lagi memikulnya ke mana-mana."
+   ]
+  ],
+  "move": [
+   "Tugas yang sama bisa berpindah",
+   "Memperpanjang paspor ada di Jadwalkan pada bulan Januari dan masuk Kerjakan seminggu sebelum terbang. Begitulah matriks bekerja. Tugas yang dijadwalkan sejak awal tetap tenang. Tugas yang dibiarkan menjadi mendesak dengan sendirinya, biasanya pada saat yang tidak tepat.",
+   "Jadi, pilah lagi setiap satu atau dua hari. Hanya butuh beberapa menit, dan inilah bagian yang dilewatkan kebanyakan orang."
+  ],
+  "try": [
+   "Coba dengan daftarmu sendiri",
+   "Tulis semua yang ada di kepalamu, lalu beri dua jawaban untuk setiap tugas. Kamu bisa melakukannya di browser, di kertas, atau di aplikasi. Ketiganya gratis dan tanpa akun."
+  ]
+ },
+ "urgent": {
+  "title": "Mendesak atau penting: 10 tugas yang sering masuk kotak yang salah",
+  "description": "Perbedaan mendesak dan penting, lewat sepuluh tugas sehari-hari yang sering salah dipilah dan tiga pertanyaan yang menjernihkannya.",
+  "h1": "Mendesak atau penting? Sepuluh tugas yang sering salah dipilah",
+  "lead": "Mendesak dan penting terdengar sama sampai kamu memilah daftar yang nyata. Berikut sepuluh tugas yang sering dimasukkan ke kotak yang salah, dan tempat yang lebih cocok.",
+  "tests": "Dua ujian",
+  "urgent": [
+   "Mendesak:",
+   "apakah ada kerugian nyata kalau ini tidak segera dikerjakan? Tenggat terlewat, denda, orang lain jadi terhambat."
+  ],
+  "important": [
+   "Penting:",
+   "apakah ini memajukan sesuatu yang kamu pedulikan? Kesehatan, uang, orang terdekat, pekerjaan yang kamu banggakan."
+  ],
+  "gap": "Rasa mendesak mudah terasa. Hal penting itu sunyi. Karena jarak itulah matriks ini ada, dan karena itu pula sepuluh tugas ini sering keliru.",
+  "ten": "Sepuluh tugas yang sering salah dipilah",
+  "labels": [
+   "Terasa seperti:",
+   "Lebih baik:"
+  ],
+  "tasks": [
+   [
+    "Membalas email begitu masuk",
+    "do",
+    "Delegasikan, atau pada jam tertentu",
+    "Pesan baru terasa mendesak karena baru. Sebagian besar email tidak merugikan kalau menunggu tiga jam. Periksa dua atau tiga kali sehari pada jam tetap, dan rasa mendesak itu hilang."
+   ],
+   [
+    "Olahraga",
+    "ba",
+    "Jadwalkan",
+    "Olahraga tidak pernah punya tenggat, jadi selalu kalah dari hal yang punya. Itulah ciri tugas Jadwalkan. Tentukan harinya."
+   ],
+   [
+    "Rapat yang diadakan orang lain",
+    "do",
+    "Sering kali Delegasikan",
+    "Ada jam mulainya, jadi terasa mendesak. Tanyakan apa yang terjadi kalau kamu tidak hadir. Kalau jawabannya “tidak ada”, kirim catatan atau minta ringkasannya."
+   ],
+   [
+    "Telepon dari nomor tak dikenal",
+    "do",
+    "Delegasikan",
+    "Dering telepon adalah bentuk paling murni dari mendesak tanpa penting. Kalau memang perlu, mereka akan meninggalkan pesan."
+   ],
+   [
+    "Mencadangkan foto",
+    "ba",
+    "Jadwalkan",
+    "Hari ini menunda tidak merugikan, tetapi pada suatu hari yang tak terduga kerugiannya sangat besar. Tugas yang melindungi dari musibah langka itu penting dan tidak pernah mendesak."
+   ],
+   [
+    "Diskon yang berakhir malam ini",
+    "do",
+    "Nanti",
+    "Tenggat itu milik toko, bukan milikmu. Kalau kemarin kamu tidak menginginkannya, jam tidak membuatnya penting."
+   ],
+   [
+    "Merencanakan minggu depan",
+    "ba",
+    "Jadwalkan",
+    "Dua puluh menit pada hari Jumat atau Minggu. Inilah tugas yang menjaga kotak Kerjakan tetap kecil, dan yang pertama ditinggalkan saat minggu sedang sibuk."
+   ],
+   [
+    "Bantuan untuk rekan kerja, “kalau sempat”",
+    "do",
+    "Delegasikan, atau Jadwalkan dengan tanggal",
+    "Berbaik hati itu penting. Meninggalkan pekerjaanmu di tengah jalan tidak. Tentukan waktunya dan beri tahu mereka."
+   ],
+   [
+    "Mempelajari keterampilan untuk pekerjaan yang kamu inginkan",
+    "ba",
+    "Jadwalkan",
+    "Penting untuk lima tahun ke depan dan tidak mendesak pada hari apa pun. Satu jam seminggu pada hari tetap lebih baik daripada niat “kapan-kapan mulai”."
+   ],
+   [
+    "Tagihan yang jatuh tempo tiga minggu lagi",
+    "do",
+    "Jadwalkan",
+    "Penting, tetapi belum mendesak. Beri tanggal beberapa hari sebelum tenggat, atau bayar sekarang kalau butuh kurang dari dua menit."
+   ]
+  ],
+  "three": "Tiga pertanyaan yang menyelesaikan sebagian besar kasus",
+  "questions": [
+   [
+    "Siapa yang menetapkan tenggatnya?",
+    "Kalau bukan kamu dan bukan orang yang kamu pertanggungjawabi, mungkin itu hanya mendesak."
+   ],
+   [
+    "Apa yang terjadi kalau ini menunggu seminggu?",
+    "Kalau jawaban jujurnya “tidak ada”, itu tidak mendesak."
+   ],
+   [
+    "Setahun lagi, akankah kamu senang sudah melakukannya?",
+    "Kalau ya, itu penting, meskipun tidak ada yang memintanya."
+   ]
+  ],
+  "rule": [
+   "Patokan sederhana untuk kotak Kerjakan",
+   "Kalau ada lebih dari beberapa tugas di Kerjakan, lihat lagi. Sebagian hanya mendesak. Kotak Kerjakan yang penuh biasanya berarti Jadwalkan terabaikan bulan lalu."
+  ],
+  "more": "Contoh lain yang sudah dipilah:"
+ }
+}

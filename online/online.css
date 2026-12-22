@@ -56,4 +56,3 @@ nav,.lead,#add,.bar,.rest,.note,#toast,.move,.del,.empty{display:none!important}
 }
 html:not([lang=en]) #tool .go{min-width:265px}
 #tool:lang(ru) .move{width:88px}
-.langs{margin-top:14px;line-height:2}.langs a,.langs span{margin:0 6px;white-space:nowrap}.langs span{font-weight:700;color:var(--ink)}

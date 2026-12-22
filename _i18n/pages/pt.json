@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Modelo da matriz de Eisenhower: PDF grátis para imprimir (A4 e US Letter)",
+  "description": "Modelos gratuitos da matriz de Eisenhower para imprimir: os quatro quadros clássicos e um plano semanal com o Top 3 de hoje. Em PDF, sem registo e sem e-mail.",
+  "h1": "Modelo gratuito da matriz de Eisenhower",
+  "lead": "Dois modelos para transferir, imprimir e partilhar gratuitamente. Sem registo e sem endereço de e-mail. Escolha os quatro quadros clássicos ou o plano semanal com o Top 3 de hoje.",
+  "classic": [
+   "Matriz clássica (horizontal)",
+   "Quatro quadros com linhas, um espaço para a data e um lembrete curto do que vai em cada um."
+  ],
+  "weekly": [
+   "A minha semana, organizada (vertical)",
+   "O Top 3 de hoje, os quatro quadros e linhas «Quando ___, vou ___» que dão um momento concreto a cada tarefa de Agendar."
+  ],
+  "alts": [
+   "Matriz de Eisenhower para imprimir com quatro quadros: Fazer, Agendar, Delegar e Mais tarde",
+   "Plano semanal para imprimir com o Top 3 de hoje e linhas Quando, vou no quadro Agendar"
+  ],
+  "how": "Como preenchê-la em dez minutos",
+  "steps": [
+   [
+    "Primeiro, esvazie a cabeça.",
+    "Escreva todas as tarefas num papel antes de tocar no modelo. Organizar é mais fácil quando nada fica escondido."
+   ],
+   [
+    "Faça duas perguntas a cada tarefa.",
+    "É <em>importante</em>, ou seja, faz avançar algo que lhe interessa? É <em>urgente</em>, ou seja, há um custo real se esperar? As duas coisas: Fazer. Só importante: Agendar. Só urgente: Delegar. Nenhuma: Mais tarde."
+   ],
+   [
+    "Mantenha Fazer curto.",
+    "Se tiver mais do que meia dúzia de tarefas, algumas só fazem barulho. Mude-as de quadro."
+   ],
+   [
+    "Dê um momento a cada tarefa de Agendar.",
+    "Na folha semanal, escreva por exemplo: «Quando acabar de almoçar na terça-feira, vou escrever a primeira página.» Uma tarefa sem momento marcado tende a ficar por ali."
+   ],
+   [
+    "Escolha três para hoje,",
+    "primeiro de Fazer, depois de Agendar. Volte a organizar passado um dia ou dois: as tarefas mudam de quadro à medida que os prazos se aproximam."
+   ]
+  ],
+  "why": "Porque é que uma matriz ajuda",
+  "why_p": [
+   "Uma equipa liderada por Meng Zhu, da Universidade Johns Hopkins, descobriu que tendemos a escolher as tarefas urgentes em vez das importantes, mesmo quando a importante compensa mais. Chamou-lhe <em>mere urgency effect</em>, o efeito da mera urgência. Era mais forte em quem se sente ocupado e mais fraco quando, no momento da escolha, se lembrava o que cada tarefa trazia (Zhu, Yang e Hsee, <cite>Journal of Consumer Research</cite>, 2018). Escrever «importante» e «urgente» como duas perguntas separadas faz exatamente isso.",
+   "As linhas «Quando ___, vou ___» vêm da investigação sobre <em>intenções de implementação</em>: em 94 estudos, quem decidia de antemão quando e onde ia agir cumpria mais vezes do que quem apenas definia o objetivo (Gollwitzer e Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "É mesmo grátis?",
+    "Sim. Imprima quantos quiser, para si, uma turma ou uma equipa. Se partilhar, use uma ligação para esta página em vez de voltar a carregar os ficheiros, para que todos tenham a versão mais recente."
+   ],
+   [
+    "Posso preenchê-la no computador ou no tablet?",
+    "Sim. A matriz online funciona no navegador, sem registo. Também pode abrir o PDF em qualquer app que permita escrever em PDF."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "A minha semana, organizada",
+  "week": "Semana de:",
+  "top3": "Top 3 de hoje",
+  "pick": "Escolha primeiro de Fazer. Três chegam.",
+  "when": "Quando",
+  "will": "vou",
+  "schedule": "Importante, não urgente. Dê um momento a cada tarefa.",
+  "rows": "Linha de cima: importante. Linha de baixo: não importante.",
+  "free": "Grátis em willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 de dezembro de 2026",
+ "examples": {
+  "title": "50 exemplos da matriz de Eisenhower: tarefas reais organizadas",
+  "description": "50 tarefas do dia a dia, do trabalho, da casa, dos estudos e da saúde, cada uma no seu quadro: Fazer, Agendar, Delegar ou Mais tarde.",
+  "lead": "A matriz de Eisenhower é fácil de explicar e difícil de aplicar. Os problemas começam com a primeira tarefa real. Aqui estão 50 tarefas comuns, distribuídas pelos quatro quadros, e o que o conjunto nos diz.",
+  "remind": "Um lembrete rápido das duas perguntas. <strong>Importante</strong> quer dizer que faz avançar algo que lhe interessa. <strong>Urgente</strong> quer dizer que há um custo real se não for feita em breve. As duas coisas dão Fazer. Só importante dá Agendar. Só urgente dá Delegar. Nenhuma dá Mais tarde, a que há quem chame Eliminar.",
+  "sections": [
+   [
+    "No trabalho",
+    [
+     "Corrigir a fatura de que um cliente está à espera hoje",
+     "Responder à pergunta da sua chefe antes da reunião das 14h00",
+     "Ligar ao cliente cuja encomenda se perdeu"
+    ],
+    [
+     "Escrever o plano do próximo trimestre",
+     "Aprender a função da folha de cálculo que pouparia uma hora por semana",
+     "Marcar uma conversa com a pessoa com quem vai trabalhar o ano todo",
+     "Atualizar o CV enquanto o último projeto está fresco"
+    ],
+    [
+     "Arranjar uma sala de reuniões para quinta-feira",
+     "Preencher o relatório de estado semanal",
+     "Responder a uma pergunta que outra pessoa da equipa conhece melhor"
+    ],
+    [
+     "Arrumar a pasta partilhada",
+     "Ler o relatório de 40 páginas que ninguém lhe pediu",
+     "Mudar o nome de ficheiros antigos para ficarem iguais"
+    ]
+   ],
+   [
+    "Em casa",
+    [
+     "Pagar a conta da luz que vence amanhã",
+     "Levantar a receita antes de a farmácia fechar",
+     "Ligar ao canalizador por causa da fuga"
+    ],
+    [
+     "Marcar a consulta de rotina no dentista",
+     "Renovar o passaporte que caduca na primavera",
+     "Criar uma transferência automática para poupar",
+     "Planear ao domingo os jantares da semana"
+    ],
+    [
+     "Esperar por uma encomenda, se já houver outra pessoa em casa",
+     "Devolver os livros, se alguém passar pela biblioteca",
+     "Comprar sacos do lixo: junte-os à lista de compras partilhada"
+    ],
+    [
+     "Organizar dez anos de fotografias do telemóvel",
+     "Voltar a pintar o barracão",
+     "Pôr a estante por ordem alfabética"
+    ]
+   ],
+   [
+    "Estudos",
+    [
+     "Acabar o trabalho para entregar até à meia-noite",
+     "Rever a matéria do teste de amanhã",
+     "Escrever à professora antes de acabar o prazo para pedir adiamento"
+    ],
+    [
+     "Começar o projeto para entregar daqui a três semanas",
+     "Fazer um exame antigo todos os sábados",
+     "Ir ao atendimento sobre a matéria que anda a evitar",
+     "Resumir os apontamentos numa página por capítulo"
+    ],
+    [
+     "Reservar a sala de estudo: peça a quem estiver no campus",
+     "Imprimir os documentos: dividam a tarefa pelo grupo",
+     "Descobrir a sala do exame: pergunte no chat da turma"
+    ],
+    [
+     "Dar uma cor a cada pasta",
+     "Rever uma aula que já percebeu",
+     "Comparar cinco apps de notas"
+    ]
+   ],
+   [
+    "Saúde e pessoas",
+    [
+     "Ligar a alguém que está a ter uma semana difícil",
+     "Renovar a medicação que acaba daqui a dois dias"
+    ],
+    [
+     "Três caminhadas por semana, em dias certos",
+     "Marcar o exame à vista",
+     "Planear uma visita aos seus pais",
+     "Dormir às onze quando há trabalho no dia seguinte"
+    ],
+    [
+     "Escolher o restaurante: deixe decidir quem tiver mais vontade",
+     "Juntar o dinheiro para a prenda de grupo: dividam a tarefa"
+    ],
+    [
+     "Procurar um ginásio novo em que não se vai inscrever este mês",
+     "Responder a todas as mensagens de um chat de grupo",
+     "Reorganizar o armário dos medicamentos"
+    ]
+   ]
+  ],
+  "common": "O que os exemplos têm em comum",
+  "points": [
+   [
+    "Fazer é curto.",
+    "Cada tarefa ali tem um prazo real de um ou dois dias e um custo real se falhar. Se o seu quadro tem dez coisas, algumas só fazem barulho."
+   ],
+   [
+    "É em Agendar que a vida melhora.",
+    "Nada nesse quadro vai chamar por si. Por isso, cada tarefa precisa de uma data. Uma tarefa de Agendar sem data é um desejo."
+   ],
+   [
+    "Para Delegar não é preciso ter funcionários.",
+    "Se não há ninguém a quem passar a tarefa, o quadro continua a fazer sentido: faça-a depressa, faça-a sem procurar a perfeição, partilhe-a ou junte-a a outras tarefas pequenas."
+   ],
+   [
+    "Mais tarde é honesto.",
+    "A maior parte dessas tarefas é perfeitamente válida. Só não são para este mês. Escrevê-las no quarto quadro é a forma de deixar de andar com elas às costas."
+   ]
+  ],
+  "move": [
+   "A mesma tarefa pode mudar de quadro",
+   "Renovar o passaporte está em Agendar em janeiro e vai parar a Fazer na semana antes do voo. É a matriz a funcionar. O que agenda cedo mantém-se calmo. O que deixa ficar torna-se urgente sozinho, normalmente em má altura.",
+   "Por isso, volte a organizar a cada um ou dois dias. Demora uns minutos, e é a parte que quase toda a gente salta."
+  ],
+  "try": [
+   "Experimente com a sua própria lista",
+   "Escreva tudo o que tem na cabeça e depois dê duas respostas a cada tarefa. Pode fazê-lo no navegador, em papel ou na app. As três opções são grátis e sem conta."
+  ]
+ },
+ "urgent": {
+  "title": "Urgente ou importante: 10 tarefas que vão parar ao quadro errado",
+  "description": "A diferença entre urgente e importante, mostrada com dez tarefas do dia a dia que muita gente classifica mal, e três perguntas que resolvem a dúvida.",
+  "h1": "Urgente ou importante? Dez tarefas que costumam ser mal classificadas",
+  "lead": "Urgente e importante parecem a mesma coisa até se organizar uma lista real. Aqui estão dez tarefas que muita gente põe no quadro errado, e onde ficam melhor.",
+  "tests": "Os dois testes",
+  "urgent": [
+   "Urgente:",
+   "há um custo real se não for feita em breve? Um prazo falhado, uma multa, alguém que fica parado."
+  ],
+  "important": [
+   "Importante:",
+   "faz avançar algo que lhe interessa? Saúde, dinheiro, pessoas, trabalho de que se orgulha."
+  ],
+  "gap": "A urgência sente-se logo. A importância é silenciosa. É por causa dessa diferença que a matriz existe, e que estas dez correm mal.",
+  "ten": "Dez tarefas que costumam ser mal classificadas",
+  "labels": [
+   "Parece:",
+   "Melhor:"
+  ],
+  "tasks": [
+   [
+    "Responder aos e-mails à medida que chegam",
+    "do",
+    "Delegar, ou a horas certas",
+    "Uma mensagem nova parece urgente porque é nova. A maioria dos e-mails pode esperar três horas sem problema. Veja-os duas ou três vezes por dia a horas certas, e a sensação de urgência passa."
+   ],
+   [
+    "Fazer exercício",
+    "ba",
+    "Agendar",
+    "Nunca tem prazo, por isso nunca ganha ao que tem. É esse o sinal de uma tarefa de Agendar. Escolha os dias."
+   ],
+   [
+    "Uma reunião marcada por outra pessoa",
+    "do",
+    "Muitas vezes, Delegar",
+    "Tem hora de início, por isso parece urgente. Pergunte o que acontece se não estiver lá. Se a resposta for «nada», envie uma nota ou peça o resumo."
+   ],
+   [
+    "Uma chamada de um número desconhecido",
+    "do",
+    "Delegar",
+    "Um telefone a tocar é o urgente sem importância em estado puro. Se for importante, deixam mensagem."
+   ],
+   [
+    "Fazer cópia de segurança das fotografias",
+    "ba",
+    "Agendar",
+    "Hoje não custa nada adiar; num dia qualquer, vai custar muito. As tarefas que protegem de desastres raros são importantes e nunca urgentes."
+   ],
+   [
+    "Uma promoção que acaba hoje à noite",
+    "do",
+    "Mais tarde",
+    "O prazo é da loja, não é seu. Se ontem não queria aquilo, o relógio não o torna importante."
+   ],
+   [
+    "Planear a próxima semana",
+    "ba",
+    "Agendar",
+    "Vinte minutos à sexta-feira ou ao domingo. É a tarefa que mantém pequeno o quadro Fazer, e a primeira a cair numa semana cheia."
+   ],
+   [
+    "Um favor a um colega, «quando tiveres um segundo»",
+    "do",
+    "Delegar, ou Agendar com data",
+    "Ser prestável é importante. Largar o seu trabalho a meio não é. Marque uma hora e diga qual é."
+   ],
+   [
+    "Aprender algo para o emprego que quer",
+    "ba",
+    "Agendar",
+    "Importante para os próximos cinco anos e urgente em dia nenhum. Uma hora por semana num dia certo vale mais do que a ideia de «começar um dia destes»."
+   ],
+   [
+    "Uma conta que vence daqui a três semanas",
+    "do",
+    "Agendar",
+    "É importante e ainda não é urgente. Dê-lhe uma data uns dias antes do prazo, ou pague já se demorar menos de dois minutos."
+   ]
+  ],
+  "three": "Três perguntas que resolvem a maioria dos casos",
+  "questions": [
+   [
+    "Quem definiu o prazo?",
+    "Se não foi definido por si nem por alguém a quem tem de responder, talvez seja apenas urgente."
+   ],
+   [
+    "O que acontece se isto esperar uma semana?",
+    "Se a resposta honesta for «nada», não é urgente."
+   ],
+   [
+    "Daqui a um ano, ficaria contente por o ter feito?",
+    "Se sim, é importante, mesmo que ninguém lho peça."
+   ]
+  ],
+  "rule": [
+   "Uma regra prática para o quadro Fazer",
+   "Se houver mais do que meia dúzia de tarefas em Fazer, olhe outra vez. Algumas são apenas urgentes. Um quadro Fazer cheio costuma querer dizer que Agendar foi esquecido no mês passado."
+  ],
+  "more": "Mais exemplos organizados:"
+ }
+}

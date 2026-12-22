@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Eisenhower-Matrix Vorlage: kostenloses PDF zum Ausdrucken (A4 und US Letter)",
+  "description": "Kostenlose Vorlagen für die Eisenhower-Matrix: die klassischen vier Felder und ein Wochenplaner mit den Top 3 für heute. Als PDF, ohne Anmeldung und ohne E-Mail-Adresse.",
+  "h1": "Kostenlose Vorlage für die Eisenhower-Matrix",
+  "lead": "Zwei Vorlagen zum Ausdrucken, die du kostenlos herunterladen, drucken und weitergeben kannst. Ohne Anmeldung und ohne E-Mail-Adresse. Nimm die klassischen vier Felder oder den Wochenplaner mit den Top 3 für heute.",
+  "classic": [
+   "Klassische Matrix (Querformat)",
+   "Vier Felder mit Linien, ein Datumsfeld und eine kurze Erinnerung, was in welches Feld gehört."
+  ],
+  "weekly": [
+   "Meine Woche, sortiert (Hochformat)",
+   "Top 3 für heute, die vier Felder und Zeilen mit „Wenn ___, dann ___“, die jeder Aufgabe unter „Planen“ einen Zeitpunkt geben."
+  ],
+  "alts": [
+   "Eisenhower-Matrix zum Ausdrucken mit vier Feldern: Erledigen, Planen, Delegieren und Später",
+   "Wochenplaner zum Ausdrucken mit den Top 3 für heute und Wenn-dann-Zeilen im Feld Planen"
+  ],
+  "how": "So füllst du sie in zehn Minuten aus",
+  "steps": [
+   [
+    "Mach zuerst den Kopf frei.",
+    "Schreib alle Aufgaben auf einen Zettel, bevor du die Vorlage anfasst. Sortieren ist leichter, wenn sich nichts mehr versteckt."
+   ],
+   [
+    "Stell jeder Aufgabe zwei Fragen.",
+    "Ist sie <em>wichtig</em>, bringt sie also etwas voran, das dir am Herzen liegt? Ist sie <em>dringend</em>, hat es also echte Folgen, wenn sie liegen bleibt? Beides heißt „Erledigen“. Nur wichtig heißt „Planen“. Nur dringend heißt „Delegieren“. Keines von beiden heißt „Später“."
+   ],
+   [
+    "Halte „Erledigen“ kurz.",
+    "Wenn dort mehr als eine Handvoll Aufgaben steht, sind manche davon nur laut. Verschieb sie."
+   ],
+   [
+    "Gib jeder Aufgabe unter „Planen“ einen Zeitpunkt.",
+    "Auf dem Wochenblatt schreibst du zum Beispiel: „Wenn ich am Dienstag mit dem Mittagessen fertig bin, dann schreibe ich die erste Seite.“ Ohne Zeitpunkt bleibt eine Aufgabe dort gern liegen."
+   ],
+   [
+    "Wähl drei für heute aus,",
+    "zuerst aus „Erledigen“, dann aus „Planen“. Sortiere nach ein, zwei Tagen neu, denn Aufgaben wechseln das Feld, wenn Fristen näher rücken."
+   ]
+  ],
+  "why": "Warum eine Matrix hilft",
+  "why_p": [
+   "Ein Team um Meng Zhu von der Johns Hopkins University hat gezeigt, dass Menschen eher dringende als wichtige Aufgaben wählen, selbst wenn die wichtige mehr bringt. Sie nannten das den <em>Mere-Urgency-Effekt</em>. Er war stärker bei Menschen, die sich beschäftigt fühlen, und schwächer, wenn sie im Moment der Wahl daran erinnert wurden, was jede Aufgabe bringt (Zhu, Yang und Hsee, <cite>Journal of Consumer Research</cite>, 2018). Genau das passiert, wenn du „wichtig“ und „dringend“ als zwei getrennte Fragen stellst.",
+   "Die Zeilen mit „Wenn ___, dann ___“ gehen auf die Forschung zu <em>Durchführungsintentionen</em> zurück: In 94 Studien setzten Menschen, die vorab festlegten, wann und wo sie handeln, ihr Vorhaben öfter um als Menschen, die sich nur ein Ziel setzten (Gollwitzer und Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "Ist die Vorlage wirklich kostenlos?",
+    "Ja. Druck so viele, wie du willst, für dich, eine Klasse oder ein Team. Verlinke bitte diese Seite, statt die Dateien neu hochzuladen, damit alle die neueste Fassung bekommen."
+   ],
+   [
+    "Kann ich sie am Computer oder Tablet ausfüllen?",
+    "Ja. Die Online-Matrix läuft im Browser, ohne Anmeldung. Du kannst das PDF auch in jeder App öffnen, mit der man auf PDFs schreiben kann."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "Meine Woche, sortiert",
+  "week": "Woche vom:",
+  "top3": "Top 3 für heute",
+  "pick": "Zuerst aus „Erledigen“ wählen. Drei reichen.",
+  "when": "Wenn",
+  "will": "dann",
+  "schedule": "Wichtig, nicht dringend. Gib jeder Aufgabe einen Zeitpunkt.",
+  "rows": "Obere Reihe: wichtig. Untere Reihe: nicht wichtig.",
+  "free": "Kostenlos von willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22. Dezember 2026",
+ "examples": {
+  "title": "50 Beispiele für die Eisenhower-Matrix: echte Aufgaben, sortiert",
+  "description": "50 alltägliche Aufgaben aus Arbeit, Haushalt, Studium und Gesundheit, jeweils einsortiert in Erledigen, Planen, Delegieren oder Später.",
+  "lead": "Die Eisenhower-Matrix ist leicht erklärt und schwer anzuwenden. Schwierig wird es bei der ersten echten Aufgabe. Hier sind 50 ganz normale Aufgaben, auf die vier Felder verteilt, und was das Muster verrät.",
+  "remind": "Kurz zur Erinnerung die zwei Fragen. <strong>Wichtig</strong> heißt, es bringt etwas voran, das dir am Herzen liegt. <strong>Dringend</strong> heißt, es hat echte Folgen, wenn es nicht bald erledigt wird. Beides ergibt „Erledigen“. Nur wichtig ergibt „Planen“. Nur dringend ergibt „Delegieren“. Keines von beiden ergibt „Später“, das manche auch „Löschen“ nennen.",
+  "sections": [
+   [
+    "Bei der Arbeit",
+    [
+     "Die Rechnung korrigieren, auf die ein Kunde heute wartet",
+     "Vor der Besprechung um 14 Uhr auf die Frage der Chefin antworten",
+     "Den Kunden zurückrufen, dessen Bestellung verschwunden ist"
+    ],
+    [
+     "Den Plan fürs nächste Quartal schreiben",
+     "Die Tabellenfunktion lernen, die eine Stunde pro Woche spart",
+     "Ein Treffen mit der Person ausmachen, mit der du das ganze Jahr arbeitest",
+     "Den Lebenslauf aktualisieren, solange das letzte Projekt frisch ist"
+    ],
+    [
+     "Einen Besprechungsraum für Donnerstag auftreiben",
+     "Das wöchentliche Statusformular ausfüllen",
+     "Eine Frage beantworten, die jemand anderes im Team besser kennt"
+    ],
+    [
+     "Das gemeinsame Laufwerk aufräumen",
+     "Den 40-Seiten-Bericht lesen, nach dem dich niemand gefragt hat",
+     "Alte Dateien einheitlich umbenennen"
+    ]
+   ],
+   [
+    "Zu Hause",
+    [
+     "Die Stromrechnung bezahlen, die morgen fällig ist",
+     "Das Rezept einlösen, bevor die Apotheke schließt",
+     "Wegen des Lecks den Klempner anrufen"
+    ],
+    [
+     "Den Kontrolltermin beim Zahnarzt vereinbaren",
+     "Den Reisepass verlängern, der im Frühjahr abläuft",
+     "Einen Dauerauftrag zum Sparen einrichten",
+     "Am Sonntag das Essen für die Woche planen"
+    ],
+    [
+     "Auf ein Paket warten, wenn ohnehin jemand anderes zu Hause ist",
+     "Die Bücher zurückgeben, wenn jemand aus der WG an der Bibliothek vorbeikommt",
+     "Müllbeutel nachkaufen: auf die gemeinsame Einkaufsliste damit"
+    ],
+    [
+     "Handyfotos aus zehn Jahren sortieren",
+     "Den Schuppen neu streichen",
+     "Das Bücherregal alphabetisch ordnen"
+    ]
+   ],
+   [
+    "Studium und Schule",
+    [
+     "Die Hausarbeit fertigstellen, die um Mitternacht fällig ist",
+     "Das Thema für den Test morgen wiederholen",
+     "Der Dozentin schreiben, bevor die Frist für die Verlängerung abläuft"
+    ],
+    [
+     "Das Projekt anfangen, das in drei Wochen fällig ist",
+     "Jeden Samstag eine alte Klausur durcharbeiten",
+     "In die Sprechstunde gehen, zu dem Thema, das du immer meidest",
+     "Deine Notizen auf eine Seite pro Kapitel kürzen"
+    ],
+    [
+     "Den Gruppenraum buchen: Frag, wer gerade auf dem Campus ist",
+     "Die Handouts drucken: in der Gruppe aufteilen",
+     "Den Prüfungsraum herausfinden: im Kurs-Chat fragen"
+    ],
+    [
+     "Jeden Ordner farblich kennzeichnen",
+     "Eine Vorlesung noch einmal ansehen, die du schon verstanden hast",
+     "Fünf Notiz-Apps vergleichen"
+    ]
+   ],
+   [
+    "Gesundheit und Menschen",
+    [
+     "Jemanden anrufen, der gerade eine schwere Woche hat",
+     "Medikamente nachbestellen, die in zwei Tagen aufgebraucht sind"
+    ],
+    [
+     "Drei Spaziergänge pro Woche, mit festen Tagen",
+     "Den Sehtest vereinbaren",
+     "Einen Besuch bei deinen Eltern planen",
+     "Vor Arbeitstagen um elf schlafen"
+    ],
+    [
+     "Das Restaurant aussuchen: Lass die Person wählen, der es am wichtigsten ist",
+     "Geld fürs Gruppengeschenk einsammeln: teilt es euch auf"
+    ],
+    [
+     "Ein neues Fitnessstudio suchen, in das du diesen Monat nicht gehst",
+     "Auf jede Nachricht im Gruppenchat antworten",
+     "Die Hausapotheke neu ordnen"
+    ]
+   ]
+  ],
+  "common": "Was die Beispiele gemeinsam haben",
+  "points": [
+   [
+    "„Erledigen“ ist kurz.",
+    "Jede Aufgabe dort hat eine echte Frist in den nächsten ein, zwei Tagen und echte Folgen, wenn man sie verpasst. Stehen bei dir zehn Dinge in diesem Feld, sind manche davon nur laut."
+   ],
+   [
+    "In „Planen“ wird das Leben besser.",
+    "Nichts in diesem Feld drängt sich je auf. Deshalb braucht jede Aufgabe ein Datum. Eine geplante Aufgabe ohne Datum ist ein Wunsch."
+   ],
+   [
+    "„Delegieren“ geht auch ohne Personal.",
+    "Wenn niemand da ist, der die Aufgabe übernimmt, bedeutet das Feld trotzdem etwas: Mach es schnell, mach es absichtlich nicht perfekt, teil es dir mit jemandem oder bündle es mit anderen Kleinigkeiten."
+   ],
+   [
+    "„Später“ ist ehrlich.",
+    "Die meisten dieser Aufgaben sind völlig in Ordnung. Sie sind nur nichts für diesen Monat. Wenn sie im vierten Feld stehen, musst du sie nicht mehr mit dir herumtragen."
+   ]
+  ],
+  "move": [
+   "Dieselbe Aufgabe kann wandern",
+   "Den Reisepass zu verlängern steht im Januar unter „Planen“ und landet in der Woche vor dem Flug unter „Erledigen“. So soll die Matrix funktionieren. Was du früh planst, bleibt ruhig. Was du liegen lässt, wird von allein dringend, meistens im falschen Moment.",
+   "Sortiere deshalb alle ein, zwei Tage neu. Das dauert ein paar Minuten und ist der Teil, den die meisten auslassen."
+  ],
+  "try": [
+   "Probier es mit deiner eigenen Liste",
+   "Schreib alles auf, was dir im Kopf herumgeht, und gib dann jeder Aufgabe zwei Antworten. Das geht im Browser, auf Papier oder in der App. Alle drei Wege sind kostenlos und ohne Konto."
+  ]
+ },
+ "urgent": {
+  "title": "Dringend oder wichtig: 10 Aufgaben, die oft im falschen Feld landen",
+  "description": "Der Unterschied zwischen dringend und wichtig, gezeigt an zehn alltäglichen Aufgaben, die viele falsch einsortieren, und drei Fragen, die Klarheit schaffen.",
+  "h1": "Dringend oder wichtig? Zehn Aufgaben, die oft falsch eingeordnet werden",
+  "lead": "Dringend und wichtig klingt nach dem Gleichen, bis man eine echte Liste sortiert. Hier sind zehn Aufgaben, die viele ins falsche Feld stecken, und wo sie besser passen.",
+  "tests": "Die zwei Tests",
+  "urgent": [
+   "Dringend:",
+   "Hat es echte Folgen, wenn das nicht bald erledigt wird? Eine verpasste Frist, eine Gebühr, jemand kommt nicht weiter."
+  ],
+  "important": [
+   "Wichtig:",
+   "Bringt das etwas voran, das dir am Herzen liegt? Gesundheit, Geld, Menschen, Arbeit, auf die du stolz bist."
+  ],
+  "gap": "Dringlichkeit spürt man sofort. Wichtigkeit ist leise. Wegen dieser Lücke gibt es die Matrix, und deshalb landen diese zehn Aufgaben so oft falsch.",
+  "ten": "Zehn Aufgaben, die oft falsch eingeordnet werden",
+  "labels": [
+   "Fühlt sich an wie:",
+   "Besser:"
+  ],
+  "tasks": [
+   [
+    "E-Mails sofort beantworten",
+    "do",
+    "Delegieren oder feste Zeiten",
+    "Eine neue Nachricht wirkt dringend, weil sie neu ist. Bei den meisten E-Mails macht es nichts, wenn sie drei Stunden warten. Schau zwei- oder dreimal am Tag zu festen Zeiten nach, und das Gefühl der Dringlichkeit verschwindet."
+   ],
+   [
+    "Sport",
+    "ba",
+    "Planen",
+    "Sport hat nie eine Frist, also verliert er gegen alles, was eine hat. Genau daran erkennst du eine Aufgabe für „Planen“. Leg die Tage fest."
+   ],
+   [
+    "Eine Besprechung, die jemand anderes angesetzt hat",
+    "do",
+    "Oft Delegieren",
+    "Sie hat eine Uhrzeit, also wirkt sie dringend. Frag dich, was passiert, wenn du nicht dabei bist. Lautet die Antwort „nichts“, schick eine Notiz oder bitte um die Zusammenfassung."
+   ],
+   [
+    "Ein Anruf von einer unbekannten Nummer",
+    "do",
+    "Delegieren",
+    "Klingeln ist die reinste Form von dringend, aber nicht wichtig. Wenn es wichtig ist, hinterlässt die Person eine Nachricht."
+   ],
+   [
+    "Fotos sichern",
+    "ba",
+    "Planen",
+    "Heute kostet es nichts, es nicht zu tun, an irgendeinem unbekannten Tag sehr viel. Aufgaben, die vor seltenen Katastrophen schützen, sind wichtig und nie dringend."
+   ],
+   [
+    "Ein Angebot, das heute Abend endet",
+    "do",
+    "Später",
+    "Die Frist gehört dem Laden, nicht dir. Wenn du das Ding gestern nicht wolltest, macht die Uhr es nicht wichtig."
+   ],
+   [
+    "Die nächste Woche planen",
+    "ba",
+    "Planen",
+    "Zwanzig Minuten am Freitag oder Sonntag. Diese Aufgabe hält das Feld „Erledigen“ klein, und in einer vollen Woche fällt sie als erste weg."
+   ],
+   [
+    "Ein Gefallen für jemanden im Team, „wenn du kurz Zeit hast“",
+    "do",
+    "Delegieren oder mit Datum planen",
+    "Hilfsbereit zu sein ist wichtig. Mittendrin die eigene Arbeit fallen zu lassen nicht. Gib der Sache eine Uhrzeit und sag sie weiter."
+   ],
+   [
+    "Etwas lernen für den Job, den du willst",
+    "ba",
+    "Planen",
+    "Wichtig für die nächsten fünf Jahre und an keinem einzigen Tag dringend. Eine Stunde pro Woche an einem festen Tag ist besser als der Vorsatz, „irgendwann anzufangen“."
+   ],
+   [
+    "Eine Rechnung, die in drei Wochen fällig ist",
+    "do",
+    "Planen",
+    "Sie ist wichtig, aber noch nicht dringend. Gib ihr ein Datum ein paar Tage vor der Frist, oder bezahl sie gleich, wenn es keine zwei Minuten dauert."
+   ]
+  ],
+  "three": "Drei Fragen, die die meisten Fälle klären",
+  "questions": [
+   [
+    "Wer hat die Frist gesetzt?",
+    "Wenn das weder du warst noch jemand, dem du Rechenschaft schuldest, ist es vielleicht nur dringend."
+   ],
+   [
+    "Was passiert, wenn das eine Woche wartet?",
+    "Lautet die ehrliche Antwort „nichts“, ist es nicht dringend."
+   ],
+   [
+    "Wärst du in einem Jahr froh, es getan zu haben?",
+    "Wenn ja, ist es wichtig, auch wenn niemand danach fragt."
+   ]
+  ],
+  "rule": [
+   "Eine Faustregel für das Feld „Erledigen“",
+   "Wenn dort mehr als eine Handvoll Aufgaben steht, schau noch einmal hin. Manche davon sind nur dringend. Ein volles Feld „Erledigen“ heißt meistens, dass „Planen“ im letzten Monat zu kurz kam."
+  ],
+  "more": "Mehr sortierte Beispiele:"
+ }
+}

@@ -1,0 +1,303 @@
+{
+ "template": {
+  "title": "Modèle de matrice d'Eisenhower : PDF gratuit à imprimer (A4 et US Letter)",
+  "description": "Modèles gratuits de matrice d'Eisenhower à imprimer : les quatre cases classiques et une fiche hebdomadaire avec le Top 3 du jour. En PDF, sans inscription ni adresse e-mail.",
+  "h1": "Modèle gratuit de matrice d'Eisenhower",
+  "lead": "Deux modèles à télécharger, imprimer et partager gratuitement. Sans inscription ni adresse e-mail. Choisissez les quatre cases classiques, ou la fiche de la semaine avec le Top 3 du jour.",
+  "classic": [
+   "Matrice classique (paysage)",
+   "Quatre cases avec des lignes, un champ pour la date et un bref rappel de ce qui va dans chaque case."
+  ],
+  "weekly": [
+   "Ma semaine, triée (portrait)",
+   "Le Top 3 du jour, les quatre cases, et des lignes « Quand ___, je ___ » qui donnent un moment précis à chaque tâche à planifier."
+  ],
+  "alts": [
+   "Matrice d'Eisenhower à imprimer avec quatre cases : Faire, Planifier, Déléguer et Plus tard",
+   "Fiche hebdomadaire à imprimer avec le Top 3 du jour et des lignes Quand, je dans la case Planifier"
+  ],
+  "how": "Comment la remplir en dix minutes",
+  "steps": [
+   [
+    "Videz-vous d'abord la tête.",
+    "Notez toutes vos tâches sur un brouillon avant de toucher au modèle. Trier est plus facile quand plus rien ne se cache."
+   ],
+   [
+    "Posez deux questions pour chaque tâche.",
+    "Est-elle <em>importante</em>, c'est-à-dire fait-elle avancer quelque chose qui compte pour vous ? Est-elle <em>urgente</em>, c'est-à-dire y a-t-il un vrai coût à attendre ? Les deux : « Faire ». Importante seulement : « Planifier ». Urgente seulement : « Déléguer ». Ni l'un ni l'autre : « Plus tard »."
+   ],
+   [
+    "Gardez « Faire » courte.",
+    "Si elle contient plus d'une poignée de tâches, certaines font seulement du bruit. Changez-les de case."
+   ],
+   [
+    "Donnez un moment à chaque tâche de « Planifier ».",
+    "Sur la fiche de la semaine, écrivez par exemple : « Quand j'aurai fini de déjeuner mardi, j'écrirai la première page. » Une tâche sans moment précis a tendance à rester là."
+   ],
+   [
+    "Choisissez-en trois pour aujourd'hui,",
+    "d'abord dans « Faire », puis dans « Planifier ». Refaites le tri un ou deux jours plus tard : les tâches changent de case quand les échéances approchent."
+   ]
+  ],
+  "why": "Pourquoi une matrice aide",
+  "why_p": [
+   "Une équipe menée par Meng Zhu, de l'université Johns Hopkins, a montré que nous avons tendance à choisir les tâches urgentes plutôt que les importantes, même quand l'importante rapporte davantage. Ils ont appelé cela le <em>mere urgency effect</em>, l'effet de simple urgence. Il était plus fort chez les personnes qui se sentent débordées, et plus faible quand on leur rappelait, au moment du choix, ce que chaque tâche rapportait (Zhu, Yang et Hsee, <cite>Journal of Consumer Research</cite>, 2018). Écrire « important » et « urgent » comme deux questions séparées fait exactement cela.",
+   "Les lignes « Quand ___, je ___ » viennent des recherches sur les <em>intentions d'implémentation</em> : dans 94 études, les personnes qui décidaient à l'avance quand et où agir passaient plus souvent à l'action que celles qui se fixaient seulement un but (Gollwitzer et Sheeran, 2006)."
+  ],
+  "q": [
+   [
+    "Est-ce vraiment gratuit ?",
+    "Oui. Imprimez-en autant que vous voulez, pour vous, une classe ou une équipe. Merci de partager un lien vers cette page plutôt que de remettre les fichiers en ligne, pour que chacun ait la dernière version."
+   ],
+   [
+    "Puis-je la remplir sur ordinateur ou tablette ?",
+    "Oui. La matrice en ligne fonctionne dans votre navigateur, sans inscription. Vous pouvez aussi ouvrir le PDF dans toute appli qui permet d'écrire sur un PDF."
+   ]
+  ]
+ },
+ "planner": {
+  "title": "Ma semaine, triée",
+  "week": "Semaine du :",
+  "top3": "Top 3 du jour",
+  "pick": "Choisissez d'abord dans « Faire ». Trois suffisent.",
+  "when": "Quand",
+  "will": "je",
+  "schedule": "Important, pas urgent. Donnez un moment à chaque tâche.",
+  "rows": "Ligne du haut : important. Ligne du bas : pas important.",
+  "free": "Gratuit sur willtoforge.com/eisenhower-matrix"
+ },
+ "date": "22 décembre 2026",
+ "examples": {
+  "title": "50 exemples de matrice d'Eisenhower : de vraies tâches triées",
+  "description": "50 tâches courantes du travail, de la maison, des études et de la santé, chacune dans sa case : Faire, Planifier, Déléguer ou Plus tard.",
+  "lead": "La matrice d'Eisenhower est facile à expliquer et difficile à appliquer. Les ennuis commencent avec la première vraie tâche. Voici 50 tâches ordinaires, triées dans les quatre cases, et ce que l'ensemble nous apprend.",
+  "remind": "Petit rappel des deux questions. <strong>Important</strong> veut dire que cela fait avancer quelque chose qui compte pour vous. <strong>Urgent</strong> veut dire qu'il y a un vrai coût si ce n'est pas fait bientôt. Les deux donnent « Faire ». Important seulement donne « Planifier ». Urgent seulement donne « Déléguer ». Ni l'un ni l'autre donne « Plus tard », que certains appellent « Supprimer ».",
+  "sections": [
+   [
+    "Au travail",
+    [
+     "Corriger la facture qu'un client attend aujourd'hui",
+     "Répondre à la question de votre responsable avant la réunion de 14 h",
+     "Rappeler le client dont la commande s'est perdue"
+    ],
+    [
+     "Rédiger le plan du prochain trimestre",
+     "Apprendre la fonction du tableur qui ferait gagner une heure par semaine",
+     "Prévoir un point avec la personne avec qui vous travaillerez toute l'année",
+     "Mettre votre CV à jour tant que le dernier projet est frais"
+    ],
+    [
+     "Trouver une salle de réunion pour jeudi",
+     "Remplir le point d'avancement hebdomadaire",
+     "Répondre à une question que quelqu'un d'autre dans l'équipe maîtrise mieux"
+    ],
+    [
+     "Ranger le dossier partagé",
+     "Lire le rapport de 40 pages dont personne ne vous a parlé",
+     "Renommer de vieux fichiers pour les harmoniser"
+    ]
+   ],
+   [
+    "À la maison",
+    [
+     "Payer la facture d'électricité à régler demain",
+     "Récupérer l'ordonnance avant la fermeture de la pharmacie",
+     "Appeler le plombier pour la fuite"
+    ],
+    [
+     "Prendre rendez-vous pour le contrôle chez le dentiste",
+     "Renouveler le passeport qui expire au printemps",
+     "Mettre en place un virement automatique pour épargner",
+     "Prévoir le dimanche les dîners de la semaine"
+    ],
+    [
+     "Attendre un colis, si quelqu'un d'autre est de toute façon à la maison",
+     "Rendre les livres, si quelqu'un passe devant la bibliothèque",
+     "Racheter des sacs poubelle : ajoutez-les à la liste de courses partagée"
+    ],
+    [
+     "Trier dix ans de photos sur le téléphone",
+     "Repeindre l'abri de jardin",
+     "Classer la bibliothèque par ordre alphabétique"
+    ]
+   ],
+   [
+    "Études",
+    [
+     "Finir la dissertation à rendre à minuit",
+     "Réviser le chapitre du contrôle de demain",
+     "Écrire à l'enseignante avant la date limite pour demander un délai"
+    ],
+    [
+     "Commencer le projet à rendre dans trois semaines",
+     "Faire un ancien sujet d'examen chaque samedi",
+     "Aller poser vos questions sur le sujet que vous évitez toujours",
+     "Résumer vos notes en une page par chapitre"
+    ],
+    [
+     "Réserver la salle de travail : demandez à quelqu'un qui est sur le campus",
+     "Imprimer les documents : partagez-vous la tâche",
+     "Trouver la salle d'examen : demandez dans la discussion de la classe"
+    ],
+    [
+     "Donner une couleur à chaque dossier",
+     "Revoir un cours que vous avez déjà compris",
+     "Comparer cinq applis de prise de notes"
+    ]
+   ],
+   [
+    "Santé et proches",
+    [
+     "Appeler quelqu'un qui passe une semaine difficile",
+     "Renouveler un traitement qui se termine dans deux jours"
+    ],
+    [
+     "Trois promenades par semaine, à des jours précis",
+     "Prendre rendez-vous pour un contrôle de la vue",
+     "Prévoir une visite chez vos parents",
+     "Dormir à onze heures les veilles de travail"
+    ],
+    [
+     "Choisir le restaurant : laissez faire la personne la plus motivée",
+     "Collecter l'argent du cadeau commun : partagez-vous la tâche"
+    ],
+    [
+     "Chercher une nouvelle salle de sport où vous n'irez pas ce mois-ci",
+     "Répondre à chaque message d'une discussion de groupe",
+     "Réorganiser l'armoire à pharmacie"
+    ]
+   ]
+  ],
+  "common": "Ce que ces exemples ont en commun",
+  "points": [
+   [
+    "« Faire » est courte.",
+    "Chaque tâche y a une vraie échéance d'ici un jour ou deux et un vrai coût si on la manque. Si votre case contient dix tâches, certaines font seulement du bruit."
+   ],
+   [
+    "« Planifier » est la case où la vie s'améliore.",
+    "Rien dans cette case ne se rappellera à vous. C'est pourquoi chaque tâche a besoin d'une date. Une tâche à planifier sans date n'est qu'un souhait."
+   ],
+   [
+    "« Déléguer » ne demande pas d'avoir du personnel.",
+    "Si vous n'avez personne à qui confier la tâche, la case garde un sens : faites-la vite, faites-la sans viser la perfection, partagez-la ou regroupez-la avec d'autres petites tâches."
+   ],
+   [
+    "« Plus tard » est honnête.",
+    "La plupart de ces tâches sont de bonnes idées. Elles ne sont simplement pas pour ce mois-ci. Les écrire dans la quatrième case permet de ne plus les porter avec soi."
+   ]
+  ],
+  "move": [
+   "Une même tâche peut changer de case",
+   "Renouveler un passeport se trouve dans « Planifier » en janvier et arrive dans « Faire » la semaine avant le vol. C'est la matrice qui fonctionne. Les tâches prévues tôt restent calmes. Celles qu'on laisse de côté deviennent urgentes toutes seules, en général au mauvais moment.",
+   "Refaites donc le tri tous les jours ou tous les deux jours. Cela prend quelques minutes, et c'est l'étape que la plupart des gens sautent."
+  ],
+  "try": [
+   "Essayez avec votre propre liste",
+   "Notez tout ce que vous avez en tête, puis donnez deux réponses à chaque tâche. Vous pouvez le faire dans le navigateur, sur papier ou dans l'appli. Les trois sont gratuits et sans compte."
+  ]
+ },
+ "urgent": {
+  "title": "Urgent ou important : 10 tâches souvent mises dans la mauvaise case",
+  "description": "La différence entre urgent et important, montrée avec dix tâches courantes souvent mal classées, et trois questions pour trancher.",
+  "h1": "Urgent ou important ? Dix tâches souvent mal classées",
+  "lead": "Urgent et important semblent dire la même chose, jusqu'au jour où l'on trie une vraie liste. Voici dix tâches que beaucoup mettent dans la mauvaise case, et celle qui leur convient mieux.",
+  "tests": "Les deux tests",
+  "urgent": [
+   "Urgent :",
+   "y a-t-il un vrai coût si ce n'est pas fait bientôt ? Une échéance manquée, des frais, quelqu'un qui reste bloqué."
+  ],
+  "important": [
+   "Important :",
+   "est-ce que cela fait avancer quelque chose qui compte pour vous ? La santé, l'argent, les proches, un travail dont vous êtes fier."
+  ],
+  "gap": "L'urgence se ressent facilement. L'importance est discrète. C'est cet écart qui justifie la matrice, et c'est pour cela que ces dix tâches sont mal classées.",
+  "ten": "Dix tâches souvent mal classées",
+  "labels": [
+   "On pense :",
+   "Mieux :"
+  ],
+  "tasks": [
+   [
+    "Répondre aux e-mails dès leur arrivée",
+    "do",
+    "Déléguer, ou à heures fixes",
+    "Un nouveau message semble urgent parce qu'il est nouveau. La plupart des e-mails peuvent attendre trois heures sans conséquence. Consultez-les deux ou trois fois par jour à heures fixes, et cette impression disparaît."
+   ],
+   [
+    "Faire du sport",
+    "ba",
+    "Planifier",
+    "Le sport n'a jamais d'échéance, donc il perd toujours face à ce qui en a une. C'est le signe d'une tâche à planifier. Choisissez les jours."
+   ],
+   [
+    "Une réunion fixée par quelqu'un d'autre",
+    "do",
+    "Souvent Déléguer",
+    "Elle a une heure de début, donc elle semble urgente. Demandez-vous ce qui se passe si vous n'y êtes pas. Si la réponse est « rien », envoyez un mot ou demandez le compte rendu."
+   ],
+   [
+    "Un appel d'un numéro inconnu",
+    "do",
+    "Déléguer",
+    "Un téléphone qui sonne, c'est l'urgent sans importance à l'état pur. Si c'est important, on vous laissera un message."
+   ],
+   [
+    "Sauvegarder vos photos",
+    "ba",
+    "Planifier",
+    "Aucun coût aujourd'hui, un coût énorme un jour qu'on ne connaît pas. Les tâches qui protègent des catastrophes rares sont importantes et jamais urgentes."
+   ],
+   [
+    "Une promotion qui se termine ce soir",
+    "do",
+    "Plus tard",
+    "L'échéance est celle du magasin, pas la vôtre. Si vous n'en vouliez pas hier, l'horloge ne rend pas la chose importante."
+   ],
+   [
+    "Préparer la semaine prochaine",
+    "ba",
+    "Planifier",
+    "Vingt minutes le vendredi ou le dimanche. C'est la tâche qui garde la case « Faire » petite, et la première qu'on abandonne quand la semaine est chargée."
+   ],
+   [
+    "Un service pour un collègue, « quand tu auras une seconde »",
+    "do",
+    "Déléguer, ou Planifier avec une date",
+    "Rendre service est important. Interrompre votre travail en plein milieu ne l'est pas. Fixez une heure et donnez-la-lui."
+   ],
+   [
+    "Apprendre une compétence pour le poste que vous visez",
+    "ba",
+    "Planifier",
+    "Important pour les cinq prochaines années et urgent aucun jour. Une heure par semaine à jour fixe vaut mieux que l'idée de « s'y mettre un jour »."
+   ],
+   [
+    "Une facture à payer dans trois semaines",
+    "do",
+    "Planifier",
+    "Elle est importante, mais pas encore urgente. Donnez-lui une date quelques jours avant l'échéance, ou payez-la tout de suite si cela prend moins de deux minutes."
+   ]
+  ],
+  "three": "Trois questions qui règlent la plupart des cas",
+  "questions": [
+   [
+    "Qui a fixé l'échéance ?",
+    "Si ce n'est ni vous ni quelqu'un à qui vous rendez des comptes, c'est peut-être seulement urgent."
+   ],
+   [
+    "Que se passe-t-il si cela attend une semaine ?",
+    "Si la réponse honnête est « rien », ce n'est pas urgent."
+   ],
+   [
+    "Dans un an, serez-vous content de l'avoir fait ?",
+    "Si oui, c'est important, même si personne ne vous le demande."
+   ]
+  ],
+  "rule": [
+   "Une règle simple pour la case « Faire »",
+   "Si elle contient plus d'une poignée de tâches, regardez-la de nouveau. Certaines ne sont qu'urgentes. Une case « Faire » pleine signifie souvent que « Planifier » a été négligée le mois dernier."
+  ],
+  "more": "D'autres exemples triés :"
+ }
+}
