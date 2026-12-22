@@ -67,5 +67,10 @@
  "q4": "Puis-je l'imprimer ?",
  "a4": "Oui. « {print} » met sur la page uniquement les quatre cases et vos tâches. Pour une matrice vierge à remplir à la main :",
  "q5": "Pourquoi la quatrième case s'appelle-t-elle « Plus tard » ?",
- "a5": "Certains l'appellent « Éliminer » ou « Supprimer ». Beaucoup de ces tâches méritent un second regard avant d'être abandonnées."
+ "a5": "Certains l'appellent « Éliminer » ou « Supprimer ». Beaucoup de ces tâches méritent un second regard avant d'être abandonnées.",
+ "ny_h": "Nouveau départ de janvier",
+ "ny_p": "Neuf tâches toutes prêtes pour bien commencer janvier, déjà dans leurs cases. Adaptez les mots à votre situation.",
+ "ny_go": "Ajouter les tâches du Nouvel An",
+ "t_ny": "Tâches du Nouvel An ajoutées",
+ "ny": ["Terminer une chose restée en plan l'an dernier", "Payer ou résilier ce qui arrive à échéance en janvier", "Choisir un objectif pour l'année et noter sa première étape", "Prendre le rendez-vous médical que je repousse", "Relire cette liste chaque dimanche, 10 minutes", "Répondre aux messages accumulés pendant les fêtes", "Confier une tâche que quelqu'un d'autre peut faire", "D'anciens projets que je reprendrai peut-être", "Trier les photos de l'an dernier"]
 }

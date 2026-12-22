@@ -43,7 +43,7 @@
 "f5": "Tinjauan harian yang membahas tugas terlambat satu per satu",
 "f6": "Ekspor dan impor datamu", "n1": "Geser tugas untuk menyelesaikan, menunda, memindahkan, atau menghapusnya", "n2": "Tunda tugas atau pengingat, dari 5 menit hingga minggu depan", "n3": "Kotak masuk catatan, dan catatan berantakan dipilah jadi tugas baris demi baris",
 "pro_h3": "Pro, sekali bayar",
-"p1": "Gelembung mengambang untuk mencatat tugas dari dalam aplikasi lain mana pun",
+"p1": "Android: gelembung mengambang untuk mencatat tugas dari dalam aplikasi lain mana pun",
 "p2": "Tambah banyak tugas: tempel daftar dan pilah ke dalam kotak",
 "p3": "Cadangan otomatis ke folder pilihanmu", "p4": "Kunci catatan dan tugas pribadi dengan satu kata sandi, disimpan terenkripsi", "p5": "Suara pengingat untuk tiap kuadran dan label",
 "pro_trial": "Pro bisa dicoba gratis selama 7 hari tanpa kartu dan tanpa daftar. Tidak ada langganan.",
@@ -75,5 +75,14 @@
 "pdf_de": "Mendesak, tidak penting. Serahkan, atau kerjakan cepat.",
 "pdf_ba": "Bukan keduanya. Tinjau nanti, atau lepaskan.",
 "pdf_quote": "“Yang penting jarang mendesak, dan yang mendesak jarang penting.”",
-"pdf_credit": "Template gratis dari aplikasi Android Matriks Eisenhower: Tugas"
+"pdf_credit": "Template gratis dari aplikasi Android Matriks Eisenhower: Tugas",
+"promise": "Gratis dipakai. Tanpa langganan, tanpa akun, tanpa iklan, dan tugasmu tetap di ponselmu. Pro punya satu harga, dibayar sekali.",
+"aka": "Matriks ini juga disebut kotak Eisenhower, matriks prioritas, atau matriks mendesak-penting.",
+"cmp_h3": "Apa yang gratis dan apa yang ada di Pro",
+"cmp_what": "Fitur",
+"f7": "Set warna: klasik, ramah buta warna, kontras tinggi, dan tenang",
+"p6": "Nama buatanmu sendiri untuk keempat kotak",
+"p7": "Empat set warna lagi, warna pilihanmu sendiri, dan latar kertas atau hitam pekat",
+"p8": "iPhone: tambah cepat dengan Siri, Tombol Tindakan, Pusat Kontrol, atau widget Layar Terkunci, tanpa membuka aplikasi",
+"b7": "Mengapa orang berhenti memakai daftar tugas"
 }

@@ -43,7 +43,7 @@
 "f5": "A daily review that walks through overdue tasks one at a time",
 "f6": "Export and import of your data", "n1": "Swipe a task to mark it done, postpone it, move it or delete it", "n2": "Snooze a task or reminder, from 5 minutes to next week", "n3": "A notes inbox, and a messy note sorted into tasks line by line",
 "pro_h3": "Pro, one payment",
-"p1": "A floating bubble to capture a task from inside any other app",
+"p1": "Android: a floating bubble to capture a task from inside any other app",
 "p2": "Bulk add: paste a list and sort it into the boxes",
 "p3": "Automatic backups to a folder you choose", "p4": "Lock private notes and tasks with one password, kept encrypted", "p5": "Reminder sounds for each quadrant and label",
 "pro_trial": "Pro is free to try for 7 days with no card and no sign-up. There is no subscription.",
@@ -75,5 +75,14 @@
 "pdf_de": "Urgent, not important. Hand off, or do quickly.",
 "pdf_ba": "Neither. Revisit later, or let it go.",
 "pdf_quote": "\"What is important is seldom urgent and what is urgent is seldom important.\"",
-"pdf_credit": "Free template from the Eisenhower Matrix: To-Do List app for Android"
+"pdf_credit": "Free template from the Eisenhower Matrix: To-Do List app for Android",
+"promise": "Free to use. No subscription, no account, no ads, and your tasks stay on your phone. Pro is one price, paid once.",
+"aka": "You may also see it called the Eisenhower box, the priority matrix or the urgent-important matrix.",
+"cmp_h3": "What's free and what's in Pro",
+"cmp_what": "Feature",
+"f7": "Color sets: classic, color-blind friendly, high contrast and calm",
+"p6": "Your own names for the four boxes",
+"p7": "Four more color sets, colors of your own, and paper or true black backgrounds",
+"p8": "iPhone: quick add with Siri, the Action Button, Control Center or a Lock Screen widget, without opening the app",
+"b7": "Why people give up on to-do lists"
 }

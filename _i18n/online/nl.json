@@ -67,5 +67,10 @@
  "q4": "Kan ik het printen?",
  "a4": "Ja. „{print}” zet alleen de vier vakken en je taken op de pagina. Een lege matrix om met de hand in te vullen vind je hier:",
  "q5": "Waarom heet het vierde vak Later?",
- "a5": "Sommigen noemen het Elimineren of Schrappen. Veel van deze taken zijn een tweede blik waard voordat je ze laat vallen."
+ "a5": "Sommigen noemen het Elimineren of Schrappen. Veel van deze taken zijn een tweede blik waard voordat je ze laat vallen.",
+ "ny_h": "Frisse start in het nieuwe jaar",
+ "ny_p": "Negen kant-en-klare taken voor een frisse start in januari, al in het juiste vak. Pas de tekst aan zoals je wilt.",
+ "ny_go": "Nieuwjaarstaken toevoegen",
+ "t_ny": "Nieuwjaarstaken toegevoegd",
+ "ny": ["Eén ding van vorig jaar afmaken", "Betalen of opzeggen wat in januari afloopt", "Eén doel voor het jaar kiezen en de eerste stap opschrijven", "De controle-afspraak maken die ik steeds uitstel", "Deze lijst elke zondag doornemen, 10 minuten", "Berichten beantwoorden die in de feestdagen bleven liggen", "Eén klus overdragen die iemand anders kan doen", "Oude plannen waar ik misschien op terugkom", "Foto's van vorig jaar uitzoeken"]
 }

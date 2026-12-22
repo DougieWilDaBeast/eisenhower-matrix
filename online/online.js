@@ -123,8 +123,14 @@
     });
     var any = tasks.length > 0;
     $('examples').hidden = any;
+    if ($('ny')) $('ny').hidden = !newYear() || tasks.some(function (t) { return T.ny.indexOf(t.text) >= 0; });
     $('copy').hidden = $('reset').hidden = !any;
     $('cleardone').hidden = !tasks.some(function (t) { return t.done; });
+  }
+  // The New Year reset shows from 20 December to the end of January, or any time from a link to #new-year.
+  function newYear() {
+    var d = new Date(), m = d.getMonth();
+    return location.hash === '#new-year' || m === 0 || (m === 11 && d.getDate() >= 20);
   }
   function commit() { save(); render(); }
 
@@ -226,6 +232,15 @@
     commit();
     toast(T.t_examples, true);
   };
+  // Adds to the tasks already there, so nobody loses a list by pressing it.
+  if ($('ny')) $('ny-go').onclick = function () {
+    remember();
+    T.ny.forEach(function (x, i) { tasks.push({ id: newId(), text: x, box: EXAMPLE_BOXES[i], done: false }); });
+    commit();
+    toast(T.t_ny, true);
+    $('undo').focus();
+  };
+  window.addEventListener('hashchange', render);
   $('copy').onclick = function () {
     var out = ORDER.map(function (q) {
       var mine = tasks.filter(function (t) { return t.box === q; });

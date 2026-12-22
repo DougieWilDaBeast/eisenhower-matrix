@@ -43,7 +43,7 @@
 "f5": "Een dagelijkse review die achterstallige taken één voor één met je doorloopt",
 "f6": "Je gegevens exporteren en importeren", "n1": "Veeg over een taak om hem af te vinken, uit te stellen, te verplaatsen of te verwijderen", "n2": "Stel een taak of herinnering uit, van 5 minuten tot volgende week", "n3": "Een notitie-inbox, en een rommelige notitie regel voor regel omgezet in taken",
 "pro_h3": "Pro, één betaling",
-"p1": "Een zwevende bubbel om vanuit elke andere app een taak vast te leggen",
+"p1": "Android: een zwevende bubbel om vanuit elke andere app een taak vast te leggen",
 "p2": "Meerdere taken toevoegen: plak een lijst en verdeel die over de vakken",
 "p3": "Automatische back-ups naar een map die je zelf kiest", "p4": "Vergrendel privénotities en -taken met één wachtwoord, versleuteld bewaard", "p5": "Herinneringsgeluiden per kwadrant en label",
 "pro_trial": "Pro probeer je 7 dagen gratis, zonder kaart en zonder aanmelden. Er is geen abonnement.",
@@ -75,5 +75,14 @@
 "pdf_de": "Urgent, niet belangrijk. Uit handen geven of snel doen.",
 "pdf_ba": "Geen van beide. Later bekijken, of laten gaan.",
 "pdf_quote": "„Wat belangrijk is, is zelden urgent en wat urgent is, is zelden belangrijk.”",
-"pdf_credit": "Gratis sjabloon van de Android-app Eisenhower Matrix: Takenlijst"
+"pdf_credit": "Gratis sjabloon van de Android-app Eisenhower Matrix: Takenlijst",
+"promise": "Gratis te gebruiken. Geen abonnement, geen account, geen advertenties, en je taken blijven op je telefoon. Pro heeft één prijs, die je één keer betaalt.",
+"aka": "Je komt hem ook tegen als Eisenhower-box, prioriteitenmatrix of urgent-belangrijk-matrix.",
+"cmp_h3": "Wat gratis is en wat bij Pro hoort",
+"cmp_what": "Functie",
+"f7": "Kleurensets: klassiek, kleurenblind-vriendelijk, hoog contrast en rustig",
+"p6": "Je eigen namen voor de vier vakken",
+"p7": "Vier extra kleurensets, je eigen kleuren en een achtergrond van papier of echt zwart",
+"p8": "iPhone: snel toevoegen met Siri, de Actieknop, het bedieningspaneel of een widget op het toegangsscherm, zonder de app te openen",
+"b7": "Waarom mensen hun to-dolijst opgeven"
 }

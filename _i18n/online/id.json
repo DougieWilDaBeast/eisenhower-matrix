@@ -67,5 +67,10 @@
  "q4": "Bisakah dicetak?",
  "a4": "Bisa. “{print}” hanya menampilkan empat kotak dan tugasmu di halaman. Untuk matriks kosong yang diisi dengan tangan:",
  "q5": "Mengapa kotak keempat disebut Nanti?",
- "a5": "Ada yang menyebutnya Hapus atau Eliminasi. Banyak dari tugas ini layak dilihat sekali lagi sebelum dilepaskan."
+ "a5": "Ada yang menyebutnya Hapus atau Eliminasi. Banyak dari tugas ini layak dilihat sekali lagi sebelum dilepaskan.",
+ "ny_h": "Awal baru di Tahun Baru",
+ "ny_p": "Sembilan tugas siap pakai untuk memulai Januari dengan segar, sudah di kotaknya masing-masing. Ubah kata-katanya sesukamu.",
+ "ny_go": "Tambahkan tugas Tahun Baru",
+ "t_ny": "Tugas Tahun Baru ditambahkan",
+ "ny": ["Selesaikan satu hal yang tersisa dari tahun lalu", "Bayar atau batalkan yang jatuh tempo di Januari", "Pilih satu tujuan tahun ini dan tulis langkah pertamanya", "Buat janji periksa kesehatan yang terus kutunda", "Tinjau daftar ini setiap Minggu, 10 menit", "Balas pesan yang menumpuk selama liburan", "Serahkan satu pekerjaan yang bisa dilakukan orang lain", "Rencana lama yang mungkin kulanjutkan lagi", "Rapikan foto tahun lalu"]
 }

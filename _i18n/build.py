@@ -120,7 +120,7 @@ def online_page(lang, home):
             'browserRequirements': 'Requires JavaScript', 'isAccessibleForFree': True,
             'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'}}
     js = {k: s[k] for k in s if k in ('do', 'sc', 'de', 'ba', 'add_to', 'edit', 'edit_task', 'done_x', 'move', 'move_x',
-                                      'delete_x', 'empty_box', 'ex') or k.startswith('t_')}
+                                      'delete_x', 'empty_box', 'ex', 'ny') or k.startswith('t_')}
     en_page = lang['code'] == 'en'
     raw = {
         'hreflang': '\n'.join(alts), 'lang_links': ' '.join(links),

@@ -43,7 +43,7 @@
 "f5": "Ein Tagesrückblick, der überfällige Aufgaben einzeln mit dir durchgeht",
 "f6": "Export und Import deiner Daten", "n1": "Wische über eine Aufgabe, um sie zu erledigen, zu verschieben, zu verlagern oder zu löschen", "n2": "Aufgaben und Erinnerungen verschieben, von 5 Minuten bis nächste Woche", "n3": "Ein Notiz-Eingang, und eine wirre Notiz wird Zeile für Zeile zu Aufgaben",
 "pro_h3": "Pro, eine einmalige Zahlung",
-"p1": "Eine schwebende Bubble, mit der du aus jeder anderen App heraus eine Aufgabe erfasst",
+"p1": "Android: eine schwebende Bubble, mit der du aus jeder anderen App heraus eine Aufgabe erfasst",
 "p2": "Mehrere hinzufügen: Liste einfügen und auf die Felder verteilen",
 "p3": "Automatische Sicherungen in einen Ordner deiner Wahl", "p4": "Private Notizen und Aufgaben mit einem Passwort sperren, verschlüsselt gespeichert", "p5": "Erinnerungstöne für jeden Quadranten und jedes Label",
 "pro_trial": "Pro kannst du 7 Tage lang kostenlos testen, ohne Karte und ohne Anmeldung. Es gibt kein Abo.",
@@ -75,5 +75,14 @@
 "pdf_de": "Dringend, nicht wichtig. Abgeben oder schnell erledigen.",
 "pdf_ba": "Weder noch. Später ansehen oder streichen.",
 "pdf_quote": "„Was wichtig ist, ist selten dringend, und was dringend ist, ist selten wichtig.“",
-"pdf_credit": "Kostenlose Vorlage von der Android-App Eisenhower-Matrix: To-Do-Liste"
+"pdf_credit": "Kostenlose Vorlage von der Android-App Eisenhower-Matrix: To-Do-Liste",
+"promise": "Kostenlos nutzbar. Kein Abo, kein Konto, keine Werbung, und deine Aufgaben bleiben auf deinem Handy. Pro hat einen Preis und wird einmal bezahlt.",
+"aka": "Sie heißt auch Eisenhower-Prinzip, Prioritätenmatrix oder Dringend-Wichtig-Matrix.",
+"cmp_h3": "Was kostenlos ist und was zu Pro gehört",
+"cmp_what": "Funktion",
+"f7": "Farbsets: Klassisch, Farbenblind-freundlich, Hoher Kontrast und Ruhig",
+"p6": "Eigene Namen für die vier Felder",
+"p7": "Vier weitere Farbsets, eigene Farben und Hintergründe in Papier oder echtem Schwarz",
+"p8": "iPhone: schnell hinzufügen mit Siri, der Aktionstaste, dem Kontrollzentrum oder einem Sperrbildschirm-Widget, ohne die App zu öffnen",
+"b7": "Warum Menschen ihre To-do-Listen aufgeben"
 }
