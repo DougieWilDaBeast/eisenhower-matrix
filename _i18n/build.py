@@ -189,6 +189,24 @@ def build_pdfs(targets):
     subprocess.run(['node', os.path.join(HERE, 'pdf.js'), jobfile], check=True)
 
 
+def updated(url):
+    """The date a page's own content last changed: dateModified in its schema.org data, or updated.json for pages without one."""
+    path = url[len(BASE):]
+    known = json.load(open(os.path.join(HERE, 'updated.json'), encoding='utf-8'))
+    kind = re.sub('^(?:' + '|'.join(l['dir'] for l in LANGS if l['dir']) + ')', '', path)
+    if kind in known:
+        return known[kind]
+    name = os.path.join(ROOT, path + ('index.html' if path.endswith('/') or not path else ''))
+    found = re.search(r'"dateModified": "([\d-]+)"', open(name, encoding='utf-8').read())
+    return found.group(1) if found else ''
+
+
+def dated(entry):
+    entry = re.sub(r'<lastmod>[^<]*</lastmod>', '', entry)
+    day = updated(re.search(r'<loc>([^<]+)</loc>', entry).group(1))
+    return entry.replace('</loc>', f'</loc><lastmod>{day}</lastmod>', 1) if day else entry
+
+
 def sitemap():
     old = open(os.path.join(ROOT, 'sitemap.xml'), encoding='utf-8').read()
     keep = [u for u in re.findall(r'  <url><loc>[^<]+</loc>.*?</url>', old) if '/blog/' in u or '/backup/' in u or '/your-data/' in u or '/template/' in u]
@@ -200,7 +218,7 @@ def sitemap():
         homes += [f'  <url><loc>{BASE}{l["dir"]}{sub}</loc>{alts}</url>' for l in LANGS]
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-           + '\n'.join(homes + keep) + '\n</urlset>\n')
+           + '\n'.join(dated(u) for u in homes + keep) + '\n</urlset>\n')
     open(os.path.join(ROOT, 'sitemap.xml'), 'w', encoding='utf-8').write(xml)
 
 

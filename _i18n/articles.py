@@ -66,6 +66,7 @@ def shell(langs, lang, s, o, page, title, description, headline, image, body, ex
 <link rel="canonical" href="{url}">
 {alternates(langs, path)}
 <link rel="icon" href="../../img/icon-192.png">
+<meta name="apple-itunes-app" content="app-id=6839258150">
 <meta property="og:title" content="{plain(title)}">
 <meta property="og:description" content="{plain(description)}">
 <meta property="og:image" content="{image}">
