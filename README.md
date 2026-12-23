@@ -15,7 +15,8 @@ Served by GitHub Pages from the `main` branch at https://willtoforge.com/eisenho
 - `task/`: where a task sent from the app opens for people without it (and hands it to the app for people who have it). The task is in the address after the `#`, so the site never receives it. English and the 10 other site languages, picked from the browser. The app writes the links (`utils/taskLink.ts` in the app's repo): change both together. Not in the sitemap, and marked noindex. The app opens these links itself through `/.well-known/` in the `dougiewildabeast.github.io` repo
 - `backup/`: Google Drive backup guide (`backup/index.html` English, `backup/zh-TW/` Traditional Chinese), plain HTML using `blog/blog.css`; kept in the sitemap like blog posts
 - `img/`: app icon and screenshots
-- `sitemap.xml`: for search engines (home page entries are generated with their language alternates; blog entries are kept)
+- `sitemap.xml`: for search engines (home page entries are generated with their language alternates; blog entries are kept). Each page's `lastmod` is the `dateModified` in its schema.org data, so change that when a post's content really changes. The home and online pages take theirs from `_i18n/updated.json`
+- `apple-itunes-app` in each page's head: Safari on iPhone shows its own App Store banner, only where the app is available
 
 ## Changing the home page
 
